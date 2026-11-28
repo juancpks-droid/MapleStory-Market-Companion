@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "path": "/recipes/craft-spool-of-thread",
+  "kind": "recipe",
+  "name": "Spool of Thread",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/recipes/craft-spool-of-thread",
+  "checkedAt": "2026-11-28T17:40:40.095Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Crafting skill",
+      "value": "Tailoring"
+    },
+    {
+      "label": "Crafting skill level",
+      "value": "1"
+    },
+    {
+      "label": "Meso cost",
+      "value": "100"
+    },
+    {
+      "label": "Crafts",
+      "value": "10"
+    },
+    {
+      "label": "Crafting EXP",
+      "value": "3"
+    },
+    {
+      "label": "Crafting fee (mesos)",
+      "value": "100"
+    },
+    {
+      "label": "Result quantity",
+      "value": "10"
+    },
+    {
+      "label": "Required skill level",
+      "value": "1"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Makes",
+      "links": [
+        {
+          "name": "Spool of Thread",
+          "path": "/items/spool-of-thread",
+          "detail": "x10"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Ingredients",
+      "links": [
+        {
+          "name": "Animal Fur Bundle",
+          "path": "/items/animal-fur-bundle",
+          "detail": "x1"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Result",
+      "links": [
+        {
+          "name": "Spool of Thread",
+          "path": "/items/spool-of-thread",
+          "detail": "Quantity: 10"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

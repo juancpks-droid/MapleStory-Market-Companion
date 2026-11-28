@@ -7,13 +7,13 @@
     "category": "Etc"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-19T10:00:34.764Z",
+  "checkedAt": "2026-11-28T17:40:25.242Z",
   "data": {
     "sell": 2000,
     "buy": null,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/power-crystal-ore",
-    "checkedAt": "2026-10-19T10:00:34.764Z"
+    "checkedAt": "2026-11-28T17:40:25.242Z"
   },
   "provenance": {
     "source": "CCPLZ",

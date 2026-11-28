@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "path": "/recipes/craft-dark-mesana",
+  "kind": "recipe",
+  "name": "Dark Mesana",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/recipes/craft-dark-mesana",
+  "checkedAt": "2026-11-28T17:41:13.108Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Crafting skill",
+      "value": "Tailoring"
+    },
+    {
+      "label": "Crafting skill level",
+      "value": "5"
+    },
+    {
+      "label": "Meso cost",
+      "value": "3,000"
+    },
+    {
+      "label": "Crafts",
+      "value": "1"
+    },
+    {
+      "label": "Crafting EXP",
+      "value": "100"
+    },
+    {
+      "label": "Crafting fee (mesos)",
+      "value": "3000"
+    },
+    {
+      "label": "Result quantity",
+      "value": "1"
+    },
+    {
+      "label": "Required skill level",
+      "value": "5"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Makes",
+      "links": [
+        {
+          "name": "Dark Mesana",
+          "path": "/items/dark-mesana",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Ingredients",
+      "links": [
+        {
+          "name": "Black Crystal",
+          "path": "/items/black-crystal",
+          "detail": "x3"
+        },
+        {
+          "name": "Processed Cloth",
+          "path": "/items/processed-cloth",
+          "detail": "x7"
+        },
+        {
+          "name": "Spool of Thread",
+          "path": "/items/spool-of-thread",
+          "detail": "x15"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "title": "Optional catalyst",
+      "links": [
+        {
+          "name": "Armor Crafting Catalyst",
+          "path": "/items/armor-crafting-catalyst",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Result",
+      "links": [
+        {
+          "name": "Dark Mesana",
+          "path": "/items/dark-mesana",
+          "detail": "Quantity: 1"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Catalyst",
+      "links": [
+        {
+          "name": "Armor Crafting Catalyst",
+          "path": "/items/armor-crafting-catalyst",
+          "detail": "Quantity: 1"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

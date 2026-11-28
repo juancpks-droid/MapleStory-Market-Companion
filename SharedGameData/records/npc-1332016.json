@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-19T10:00:40.733Z",
+  "checkedAt": "2026-11-28T17:40:31.184Z",
   "data": {
     "sell": 13500,
     "buy": null,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/sai",
-    "checkedAt": "2026-10-19T10:00:40.733Z"
+    "checkedAt": "2026-11-28T17:40:31.184Z"
   },
   "provenance": {
     "source": "CCPLZ",

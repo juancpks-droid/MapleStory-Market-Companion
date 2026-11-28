@@ -283,6 +283,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/recipes/craft-black-justice-cape",
+      "name": "Black Justice Cape",
+      "kind": "recipe"
+    },
+    {
       "path": "/items/black-knucklevest",
       "name": "Black Knucklevest",
       "kind": "item"
@@ -300,6 +305,11 @@
     {
       "path": "/recipes/craft-black-lappy-boots",
       "name": "Black Lappy Boots",
+      "kind": "recipe"
+    },
+    {
+      "path": "/recipes/craft-black-lutia",
+      "name": "Black Lutia",
       "kind": "recipe"
     },
     {
@@ -353,6 +363,11 @@
       "kind": "monster"
     },
     {
+      "path": "/recipes/craft-blood-mesana",
+      "name": "Blood Mesana",
+      "kind": "recipe"
+    },
+    {
       "path": "/items/blood-moss-boots",
       "name": "Blood Moss Boots",
       "kind": "item"
@@ -365,6 +380,11 @@
     {
       "path": "/recipes/craft-blue-apprentice-hat",
       "name": "Blue Apprentice Hat",
+      "kind": "recipe"
+    },
+    {
+      "path": "/recipes/craft-blue-arten",
+      "name": "Blue Arten",
       "kind": "recipe"
     },
     {
@@ -403,6 +423,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/recipes/craft-blue-justice-cape",
+      "name": "Blue Justice Cape",
+      "kind": "recipe"
+    },
+    {
       "path": "/recipes/craft-blue-lappy-boots",
       "name": "Blue Lappy Boots",
       "kind": "recipe"
@@ -411,6 +436,11 @@
       "path": "/items/blue-lumati",
       "name": "Blue Lumati",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-blue-lutia",
+      "name": "Blue Lutia",
+      "kind": "recipe"
     },
     {
       "path": "/recipes/craft-blue-moon-gloves",
@@ -423,6 +453,11 @@
       "kind": "item"
     },
     {
+      "path": "/recipes/craft-blue-morrican",
+      "name": "Blue Morrican",
+      "kind": "recipe"
+    },
+    {
       "path": "/monsters/blue-mushroom",
       "name": "Blue Mushroom",
       "kind": "monster"
@@ -431,6 +466,16 @@
       "path": "/items/blue-mushroom-cap",
       "name": "Blue Mushroom Cap",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-blue-noel",
+      "name": "Blue Noel",
+      "kind": "recipe"
+    },
+    {
+      "path": "/recipes/craft-blue-penance",
+      "name": "Blue Penance",
+      "kind": "recipe"
     },
     {
       "path": "/recipes/craft-blue-pierre-shoes",
@@ -868,6 +913,11 @@
       "kind": "map"
     },
     {
+      "path": "/recipes/craft-dark-arten",
+      "name": "Dark Arten",
+      "kind": "recipe"
+    },
+    {
       "path": "/monsters/dark-axe-stump",
       "name": "Dark Axe Stump",
       "kind": "monster"
@@ -903,6 +953,11 @@
       "kind": "item"
     },
     {
+      "path": "/recipes/craft-dark-mesana",
+      "name": "Dark Mesana",
+      "kind": "recipe"
+    },
+    {
       "path": "/recipes/craft-dark-mischief",
       "name": "Dark Mischief",
       "kind": "recipe"
@@ -916,6 +971,11 @@
       "path": "/monsters/dark-nependeath",
       "name": "Dark Nependeath",
       "kind": "monster"
+    },
+    {
+      "path": "/recipes/craft-dark-noel",
+      "name": "Dark Noel",
+      "kind": "recipe"
     },
     {
       "path": "/monsters/dark-pepe",
@@ -1186,6 +1246,11 @@
       "path": "/maps/forest-west-of-henesys",
       "name": "Forest West of Henesys",
       "kind": "map"
+    },
+    {
+      "path": "/quests/francois-in-need-of-help",
+      "name": "Francois in Need of Help",
+      "kind": "quest"
     },
     {
       "path": "/items/freckles",
@@ -2651,6 +2716,11 @@
       "path": "/items/spool-of-thread",
       "name": "Spool of Thread",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-spool-of-thread",
+      "name": "Spool of Thread",
+      "kind": "recipe"
     },
     {
       "path": "/items/staff-magic-attack-scroll-intermediate",

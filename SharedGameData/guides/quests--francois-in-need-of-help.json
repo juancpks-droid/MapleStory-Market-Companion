@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "path": "/quests/francois-in-need-of-help",
+  "kind": "quest",
+  "name": "Francois in Need of Help",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/quests/francois-in-need-of-help",
+  "checkedAt": "2026-11-28T17:40:37.221Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Minimum level",
+      "value": "15"
+    },
+    {
+      "label": "Category",
+      "value": "Crafting"
+    },
+    {
+      "label": "Repeats",
+      "value": "Weekly, one of 6 in its rotation"
+    },
+    {
+      "label": "EXP reward",
+      "value": "669"
+    },
+    {
+      "label": "Meso reward",
+      "value": "497"
+    },
+    {
+      "label": "Starts with",
+      "value": "Francois"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Quest NPCs",
+      "links": [
+        {
+          "name": "Francois",
+          "path": "/npcs/francois",
+          "detail": "Starts the quest"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Complete first",
+      "links": [
+        {
+          "name": "Francois in Need of an Apprentice",
+          "path": "/quests/francois-in-need-of-an-apprentice",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Monsters to defeat",
+      "links": [
+        {
+          "name": "Green Mushroom",
+          "path": "/monsters/green-mushroom",
+          "detail": "x25"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Items to bring",
+      "links": [
+        {
+          "name": "Spool of Thread",
+          "path": "/items/spool-of-thread",
+          "detail": "x10"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Item rewards",
+      "links": [
+        {
+          "name": "Tailoring Kit",
+          "path": "/items/tailoring-kit",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Where it takes place",
+      "links": [
+        {
+          "name": "Ellinia",
+          "path": "/maps/ellinia",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

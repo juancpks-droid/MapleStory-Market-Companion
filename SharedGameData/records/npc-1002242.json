@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-19T10:00:37.855Z",
+  "checkedAt": "2026-11-28T17:40:28.245Z",
   "data": {
     "sell": 9000,
     "buy": null,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/red-seraphis",
-    "checkedAt": "2026-10-19T10:00:37.855Z"
+    "checkedAt": "2026-11-28T17:40:28.245Z"
   },
   "provenance": {
     "source": "CCPLZ",

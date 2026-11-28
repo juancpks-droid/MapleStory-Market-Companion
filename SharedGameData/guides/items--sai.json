@@ -5,7 +5,7 @@
   "name": "Sai",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/sai",
-  "checkedAt": "2026-10-19T10:00:40.733Z",
+  "checkedAt": "2026-11-28T17:40:31.184Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -56,26 +56,10 @@
         {
           "name": "Duskmander",
           "path": "/monsters/duskmander",
-          "detail": "Level 50"
+          "detail": "Level 50, about 0.22%, usual for its kind"
         }
       ],
       "total": 1
-    },
-    {
-      "title": "Also dropped by, in older versions",
-      "links": [
-        {
-          "name": "Copper Drake",
-          "path": "/monsters/copper-drake",
-          "detail": "Level 45, 0.05% historical rate"
-        },
-        {
-          "name": "Firebomb",
-          "path": "/monsters/firebomb",
-          "detail": "Level 51, 0.05% historical rate"
-        }
-      ],
-      "total": 2
     },
     {
       "title": "How to craft it",
@@ -92,6 +76,11 @@
       "title": "Similar equipment",
       "links": [
         {
+          "name": "Plastic Bottle",
+          "path": "/items/plastic-bottle",
+          "detail": "Level 50"
+        },
+        {
           "name": "Shinkita",
           "path": "/items/shinkita",
           "detail": "Level 50"
@@ -100,6 +89,16 @@
           "name": "Bazlud",
           "path": "/items/bazlud",
           "detail": "Level 45"
+        },
+        {
+          "name": "Honorbound",
+          "path": "/items/honorbound",
+          "detail": "Level 55"
+        },
+        {
+          "name": "Sworn Brother Dagger",
+          "path": "/items/sworn-brother-dagger",
+          "detail": "Level 55"
         },
         {
           "name": "Gephart",
@@ -115,21 +114,6 @@
           "name": "Deadly Fin",
           "path": "/items/deadly-fin",
           "detail": "Level 60"
-        },
-        {
-          "name": "Serpent's Coil",
-          "path": "/items/serpent-s-coil",
-          "detail": "Level 60"
-        },
-        {
-          "name": "Halfmoon Zamadar",
-          "path": "/items/halfmoon-zamadar",
-          "detail": "Level 35"
-        },
-        {
-          "name": "Cass",
-          "path": "/items/cass",
-          "detail": "Level 30"
         }
       ],
       "total": 8
