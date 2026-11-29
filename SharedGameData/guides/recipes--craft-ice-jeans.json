@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "path": "/recipes/craft-ice-jeans",
+  "kind": "recipe",
+  "name": "Ice Jeans",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/recipes/craft-ice-jeans",
+  "checkedAt": "2026-11-29T18:00:36.277Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Crafting skill",
+      "value": "Tailoring"
+    },
+    {
+      "label": "Crafting skill level",
+      "value": "4"
+    },
+    {
+      "label": "Meso cost",
+      "value": "1,360"
+    },
+    {
+      "label": "Crafts",
+      "value": "1"
+    },
+    {
+      "label": "Crafting EXP",
+      "value": "80"
+    },
+    {
+      "label": "Crafting fee (mesos)",
+      "value": "1360"
+    },
+    {
+      "label": "Result quantity",
+      "value": "1"
+    },
+    {
+      "label": "Required skill level",
+      "value": "4"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Makes",
+      "links": [
+        {
+          "name": "Ice Jeans",
+          "path": "/items/ice-jeans",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Ingredients",
+      "links": [
+        {
+          "name": "Blue Dye",
+          "path": "/items/blue-dye",
+          "detail": "x1"
+        },
+        {
+          "name": "Processed Cloth",
+          "path": "/items/processed-cloth",
+          "detail": "x6"
+        },
+        {
+          "name": "Spool of Thread",
+          "path": "/items/spool-of-thread",
+          "detail": "x12"
+        },
+        {
+          "name": "White Dye",
+          "path": "/items/white-dye",
+          "detail": "x1"
+        }
+      ],
+      "total": 4
+    },
+    {
+      "title": "Optional catalyst",
+      "links": [
+        {
+          "name": "Armor Crafting Catalyst",
+          "path": "/items/armor-crafting-catalyst",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Result",
+      "links": [
+        {
+          "name": "Ice Jeans",
+          "path": "/items/ice-jeans",
+          "detail": "Quantity: 1"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Catalyst",
+      "links": [
+        {
+          "name": "Armor Crafting Catalyst",
+          "path": "/items/armor-crafting-catalyst",
+          "detail": "Quantity: 1"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

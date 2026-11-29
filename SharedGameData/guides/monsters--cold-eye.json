@@ -5,7 +5,7 @@
   "name": "Cold Eye",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/monsters/cold-eye",
-  "checkedAt": "2026-10-19T10:00:49.762Z",
+  "checkedAt": "2026-11-29T18:00:15.157Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "label": "Defense",
-      "value": "0"
+      "value": "10"
     },
     {
       "label": "Accuracy",
@@ -103,131 +103,150 @@
       "total": 10
     },
     {
-      "title": "Reported drops",
+      "title": "Drops",
       "links": [
+        {
+          "name": "Black Amoria Skirt",
+          "path": "/items/black-amoria-skirt",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Guiltian",
+          "path": "/items/blue-guiltian",
+          "detail": "Hat, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Legolia",
+          "path": "/items/blue-legolia",
+          "detail": "Topwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Legolia Pants",
+          "path": "/items/blue-legolia-pants",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Legolier Pants",
+          "path": "/items/blue-legolier-pants",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Potion",
+          "path": "/items/blue-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
         {
           "name": "Blue Starlight",
           "path": "/items/blue-starlight",
-          "detail": "Overall"
+          "detail": "Overall, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Bow Attack Scroll: Greater",
+          "path": "/items/bow-attack-scroll-greater",
+          "detail": "Bow scrolls"
+        },
+        {
+          "name": "Brown Guise",
+          "path": "/items/brown-guise",
+          "detail": "Hat, about 0.22%, usual for its kind"
         },
         {
           "name": "Brown Starlight",
           "path": "/items/brown-starlight",
-          "detail": "Overall"
+          "detail": "Overall, about 0.22%, usual for its kind"
         },
         {
           "name": "Cold Eye Tail",
           "path": "/items/cold-eye-tail",
-          "detail": "Monster drops, 60% historical rate"
+          "detail": "Monster drops, about 41%, usual for its kind"
         },
         {
-          "name": "White Potion",
-          "path": "/items/white-potion",
-          "detail": "Potions, 10% historical rate"
-        }
-      ],
-      "total": 4
-    },
-    {
-      "title": "Older-version drops",
-      "links": [
-        {
-          "name": "Blue Potion (for Olaf's Training: Olaf's First Training)",
-          "path": "/items/blue-potion",
-          "detail": "Potions, 10% historical rate"
+          "name": "Crossbow Attack Scroll: Greater",
+          "path": "/items/crossbow-attack-scroll-greater",
+          "detail": "Crossbow scrolls"
         },
         {
-          "name": "Brown Distinction",
-          "path": "/items/brown-distinction",
-          "detail": "Hat, 0.15% historical rate"
+          "name": "Dark Burgler",
+          "path": "/items/dark-burgler",
+          "detail": "Hat, about 0.22%, usual for its kind"
         },
         {
-          "name": "Brown Moon Gloves",
-          "path": "/items/brown-moon-gloves",
-          "detail": "Gloves, 0.1% historical rate"
+          "name": "Dark Distinction",
+          "path": "/items/dark-distinction",
+          "detail": "Hat, about 0.22%, usual for its kind"
         },
         {
-          "name": "Cat's Eye",
-          "path": "/items/cat-s-eye",
-          "detail": "Earring, 0.1% historical rate"
+          "name": "Fragment of Magic",
+          "path": "/items/fragment-of-magic",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
         },
         {
-          "name": "Dark Avarice",
-          "path": "/items/dark-avarice",
-          "detail": "Claw, 0.05% historical rate"
+          "name": "Gold Ore",
+          "path": "/items/gold-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
         },
         {
-          "name": "Dark Guardian",
-          "path": "/items/dark-guardian",
-          "detail": "Claw, 0.05% historical rate"
-        },
-        {
-          "name": "Dark Hunter's Pants",
-          "path": "/items/dark-hunter-s-pants",
-          "detail": "Bottomwear, 0.08% historical rate"
-        },
-        {
-          "name": "Eagle Crow",
-          "path": "/items/eagle-crow",
-          "detail": "Crossbow, 0.05% historical rate"
-        },
-        {
-          "name": "Emerald Hildon Boots",
-          "path": "/items/emerald-hildon-boots",
-          "detail": "Shoes, 0.08% historical rate"
-        },
-        {
-          "name": "Gold Nordic Helm",
-          "path": "/items/gold-nordic-helm",
-          "detail": "Hat, 0.15% historical rate"
+          "name": "Hat HP Scroll: Intermediate",
+          "path": "/items/hat-hp-scroll-intermediate",
+          "detail": "Hat scrolls"
         },
         {
           "name": "Icicle",
           "path": "/items/icicle",
-          "detail": "Throwing stars, 0.1% historical rate"
+          "detail": "Throwing stars"
         },
         {
-          "name": "Mana Elixir",
-          "path": "/items/mana-elixir",
-          "detail": "Potions, 10% historical rate"
+          "name": "Iron Ore",
+          "path": "/items/iron-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
         },
         {
-          "name": "Niam",
-          "path": "/items/niam",
-          "detail": "Two-handed axe, 0.07% historical rate"
-        },
-        {
-          "name": "Pink Goldwind Shoes",
-          "path": "/items/pink-goldwind-shoes",
-          "detail": "Shoes, 0.08% historical rate"
+          "name": "Jousting Helmet",
+          "path": "/items/jousting-helmet",
+          "detail": "Hat, about 0.22%, usual for its kind"
         },
         {
           "name": "Pink Moon Conehat",
           "path": "/items/pink-moon-conehat",
-          "detail": "Hat, 0.15% historical rate"
+          "detail": "Hat, about 0.22%, usual for its kind"
         },
         {
-          "name": "Red Distinction",
-          "path": "/items/red-distinction",
-          "detail": "Hat, 0.15% historical rate"
+          "name": "Silver Fitted Mail",
+          "path": "/items/silver-fitted-mail",
+          "detail": "Overall, about 0.22%, usual for its kind"
         },
         {
-          "name": "Red Salt Shoes",
-          "path": "/items/red-salt-shoes",
-          "detail": "Shoes, 0.08% historical rate"
+          "name": "Steel Nordic Helm",
+          "path": "/items/steel-nordic-helm",
+          "detail": "Hat, about 0.22%, usual for its kind"
         },
         {
-          "name": "Red Shadow",
-          "path": "/items/red-shadow",
-          "detail": "Topwear, 0.08% historical rate"
+          "name": "Topwear HP Scroll: Intermediate",
+          "path": "/items/topwear-hp-scroll-intermediate",
+          "detail": "Topwear scrolls"
         },
         {
-          "name": "Red Shadow Pants",
-          "path": "/items/red-shadow-pants",
-          "detail": "Bottomwear, 0.08% historical rate"
+          "name": "White Guiltian",
+          "path": "/items/white-guiltian",
+          "detail": "Hat, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "White Martial Arts Pants",
+          "path": "/items/white-martial-arts-pants",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "White Martial Arts Shorts",
+          "path": "/items/white-martial-arts-shorts",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "White Potion",
+          "path": "/items/white-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
         }
       ],
-      "total": 19
+      "total": 28
     },
     {
       "title": "Quests that need it",
@@ -236,9 +255,19 @@
           "name": "Ronnie & the Fairies Building a New House (Last Material Delivery for Building a New House)",
           "path": "/quests/last-material-delivery-for-building-a-new-house",
           "detail": "Level 41"
+        },
+        {
+          "name": "The Cold Spring (Faces in the Dark)",
+          "path": "/quests/faces-in-the-dark",
+          "detail": "Level 40"
+        },
+        {
+          "name": "The Settlers' Road",
+          "path": "/quests/the-settlers-road",
+          "detail": "Level 38"
         }
       ],
-      "total": 1
+      "total": 3
     }
   ]
 }

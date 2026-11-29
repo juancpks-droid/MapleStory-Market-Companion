@@ -33,6 +33,11 @@
       "kind": "item"
     },
     {
+      "path": "/quests/a-blacksmith-in-my-own-right",
+      "name": "A Blacksmith in My Own Right!",
+      "kind": "quest"
+    },
+    {
       "path": "/quests/bruce-s-cooking-ingredients",
       "name": "A Family Reunited (Bruce's Cooking Ingredients)",
       "kind": "quest"
@@ -978,6 +983,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/recipes/craft-dark-penance",
+      "name": "Dark Penance",
+      "kind": "recipe"
+    },
+    {
       "path": "/monsters/dark-pepe",
       "name": "Dark Pepe",
       "kind": "monster"
@@ -1418,6 +1428,11 @@
       "kind": "item"
     },
     {
+      "path": "/recipes/craft-green-ghetto-beanie",
+      "name": "Green Ghetto Beanie",
+      "kind": "recipe"
+    },
+    {
       "path": "/recipes/craft-green-goni-shoes",
       "name": "Green Goni Shoes",
       "kind": "recipe"
@@ -1456,6 +1471,11 @@
       "path": "/items/green-matty",
       "name": "Green Matty",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-green-morrican",
+      "name": "Green Morrican",
+      "kind": "recipe"
     },
     {
       "path": "/monsters/green-mushroom",
@@ -1511,6 +1531,11 @@
       "path": "/items/green-winter-hat",
       "name": "Green Winter Hat",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-green-winter-hat",
+      "name": "Green Winter Hat",
+      "kind": "recipe"
     },
     {
       "path": "/items/grey-t-shirt",
@@ -1621,6 +1646,11 @@
       "path": "/quests/i-need-help-on-my-homework",
       "name": "I Need Help on My Homework!",
       "kind": "quest"
+    },
+    {
+      "path": "/recipes/craft-ice-jeans",
+      "name": "Ice Jeans",
+      "kind": "recipe"
     },
     {
       "path": "/monsters/ice-sentinel",
@@ -1823,9 +1853,19 @@
       "kind": "item"
     },
     {
+      "path": "/recipes/craft-leather-purse",
+      "name": "Leather Purse",
+      "kind": "recipe"
+    },
+    {
       "path": "/items/lemon",
       "name": "Lemon",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-lemona",
+      "name": "Lemona",
+      "kind": "recipe"
     },
     {
       "path": "/shops/len-the-fairy-s-shop",
@@ -1983,9 +2023,24 @@
       "kind": "shop"
     },
     {
+      "path": "/recipes/craft-mithril-mischief",
+      "name": "Mithril Mischief",
+      "kind": "recipe"
+    },
+    {
+      "path": "/recipes/craft-mithril-scaler",
+      "name": "Mithril Scaler",
+      "kind": "recipe"
+    },
+    {
       "path": "/items/mithril-wolfskin",
       "name": "Mithril Wolfskin",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-mithril-wolfskin",
+      "name": "Mithril Wolfskin",
+      "kind": "recipe"
     },
     {
       "path": "/maps/monkey-forest-i",
@@ -2073,6 +2128,11 @@
       "kind": "map"
     },
     {
+      "path": "/recipes/craft-ocean-mesana",
+      "name": "Ocean Mesana",
+      "kind": "recipe"
+    },
+    {
       "path": "/monsters/octopus",
       "name": "Octopus",
       "kind": "monster"
@@ -2111,6 +2171,11 @@
       "path": "/items/orange-whitebottom-boots",
       "name": "Orange Whitebottom Boots",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-orihalcon-arbion",
+      "name": "Orihalcon Arbion",
+      "kind": "recipe"
     },
     {
       "path": "/items/orihalcon-ore",
@@ -2266,6 +2331,11 @@
       "path": "/items/purple-moonlight",
       "name": "Purple Moonlight",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-purple-morrican",
+      "name": "Purple Morrican",
+      "kind": "recipe"
     },
     {
       "path": "/items/purple-salt-shoes",

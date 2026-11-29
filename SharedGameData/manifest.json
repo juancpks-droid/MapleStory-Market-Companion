@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-28T17:41:16.245Z",
+  "publishedAt": "2026-11-29T18:01:03.228Z",
   "catalogItems": 12726,
-  "guideRecords": 651,
+  "guideRecords": 665,
   "referenceRecords": 185,
   "entries": [
     {
@@ -1491,9 +1491,9 @@
     },
     {
       "file": "guides/items--traus.json",
-      "bytes": 2578,
-      "sha256": "5dab550ee6a798ce1358297818d0c9630c681d35f81b8b4cd6d3331f97fdf65f",
-      "checkedAt": "2026-10-19T10:00:46.871Z",
+      "bytes": 2445,
+      "sha256": "f623788c4145858ebc5aeed480752c54117e802aaa67474ae9c80cc228c05555",
+      "checkedAt": "2026-11-29T18:00:12.304Z",
       "kind": "item"
     },
     {
@@ -1625,8 +1625,8 @@
     {
       "file": "guides/items--yakuza-scar.json",
       "bytes": 1848,
-      "sha256": "5bacd9307aedf6e5b1fd5b132958d2fae4a2a53184c2af30db5b853b69b2c8af",
-      "checkedAt": "2026-10-19T10:00:55.744Z",
+      "sha256": "b2319147d105f0f2b95fa055cdf141138c5ea386c4af729d157904e6301f271d",
+      "checkedAt": "2026-11-29T18:00:21.242Z",
       "kind": "item"
     },
     {
@@ -2576,9 +2576,9 @@
     },
     {
       "file": "guides/monsters--cold-eye.json",
-      "bytes": 6769,
-      "sha256": "f8f835029b3df8b3eaf96005f95afb829c81880bba443eadb4ddde16d9e9fce3",
-      "checkedAt": "2026-10-19T10:00:49.762Z",
+      "bytes": 8061,
+      "sha256": "2d15352061d9133989d25c64a42a27076f8417c214d6f09cc8a0ec09ea76fa27",
+      "checkedAt": "2026-11-29T18:00:15.157Z",
       "kind": "monster"
     },
     {
@@ -2926,9 +2926,9 @@
     },
     {
       "file": "guides/monsters--lorang.json",
-      "bytes": 6546,
-      "sha256": "f2e2522df5edda0b9029574dd123e052bb0f37620980b4d8feb1612fa2a1ee44",
-      "checkedAt": "2026-10-19T10:00:52.742Z",
+      "bytes": 5484,
+      "sha256": "53c8fe0b03a9b13695b458cb87859e22b6ecb88293457293d85a6b4e4f082bec",
+      "checkedAt": "2026-11-29T18:00:18.156Z",
       "kind": "monster"
     },
     {
@@ -3469,6 +3469,13 @@
       "sha256": "30e10c76c512c7fc7622fc82a19eedac2adad9a14cb54c71b4f039445d2ef298",
       "checkedAt": "2026-10-25T09:53:23.285Z",
       "kind": "npc"
+    },
+    {
+      "file": "guides/quests--a-blacksmith-in-my-own-right.json",
+      "bytes": 2427,
+      "sha256": "91710804b0bf8295399baeaef034e6bc83e08bacb2d3de4a86910ce979d56cf7",
+      "checkedAt": "2026-11-29T18:01:03.170Z",
+      "kind": "quest"
     },
     {
       "file": "guides/quests--a-box-hidden-long-ago.json",
@@ -4220,6 +4227,13 @@
       "kind": "recipe"
     },
     {
+      "file": "guides/recipes--craft-dark-penance.json",
+      "bytes": 2361,
+      "sha256": "7dfac52c009c2fef9e24c2f3a617b505f72f83a2f25ddd0c353d504c896a7b3d",
+      "checkedAt": "2026-11-29T18:00:24.142Z",
+      "kind": "recipe"
+    },
+    {
       "file": "guides/recipes--craft-dark-savata.json",
       "bytes": 2358,
       "sha256": "8ad013ede03cc0f9c16ae8504ed340bf5e41d401c25385bb8da7c2f8517473b2",
@@ -4297,6 +4311,13 @@
       "kind": "recipe"
     },
     {
+      "file": "guides/recipes--craft-green-ghetto-beanie.json",
+      "bytes": 2403,
+      "sha256": "9796f86cae2d537c462557cce0fe0f84120eeb770e99d808da8afcdaad4919df",
+      "checkedAt": "2026-11-29T18:00:27.133Z",
+      "kind": "recipe"
+    },
+    {
       "file": "guides/recipes--craft-green-goni-shoes.json",
       "bytes": 2484,
       "sha256": "3e549f2cdb44d51ab997fbc9d14b8b9bada40290b75e533be3ae0819c20579af",
@@ -4332,6 +4353,13 @@
       "kind": "recipe"
     },
     {
+      "file": "guides/recipes--craft-green-morrican.json",
+      "bytes": 2357,
+      "sha256": "09b917b0ae29f7047388be434ce602b11a685e903d537146b5dd194c79347c08",
+      "checkedAt": "2026-11-29T18:00:30.248Z",
+      "kind": "recipe"
+    },
+    {
       "file": "guides/recipes--craft-green-silky-boots.json",
       "bytes": 2383,
       "sha256": "56f05b3ffa01d483a888d54db1849c44c06ae59cc2829d88e8a01905a268cbb1",
@@ -4346,6 +4374,13 @@
       "kind": "recipe"
     },
     {
+      "file": "guides/recipes--craft-green-winter-hat.json",
+      "bytes": 2371,
+      "sha256": "5a73799af7026b61323b0a837e8f5eb022c996837cc833bf5a2f2a3fa2556178",
+      "checkedAt": "2026-11-29T18:00:33.132Z",
+      "kind": "recipe"
+    },
+    {
       "file": "guides/recipes--craft-hardwood-wand.json",
       "bytes": 2277,
       "sha256": "b7fc1fe1902e6d47c8499612994ab6a7abb633d30f7295e5784bd0fdb68016ca",
@@ -4357,6 +4392,62 @@
       "bytes": 2389,
       "sha256": "7d232eb67fedd77a61e948361bd2881d489f3e791976e0bb91a84c7a2e620829",
       "checkedAt": "2026-11-27T19:06:04.139Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-ice-jeans.json",
+      "bytes": 2439,
+      "sha256": "4e992e65b7ec96fa7c3d5604b291838b791ea39078e2a388e77413f70322eb37",
+      "checkedAt": "2026-11-29T18:00:36.277Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-leather-purse.json",
+      "bytes": 2402,
+      "sha256": "85a61d3bd953b874a9167f29b77f6a471a20a2b099a88447a038e8f97b119378",
+      "checkedAt": "2026-11-29T18:00:39.306Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-lemona.json",
+      "bytes": 2306,
+      "sha256": "e70f101abda5e528623cd414581edddf1a8cc6e913d197218f1b5f127e6feacc",
+      "checkedAt": "2026-11-29T18:00:42.128Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-mithril-mischief.json",
+      "bytes": 2392,
+      "sha256": "deafadb4814b551ffb173222dc994ddeffbd5a6c6834ad2d7373905b735ba980",
+      "checkedAt": "2026-11-29T18:00:45.155Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-mithril-scaler.json",
+      "bytes": 2379,
+      "sha256": "5a4b36ba43875abb95b2bbab87ae6ce95a428599a7e4b7babbc286ba64e92cbe",
+      "checkedAt": "2026-11-29T18:00:48.145Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-mithril-wolfskin.json",
+      "bytes": 2393,
+      "sha256": "62e31ac50f43b19221ddfe214b56809737f947e0976b25637ea30299f8e620f8",
+      "checkedAt": "2026-11-29T18:00:51.129Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-ocean-mesana.json",
+      "bytes": 2350,
+      "sha256": "5a5ea9c55accf385b290f017385835a5136e1eb93364abab5bb8e020d76c454b",
+      "checkedAt": "2026-11-29T18:00:54.172Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-orihalcon-arbion.json",
+      "bytes": 2397,
+      "sha256": "4fe58df238323caa32e1c62f012c845a8d0f719e4e4874c744274f182e949cdd",
+      "checkedAt": "2026-11-29T18:00:57.137Z",
       "kind": "recipe"
     },
     {
@@ -4385,6 +4476,13 @@
       "bytes": 1683,
       "sha256": "c5ec7220638dde5d17da9f643ded244764411879c18b66f815077d53a16a241b",
       "checkedAt": "2026-11-21T16:52:39.190Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-purple-morrican.json",
+      "bytes": 2366,
+      "sha256": "9dc93497674a0fd89c0bb074ff66035104abeb9a6de2381052020f0c29b976e4",
+      "checkedAt": "2026-11-29T18:01:00.136Z",
       "kind": "recipe"
     },
     {
@@ -5181,8 +5279,8 @@
     {
       "file": "records/npc-1302009.json",
       "bytes": 662,
-      "sha256": "24c46c10bff5905e808c44d15ff39a44516e89f27c12dfcbe4135a41279224ab",
-      "checkedAt": "2026-10-19T10:00:46.871Z",
+      "sha256": "71cb6eb29ae4918213cefbed41034b9734905bbae187ba1b8d2406aa930a2930",
+      "checkedAt": "2026-11-29T18:00:12.304Z",
       "kind": "npc"
     },
     {

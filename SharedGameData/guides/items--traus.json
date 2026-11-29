@@ -5,7 +5,7 @@
   "name": "Traus",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/traus",
-  "checkedAt": "2026-10-19T10:00:46.871Z",
+  "checkedAt": "2026-11-29T18:00:12.304Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -54,17 +54,12 @@
       "title": "Dropped by",
       "links": [
         {
-          "name": "Firebomb",
-          "path": "/monsters/firebomb",
-          "detail": "Level 51, 0.07% historical rate"
-        },
-        {
-          "name": "Star Pixie",
-          "path": "/monsters/star-pixie",
-          "detail": "Level 35, 0.07% historical rate"
+          "name": "Croco",
+          "path": "/monsters/croco",
+          "detail": "Level 52, about 0.22%, usual for its kind"
         }
       ],
-      "total": 2
+      "total": 1
     },
     {
       "title": "Similar equipment",
@@ -85,6 +80,16 @@
           "detail": "Level 35"
         },
         {
+          "name": "Bamboo Sword",
+          "path": "/items/bamboo-sword",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Beige Umbrella",
+          "path": "/items/beige-umbrella",
+          "detail": "Level 45"
+        },
+        {
           "name": "Hero's Gladius (One-handed sword)",
           "path": "/items/hero-s-gladius",
           "detail": "Level 45"
@@ -95,19 +100,9 @@
           "detail": "Level 30"
         },
         {
-          "name": "Jeweled Katar",
-          "path": "/items/jeweled-katar",
-          "detail": "Level 50"
-        },
-        {
-          "name": "Sky Blue Umbrella",
-          "path": "/items/sky-blue-umbrella",
-          "detail": "Level 27"
-        },
-        {
-          "name": "Eloon",
-          "path": "/items/eloon",
-          "detail": "Level 25"
+          "name": "Newspaper Sword",
+          "path": "/items/newspaper-sword",
+          "detail": "Level 30"
         }
       ],
       "total": 8

@@ -5,7 +5,7 @@
   "name": "Lorang",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/monsters/lorang",
-  "checkedAt": "2026-10-19T10:00:52.742Z",
+  "checkedAt": "2026-11-29T18:00:18.156Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "label": "Defense",
-      "value": "0"
+      "value": "20"
     },
     {
       "label": "Accuracy",
@@ -78,166 +78,115 @@
       "total": 5
     },
     {
-      "title": "Reported drops",
+      "title": "Drops",
       "links": [
         {
           "name": "Black Dragon Robe",
           "path": "/items/black-dragon-robe",
-          "detail": "Overall"
+          "detail": "Overall, about 0.22%, usual for its kind"
         },
         {
-          "name": "Blue Potion (for Olaf's Training: Olaf's First Training)",
+          "name": "Blue Potion",
           "path": "/items/blue-potion",
-          "detail": "Potions, 10% historical rate"
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Brown Legolia Pants",
+          "path": "/items/brown-legolia-pants",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
         },
         {
           "name": "Cat's Eye",
           "path": "/items/cat-s-eye",
-          "detail": "Earring"
-        },
-        {
-          "name": "Dark Brown Stealer Pants",
-          "path": "/items/dark-brown-stealer-pants",
-          "detail": "Bottomwear"
-        },
-        {
-          "name": "Garnet Ore",
-          "path": "/items/garnet-ore",
-          "detail": "Gems & gem ores"
-        },
-        {
-          "name": "Korean Fan",
-          "path": "/items/korean-fan",
-          "detail": "Dagger, 0.05% historical rate"
-        },
-        {
-          "name": "Lorang Claw",
-          "path": "/items/lorang-claw",
-          "detail": "Monster drops, 60% historical rate"
-        },
-        {
-          "name": "Orange Potion",
-          "path": "/items/orange-potion",
-          "detail": "Potions"
-        },
-        {
-          "name": "Orihalcon Ore",
-          "path": "/items/orihalcon-ore",
-          "detail": "Ores & ingots"
-        },
-        {
-          "name": "Purple Steal",
-          "path": "/items/purple-steal",
-          "detail": "Topwear"
-        },
-        {
-          "name": "Purple Steal Pants",
-          "path": "/items/purple-steal-pants",
-          "detail": "Bottomwear"
-        },
-        {
-          "name": "Purple Tube",
-          "path": "/items/purple-tube",
-          "detail": "One-handed blunt"
-        },
-        {
-          "name": "Red Gold Stealer",
-          "path": "/items/red-gold-stealer",
-          "detail": "Topwear"
-        },
-        {
-          "name": "Red Silky Boots",
-          "path": "/items/red-silky-boots",
-          "detail": "Shoes"
-        },
-        {
-          "name": "Sky Blue Umbrella",
-          "path": "/items/sky-blue-umbrella",
-          "detail": "One-handed sword, 0.07% historical rate"
-        }
-      ],
-      "total": 15
-    },
-    {
-      "title": "Older-version drops",
-      "links": [
-        {
-          "name": "Adamantium Tower Shield",
-          "path": "/items/adamantium-tower-shield",
-          "detail": "Shield, 0.07% historical rate"
-        },
-        {
-          "name": "Blue Pierre Shoes",
-          "path": "/items/blue-pierre-shoes",
-          "detail": "Shoes, 0.08% historical rate"
-        },
-        {
-          "name": "Blue Starlight",
-          "path": "/items/blue-starlight",
-          "detail": "Overall, 0.07% historical rate"
+          "detail": "Earring, about 0.22%, usual for its kind"
         },
         {
           "name": "Dagger Attack Scroll: Intermediate",
           "path": "/items/dagger-attack-scroll-intermediate",
-          "detail": "Dagger scrolls, 0.03% historical rate"
+          "detail": "Dagger scrolls"
         },
         {
-          "name": "Dark Cleave",
-          "path": "/items/dark-cleave",
-          "detail": "Gloves, 0.1% historical rate"
+          "name": "Dark Brown Stealer Pants",
+          "path": "/items/dark-brown-stealer-pants",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
         },
         {
-          "name": "Dark Noel",
-          "path": "/items/dark-noel",
-          "detail": "Gloves, 0.1% historical rate"
+          "name": "Garnet Ore",
+          "path": "/items/garnet-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
         },
         {
-          "name": "Dark Piette",
-          "path": "/items/dark-piette",
-          "detail": "Topwear, 0.08% historical rate"
+          "name": "Korean Fan",
+          "path": "/items/korean-fan",
+          "detail": "Dagger, about 0.22%, usual for its kind"
         },
         {
-          "name": "Dark Piette Pants",
-          "path": "/items/dark-piette-pants",
-          "detail": "Bottomwear, 0.08% historical rate"
+          "name": "Lorang Claw",
+          "path": "/items/lorang-claw",
+          "detail": "Monster drops, about 41%, usual for its kind"
         },
         {
-          "name": "Dark Trigger",
-          "path": "/items/dark-trigger",
-          "detail": "Shoes, 0.08% historical rate"
+          "name": "Orange Potion",
+          "path": "/items/orange-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
         },
         {
-          "name": "Purple Shadow",
-          "path": "/items/purple-shadow",
-          "detail": "Topwear, 0.08% historical rate"
+          "name": "Orihalcon Ore",
+          "path": "/items/orihalcon-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
         },
         {
-          "name": "Purple Shadow Pants",
-          "path": "/items/purple-shadow-pants",
-          "detail": "Bottomwear, 0.08% historical rate"
+          "name": "Pet Equip Jump Scroll: Greater",
+          "path": "/items/pet-equip-jump-scroll-greater",
+          "detail": "Pet equipment scrolls"
         },
         {
-          "name": "Ryden",
-          "path": "/items/ryden",
-          "detail": "Bow, 0.05% historical rate"
+          "name": "Pet Equip Speed Scroll: Greater",
+          "path": "/items/pet-equip-speed-scroll-greater",
+          "detail": "Pet equipment scrolls"
         },
         {
-          "name": "The Summoning Rock",
-          "path": "/items/the-summoning-rock",
-          "detail": "Magic rocks, 1% historical rate"
+          "name": "Purple Steal",
+          "path": "/items/purple-steal",
+          "detail": "Topwear, about 0.22%, usual for its kind"
         },
         {
-          "name": "White Crusader Chainmail",
-          "path": "/items/white-crusader-chainmail",
-          "detail": "Overall, 0.07% historical rate"
+          "name": "Purple Steal Pants",
+          "path": "/items/purple-steal-pants",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
         },
         {
-          "name": "White Potion",
-          "path": "/items/white-potion",
-          "detail": "Potions, 10% historical rate"
+          "name": "Purple Tube",
+          "path": "/items/purple-tube",
+          "detail": "One-handed blunt, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Red Avenger",
+          "path": "/items/red-avenger",
+          "detail": "Overall, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Red Gold Stealer",
+          "path": "/items/red-gold-stealer",
+          "detail": "Topwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Red Hunter's Pants",
+          "path": "/items/red-hunter-s-pants",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Red Silky Boots",
+          "path": "/items/red-silky-boots",
+          "detail": "Shoes, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Sky Blue Umbrella",
+          "path": "/items/sky-blue-umbrella",
+          "detail": "One-handed sword, about 0.22%, usual for its kind"
         }
       ],
-      "total": 15
+      "total": 21
     }
   ]
 }
