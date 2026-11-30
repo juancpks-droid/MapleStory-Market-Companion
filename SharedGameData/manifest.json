@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-29T18:01:03.228Z",
+  "publishedAt": "2026-11-30T22:45:38.484Z",
   "catalogItems": 12726,
-  "guideRecords": 665,
+  "guideRecords": 677,
   "referenceRecords": 185,
   "entries": [
     {
@@ -113,8 +113,8 @@
     {
       "file": "guides/items--battle-scar.json",
       "bytes": 2100,
-      "sha256": "ed40fbe0a0cf56476a335eb60e21d915650dad4cbe73dfc5bd2fe072fab67646",
-      "checkedAt": "2026-10-19T10:01:01.766Z",
+      "sha256": "b435b6445fd6f8b88a789e6ca35aa91b136d1eb7c99d66a636ae1138cdfc5d16",
+      "checkedAt": "2026-11-30T22:44:50.324Z",
       "kind": "item"
     },
     {
@@ -855,8 +855,8 @@
     {
       "file": "guides/items--heart.json",
       "bytes": 1830,
-      "sha256": "6ce5d7fd25efc47b362ec13dfbb8e6eb3b164d382e4c3e57a39e423d568070ab",
-      "checkedAt": "2026-10-19T10:00:58.897Z",
+      "sha256": "1f3d6138586dff62276c237bcf09ba192c5fdce15d6ba1055c2b61c102c53c99",
+      "checkedAt": "2026-11-30T22:44:47.398Z",
       "kind": "item"
     },
     {
@@ -1016,8 +1016,8 @@
     {
       "file": "guides/items--orange-potion.json",
       "bytes": 7600,
-      "sha256": "d469d0c7b7a5c2b1a5139427075461b214b5b55f8269aea40fa0676e2658381f",
-      "checkedAt": "2026-11-22T17:15:45.929Z",
+      "sha256": "4594588332c8f916856e9320c25893db043d0526d2549fb529ecb47fce75babb",
+      "checkedAt": "2026-11-30T22:44:59.223Z",
       "kind": "item"
     },
     {
@@ -1590,8 +1590,8 @@
     {
       "file": "guides/items--white-potion.json",
       "bytes": 11771,
-      "sha256": "3b0341bb8faeb253bc102472e80fda36a61cda20ee33253a1f117a56ccdbd7eb",
-      "checkedAt": "2026-11-22T17:15:48.982Z",
+      "sha256": "a9532ddda79ad4f3ffd4f72292953fa9fe846d0dab35a4ed40a3f97f272bfc12",
+      "checkedAt": "2026-11-30T22:45:02.268Z",
       "kind": "item"
     },
     {
@@ -2632,9 +2632,9 @@
     },
     {
       "file": "guides/monsters--dark-nependeath.json",
-      "bytes": 4317,
-      "sha256": "b90b3f3b183ad041f0fd2d83b13488ff4f4d5b32c13151b07083ab957c2bd4e3",
-      "checkedAt": "2026-10-19T10:01:04.763Z",
+      "bytes": 1534,
+      "sha256": "0a709cd5fee647e5034c5a5bf7f646595bc0044c2ffbc01f6daa58050e3ff152",
+      "checkedAt": "2026-11-30T22:44:53.206Z",
       "kind": "monster"
     },
     {
@@ -2772,9 +2772,9 @@
     },
     {
       "file": "guides/monsters--green-trixter.json",
-      "bytes": 3186,
-      "sha256": "878d475b4ceae672ee73479096e87e24248f9b3fa61e01a42ed4d2d5b3cf1b78",
-      "checkedAt": "2026-10-19T10:01:07.744Z",
+      "bytes": 1315,
+      "sha256": "55100ef52b12aba9b07b5c0380d870061518b5544dfffaa33813279afb2c46fb",
+      "checkedAt": "2026-11-30T22:44:56.218Z",
       "kind": "monster"
     },
     {
@@ -3485,6 +3485,20 @@
       "kind": "quest"
     },
     {
+      "file": "guides/quests--a-leatherworker-in-my-own-right.json",
+      "bytes": 2212,
+      "sha256": "6d3e19bd76bffce61258a53b7c4dc66235c0c26cdef95d312eeac87233eeb66a",
+      "checkedAt": "2026-11-30T22:45:05.252Z",
+      "kind": "quest"
+    },
+    {
+      "file": "guides/quests--a-tailor-in-my-own-right.json",
+      "bytes": 2150,
+      "sha256": "3c6f8129e19f323859e5b37ba69e52b16754d58417e38f904b71997b0bd19135",
+      "checkedAt": "2026-11-30T22:45:08.272Z",
+      "kind": "quest"
+    },
+    {
       "file": "guides/quests--an-old-grudge.json",
       "bytes": 2091,
       "sha256": "764d21c51522b8c1f6bc90906a4e420b9ba790bcb4bdca10ce845e6881f8c77a",
@@ -3779,6 +3793,20 @@
       "kind": "quest"
     },
     {
+      "file": "guides/recipes--craft-adamantium-knuckle.json",
+      "bytes": 2269,
+      "sha256": "32d4cafbc18d2f96b1d741dfbd210d08427c9522b19fa547c2c7d9d3a2fd0006",
+      "checkedAt": "2026-11-30T22:45:11.361Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-adamantium-tower-shield.json",
+      "bytes": 2317,
+      "sha256": "70db7e7182f94397979c0fe076e15fcf68fec5a42b2844f8991d4f566c12222c",
+      "checkedAt": "2026-11-30T22:45:14.349Z",
+      "kind": "recipe"
+    },
+    {
       "file": "guides/recipes--craft-aqua-brace.json",
       "bytes": 2462,
       "sha256": "bb41280e2c7aaa03eeae1538ce122250d32f2567c7444d1a610d0ff1dfcecda1",
@@ -3877,6 +3905,13 @@
       "kind": "recipe"
     },
     {
+      "file": "guides/recipes--craft-black-magic-shoes.json",
+      "bytes": 2353,
+      "sha256": "3667a5e0d1197f691538f848b5c4ae65bc83fd2c49bd3150c5865742239306f8",
+      "checkedAt": "2026-11-30T22:45:17.403Z",
+      "kind": "recipe"
+    },
+    {
       "file": "guides/recipes--craft-black-marker.json",
       "bytes": 2482,
       "sha256": "637ff6bc4a9f03079c394e52d67332fbbb12d77bf0285ceb50493f9810b6656c",
@@ -3891,10 +3926,31 @@
       "kind": "recipe"
     },
     {
+      "file": "guides/recipes--craft-black-salt-shoes.json",
+      "bytes": 2346,
+      "sha256": "1de99789b01c796786168b35df773bf054bb4bfa727418d451f3988032b0eed1",
+      "checkedAt": "2026-11-30T22:45:20.222Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-black-wind-shoes.json",
+      "bytes": 2346,
+      "sha256": "91e104a87ca0b5469aba885a16b86c7adb6cfb56ba45e0676f3caeeee606e3e8",
+      "checkedAt": "2026-11-30T22:45:23.342Z",
+      "kind": "recipe"
+    },
+    {
       "file": "guides/recipes--craft-black-yellow-lined-shoes.json",
       "bytes": 2413,
       "sha256": "2d32dff22816a798cb8fbca3bf140816d7b31e73118c9f9f6be0a764ffa7a586",
       "checkedAt": "2026-11-22T17:16:21.992Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-blood-battle-grieves.json",
+      "bytes": 2367,
+      "sha256": "e347a15580eae3f8515aee8a7b6fd91072314a7686a4c4518305238484194eb4",
+      "checkedAt": "2026-11-30T22:45:26.217Z",
       "kind": "recipe"
     },
     {
@@ -3940,6 +3996,13 @@
       "kind": "recipe"
     },
     {
+      "file": "guides/recipes--craft-blue-goldwind-shoes.json",
+      "bytes": 2615,
+      "sha256": "24a6555569fd208cb408622bed53f9a52893fe2831f4c2dec328b507727ad625",
+      "checkedAt": "2026-11-30T22:45:29.221Z",
+      "kind": "recipe"
+    },
+    {
       "file": "guides/recipes--craft-blue-goni-shoes.json",
       "bytes": 2479,
       "sha256": "ed592bad8c5f9fb04e1f687d7bc2c850c014eb3a4d1a101c5cae81b189e8318b",
@@ -3982,10 +4045,31 @@
       "kind": "recipe"
     },
     {
+      "file": "guides/recipes--craft-blue-magic-shoes.json",
+      "bytes": 2358,
+      "sha256": "fd2574e04a684f002743bb10f72d9ceddf6369cce3f12ea70e1f1bc98b0923c5",
+      "checkedAt": "2026-11-30T22:45:32.365Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-blue-metal-gear.json",
+      "bytes": 2237,
+      "sha256": "98e6f54440f7570d70796beba99e9fb4ab8cb3ba2b2c9a31419cc24f9bf3fff6",
+      "checkedAt": "2026-11-30T22:45:35.404Z",
+      "kind": "recipe"
+    },
+    {
       "file": "guides/recipes--craft-blue-moon-gloves.json",
       "bytes": 2508,
       "sha256": "dd15ba3be809a615f4a027838b96eff1d58b3cfceb560729600edb9ef5f77df5",
       "checkedAt": "2026-11-23T21:34:43.364Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-blue-moon-shoes.json",
+      "bytes": 2348,
+      "sha256": "4651e241b14a34e64390f610a37a4420cd3ea5d73c2cf34d077c359f29096578",
+      "checkedAt": "2026-11-30T22:45:38.376Z",
       "kind": "recipe"
     },
     {
@@ -5412,15 +5496,15 @@
     {
       "file": "records/npc-2000001.json",
       "bytes": 677,
-      "sha256": "a65003019e66427c51b229795a8a5a4672bec6ab7080f335dc3d98b368611852",
-      "checkedAt": "2026-11-22T17:15:45.929Z",
+      "sha256": "36cd0df03fa9fe2dcab055f8d4e0ac24b368fbf9cc94394c602b01c393645103",
+      "checkedAt": "2026-11-30T22:44:59.223Z",
       "kind": "npc"
     },
     {
       "file": "records/npc-2000002.json",
       "bytes": 674,
-      "sha256": "38713a9d5a01a79788ad7a0be22cfa2a9a8ad823a06168f912aaa5ee2f9e58e3",
-      "checkedAt": "2026-11-22T17:15:48.982Z",
+      "sha256": "36ddb3989faa83de31ee5dfbc8d49afcef00c94b6684d37af4394f772dae7bc9",
+      "checkedAt": "2026-11-30T22:45:02.268Z",
       "kind": "npc"
     },
     {

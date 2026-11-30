@@ -58,14 +58,34 @@
       "kind": "map"
     },
     {
+      "path": "/quests/a-leatherworker-in-my-own-right",
+      "name": "A Leatherworker in My Own Right!",
+      "kind": "quest"
+    },
+    {
       "path": "/maps/a-split-road",
       "name": "A Split Road",
       "kind": "map"
     },
     {
+      "path": "/quests/a-tailor-in-my-own-right",
+      "name": "A Tailor in My Own Right!",
+      "kind": "quest"
+    },
+    {
       "path": "/quests/what-it-takes",
       "name": "A Task for a Citizen of Honor (What It Takes)",
       "kind": "quest"
+    },
+    {
+      "path": "/recipes/craft-adamantium-knuckle",
+      "name": "Adamantium Knuckle",
+      "kind": "recipe"
+    },
+    {
+      "path": "/recipes/craft-adamantium-tower-shield",
+      "name": "Adamantium Tower Shield",
+      "kind": "recipe"
     },
     {
       "path": "/items/adhesive-bandage",
@@ -318,6 +338,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/recipes/craft-black-magic-shoes",
+      "name": "Black Magic Shoes",
+      "kind": "recipe"
+    },
+    {
       "path": "/recipes/craft-black-marker",
       "name": "Black Marker",
       "kind": "recipe"
@@ -343,6 +368,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/recipes/craft-black-salt-shoes",
+      "name": "Black Salt Shoes",
+      "kind": "recipe"
+    },
+    {
       "path": "/items/black-sneak",
       "name": "Black Sneak",
       "kind": "item"
@@ -351,6 +381,11 @@
       "path": "/items/black-swimming-cap",
       "name": "Black Swimming Cap",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-black-wind-shoes",
+      "name": "Black Wind Shoes",
+      "kind": "recipe"
     },
     {
       "path": "/recipes/craft-black-yellow-lined-shoes",
@@ -366,6 +401,11 @@
       "path": "/monsters/bloctopus",
       "name": "Bloctopus",
       "kind": "monster"
+    },
+    {
+      "path": "/recipes/craft-blood-battle-grieves",
+      "name": "Blood Battle Grieves",
+      "kind": "recipe"
     },
     {
       "path": "/recipes/craft-blood-mesana",
@@ -405,6 +445,11 @@
     {
       "path": "/recipes/craft-blue-duo",
       "name": "Blue Duo",
+      "kind": "recipe"
+    },
+    {
+      "path": "/recipes/craft-blue-goldwind-shoes",
+      "name": "Blue Goldwind Shoes",
       "kind": "recipe"
     },
     {
@@ -448,8 +493,23 @@
       "kind": "recipe"
     },
     {
+      "path": "/recipes/craft-blue-magic-shoes",
+      "name": "Blue Magic Shoes",
+      "kind": "recipe"
+    },
+    {
+      "path": "/recipes/craft-blue-metal-gear",
+      "name": "Blue Metal Gear",
+      "kind": "recipe"
+    },
+    {
       "path": "/recipes/craft-blue-moon-gloves",
       "name": "Blue Moon Gloves",
+      "kind": "recipe"
+    },
+    {
+      "path": "/recipes/craft-blue-moon-shoes",
+      "name": "Blue Moon Shoes",
       "kind": "recipe"
     },
     {
