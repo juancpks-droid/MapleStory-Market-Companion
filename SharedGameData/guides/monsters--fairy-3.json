@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "path": "/monsters/fairy-3",
+  "kind": "monster",
+  "name": "Fairy 3",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/monsters/fairy-3",
+  "checkedAt": "2026-12-02T07:05:52.307Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Level",
+      "value": "29"
+    },
+    {
+      "label": "HP",
+      "value": "593"
+    },
+    {
+      "label": "EXP",
+      "value": "54"
+    },
+    {
+      "label": "MP",
+      "value": "175"
+    },
+    {
+      "label": "Attack",
+      "value": "127"
+    },
+    {
+      "label": "Defense",
+      "value": "0"
+    },
+    {
+      "label": "Accuracy",
+      "value": "116"
+    },
+    {
+      "label": "Avoidability",
+      "value": "20"
+    },
+    {
+      "label": "Weak to",
+      "value": "Poison"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Where it spawns",
+      "links": [
+        {
+          "name": "Tree Dungeon, Forest Up North VI",
+          "path": "/maps/tree-dungeon-forest-up-north-vi",
+          "detail": "Victoria Island, 2 spawn points"
+        },
+        {
+          "name": "Tree Dungeon, Forest Up North VII",
+          "path": "/maps/tree-dungeon-forest-up-north-vii",
+          "detail": "Victoria Island, 2 spawn points"
+        },
+        {
+          "name": "Someone Else's Grave",
+          "path": "/maps/someone-else-s-grave",
+          "detail": "Victoria Island, 1 spawn point"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "title": "Drops",
+      "links": [
+        {
+          "name": "Aquamarine Ore",
+          "path": "/items/aquamarine-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Cape INT Scroll: Greater",
+          "path": "/items/cape-int-scroll-greater",
+          "detail": "Cape scrolls"
+        },
+        {
+          "name": "Fairy's Tentacle",
+          "path": "/items/fairy-s-tentacle",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Mystic Shield",
+          "path": "/items/mystic-shield",
+          "detail": "Shield, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Orihalcon Ore",
+          "path": "/items/orihalcon-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Silver Crow",
+          "path": "/items/silver-crow",
+          "detail": "Crossbow, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Torn Ledger Pages",
+          "path": "/items/torn-ledger-pages",
+          "detail": "Quest items"
+        }
+      ],
+      "total": 7
+    }
+  ]
+}

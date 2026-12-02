@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "path": "/recipes/craft-bronze-missel",
+  "kind": "recipe",
+  "name": "Bronze Missel",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/recipes/craft-bronze-missel",
+  "checkedAt": "2026-12-02T07:05:25.505Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Crafting skill",
+      "value": "Smithing"
+    },
+    {
+      "label": "Crafting skill level",
+      "value": "6"
+    },
+    {
+      "label": "Meso cost",
+      "value": "3,600"
+    },
+    {
+      "label": "Crafts",
+      "value": "1"
+    },
+    {
+      "label": "Crafting EXP",
+      "value": "120"
+    },
+    {
+      "label": "Crafting fee (mesos)",
+      "value": "3600"
+    },
+    {
+      "label": "Result quantity",
+      "value": "1"
+    },
+    {
+      "label": "Required skill level",
+      "value": "6"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Makes",
+      "links": [
+        {
+          "name": "Bronze Missel",
+          "path": "/items/bronze-missel",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Ingredients",
+      "links": [
+        {
+          "name": "Bronze Ingot",
+          "path": "/items/bronze-ingot",
+          "detail": "x6"
+        },
+        {
+          "name": "Screw",
+          "path": "/items/screw",
+          "detail": "x18"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Optional catalyst",
+      "links": [
+        {
+          "name": "Armor Crafting Catalyst",
+          "path": "/items/armor-crafting-catalyst",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Result",
+      "links": [
+        {
+          "name": "Bronze Missel",
+          "path": "/items/bronze-missel",
+          "detail": "Quantity: 1"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Catalyst",
+      "links": [
+        {
+          "name": "Armor Crafting Catalyst",
+          "path": "/items/armor-crafting-catalyst",
+          "detail": "Quantity: 1"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

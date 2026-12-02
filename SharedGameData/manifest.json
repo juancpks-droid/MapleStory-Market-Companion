@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-11-30T22:45:38.484Z",
+  "publishedAt": "2026-12-02T07:05:52.470Z",
   "catalogItems": 12726,
-  "guideRecords": 677,
-  "referenceRecords": 185,
+  "guideRecords": 687,
+  "referenceRecords": 186,
   "entries": [
     {
       "file": "guides/items--5-o-clock-shadow.json",
@@ -307,6 +307,13 @@
       "kind": "item"
     },
     {
+      "file": "guides/items--brazillian-paint-brazil.json",
+      "bytes": 1886,
+      "sha256": "faa013aef9faa6cd335bfee2e2105414d8e4a6dc1dbab4cfd84b854dea511958",
+      "checkedAt": "2026-12-02T07:05:46.462Z",
+      "kind": "item"
+    },
+    {
       "file": "guides/items--bronze-koif.json",
       "bytes": 3432,
       "sha256": "553e0d4ca461d3dd23ad9e12c623c4650cccfac4dfdc5cd22e10e920265719bf",
@@ -402,6 +409,13 @@
       "bytes": 2085,
       "sha256": "edcabbbfd79f5004a36d32613631d7bebe7d4d2866bd46dac64c62271a8c8431",
       "checkedAt": "2026-10-27T10:04:08.910Z",
+      "kind": "item"
+    },
+    {
+      "file": "guides/items--bundes-paint-germany.json",
+      "bytes": 1877,
+      "sha256": "b682ac3fd5125348ba2e65f5199748935802103f94ecf8907373733b7144182a",
+      "checkedAt": "2026-12-02T07:05:49.489Z",
       "kind": "item"
     },
     {
@@ -596,8 +610,15 @@
     {
       "file": "guides/items--elixir.json",
       "bytes": 2986,
-      "sha256": "92c3c53775c6e642e5934dcdb19d1a673c018abdcba9f2e9ca3788e8723f683c",
-      "checkedAt": "2026-11-23T21:34:19.374Z",
+      "sha256": "b08bb1956b76bd00d0a3b2f6f223ead9dd965ef7735d608d1bb0d79ed527fcc7",
+      "checkedAt": "2026-12-02T07:05:16.488Z",
+      "kind": "item"
+    },
+    {
+      "file": "guides/items--england-face-painting.json",
+      "bytes": 1878,
+      "sha256": "20a67b64a42ff0200cb94cd3ad22492b348cfb11c0358887ebb41b685a317220",
+      "checkedAt": "2026-12-02T07:05:43.122Z",
       "kind": "item"
     },
     {
@@ -895,6 +916,13 @@
       "kind": "item"
     },
     {
+      "file": "guides/items--leaf.json",
+      "bytes": 2662,
+      "sha256": "78331ee80ce433391a9463cb92a76e37d2d6a43cb67d6d55498da65a4eaf59e1",
+      "checkedAt": "2026-12-02T07:05:34.357Z",
+      "kind": "item"
+    },
+    {
       "file": "guides/items--leather-mask.json",
       "bytes": 2103,
       "sha256": "482a76a701f23a478bbb1fe87b8c875e95663883b75308f4c2ef6406868e354c",
@@ -939,8 +967,8 @@
     {
       "file": "guides/items--mana-elixir.json",
       "bytes": 1703,
-      "sha256": "50d05afa40788adbccdb3285b22f0f1b586eb7a2349a0bb41ae25d0b0df84a8d",
-      "checkedAt": "2026-11-23T21:34:16.381Z",
+      "sha256": "03c205380e9d2e7bad9de1d761f3ef2adce797e300c5b6c9d5f89bf7d397a11f",
+      "checkedAt": "2026-12-02T07:05:13.349Z",
       "kind": "item"
     },
     {
@@ -1079,8 +1107,8 @@
     {
       "file": "guides/items--power-elixir.json",
       "bytes": 1012,
-      "sha256": "1867006edea39308cc1f66462d25f0d5fc1a1b93fa0fa116c553b0bfddfbd1e5",
-      "checkedAt": "2026-11-23T21:34:22.395Z",
+      "sha256": "aa11016398c81ad0a55ddddd8c918efa21194f9e61bda57591990c9cd2a54180",
+      "checkedAt": "2026-12-02T07:05:19.532Z",
       "kind": "item"
     },
     {
@@ -1380,8 +1408,8 @@
     {
       "file": "guides/items--snail-shell.json",
       "bytes": 1594,
-      "sha256": "542de631c2534f225be9679886bcab8a16e0b8b059d27e6883c7e13d4a34cfc3",
-      "checkedAt": "2026-11-23T21:34:25.348Z",
+      "sha256": "e01bacb9950b469f5ee3c4842e38acf53cf8150aaceeff02c4ce10ad82c2bbee",
+      "checkedAt": "2026-12-02T07:05:22.426Z",
       "kind": "item"
     },
     {
@@ -1497,6 +1525,13 @@
       "kind": "item"
     },
     {
+      "file": "guides/items--tri-color-paint-france.json",
+      "bytes": 1883,
+      "sha256": "a6520d2301675f17e6ae3d3d7bdbbdfc75673758a678397b8ccfb1abee8ba8cc",
+      "checkedAt": "2026-12-02T07:05:43.464Z",
+      "kind": "item"
+    },
+    {
       "file": "guides/items--two-handed-sword-attack-scroll-intermediate.json",
       "bytes": 1665,
       "sha256": "c615b0853d87cbf225cb2544e4136775160c5a1aecca98e9a359efa03bd76661",
@@ -1550,6 +1585,13 @@
       "bytes": 2407,
       "sha256": "c927446b707087a03225f1b3f7a737ff4fe7c17f1cefde1fe8e232737bb54fb6",
       "checkedAt": "2026-11-01T10:04:54.629Z",
+      "kind": "item"
+    },
+    {
+      "file": "guides/items--white-bread.json",
+      "bytes": 1848,
+      "sha256": "8797e9ccb34f698640fb0a42e587b5c0857167190c2400aa5b703e98dfb7e2c1",
+      "checkedAt": "2026-12-02T07:05:37.514Z",
       "kind": "item"
     },
     {
@@ -2555,9 +2597,9 @@
     },
     {
       "file": "guides/monsters--chirppy.json",
-      "bytes": 4001,
-      "sha256": "75d016cc1a15208cb38ef38243ed34366929292ac7c390b5e9c67408e3e04671",
-      "checkedAt": "2026-10-20T09:56:12.920Z",
+      "bytes": 1295,
+      "sha256": "76e9bd162de15b6f23997d7e66c699e946b3e617ede2201962e328adfc4d5385",
+      "checkedAt": "2026-12-02T07:05:10.393Z",
       "kind": "monster"
     },
     {
@@ -2708,6 +2750,13 @@
       "kind": "monster"
     },
     {
+      "file": "guides/monsters--fairy-3.json",
+      "bytes": 2811,
+      "sha256": "25c7cafd4240a9f2e6c9d60070a88627b39fbc2203c6601de4c8482eaf553c6b",
+      "checkedAt": "2026-12-02T07:05:52.307Z",
+      "kind": "monster"
+    },
+    {
       "file": "guides/monsters--fire-boar.json",
       "bytes": 9137,
       "sha256": "63895a2e4f8f6923d8787d272383f51670e14a92ce2e80770e63179a76febb51",
@@ -2730,9 +2779,9 @@
     },
     {
       "file": "guides/monsters--flyeye.json",
-      "bytes": 4910,
-      "sha256": "ce00595d4e4644aad8c2fb048bac73929fa078e16e3f5eec8da1d778c98fe28b",
-      "checkedAt": "2026-10-20T09:56:06.931Z",
+      "bytes": 1643,
+      "sha256": "f191b4c14b9b19540e25db6a18bc436efe145fd8b3813d23d3169c832fc3c821",
+      "checkedAt": "2026-12-02T07:05:04.486Z",
       "kind": "monster"
     },
     {
@@ -2841,10 +2890,17 @@
       "kind": "monster"
     },
     {
+      "file": "guides/monsters--jr-boogie-2.json",
+      "bytes": 4830,
+      "sha256": "50dd7715cdc57f2f5e39318e91bc1da799aead20cd734aeb2feb29fc0455d41b",
+      "checkedAt": "2026-12-02T07:05:31.358Z",
+      "kind": "monster"
+    },
+    {
       "file": "guides/monsters--jr-cellion.json",
-      "bytes": 4692,
-      "sha256": "ef70504c3b0bcd91e16334854d5cc0b14eac4b91edd9ff03b6a8249956c2a425",
-      "checkedAt": "2026-10-20T09:56:09.915Z",
+      "bytes": 4123,
+      "sha256": "1fd0ae320701ce7af95ccc7ee4f9a19c7b8edc75900575f9eabfd9a740ddf815",
+      "checkedAt": "2026-12-02T07:05:07.374Z",
       "kind": "monster"
     },
     {
@@ -3199,9 +3255,9 @@
     },
     {
       "file": "guides/monsters--star-pixie.json",
-      "bytes": 5924,
-      "sha256": "b61447c7831fc58f52601bac7207422c0b93cc3cfa941ddff0e6dc13cc7468f1",
-      "checkedAt": "2026-10-19T10:01:10.750Z",
+      "bytes": 4924,
+      "sha256": "aaf0fc5e7da81477466f26bb50a18dc7d4845d8c93bc2f8f6e7c2d523ca0eb8e",
+      "checkedAt": "2026-12-02T07:05:01.511Z",
       "kind": "monster"
     },
     {
@@ -4171,6 +4227,20 @@
       "kind": "recipe"
     },
     {
+      "file": "guides/recipes--craft-bronze-missel.json",
+      "bytes": 2213,
+      "sha256": "7405ff1944a42e38ea30d06c261cabe65a6942cf79a76dbcd1eac8073b5525b0",
+      "checkedAt": "2026-12-02T07:05:25.505Z",
+      "kind": "recipe"
+    },
+    {
+      "file": "guides/recipes--craft-bronze-pride.json",
+      "bytes": 2098,
+      "sha256": "e9998c79f9e353e079bd1e62d4457bf605de24d81f4acfcd02952634f2d6da10",
+      "checkedAt": "2026-12-02T07:05:28.501Z",
+      "kind": "recipe"
+    },
+    {
       "file": "guides/recipes--craft-bronze-scaler.json",
       "bytes": 2370,
       "sha256": "1039910954b4d0e1e08f82fd02b2867949a0856395cf927666345344353c1759",
@@ -4948,6 +5018,13 @@
       "kind": "npc"
     },
     {
+      "file": "records/npc-1012031.json",
+      "bytes": 657,
+      "sha256": "10864500797153d2139fdfa34883c0ce0b3ad33133e5e664a78855c4c1310388",
+      "checkedAt": "2026-12-02T07:05:34.357Z",
+      "kind": "npc"
+    },
+    {
       "file": "records/npc-1032019.json",
       "bytes": 717,
       "sha256": "bad371fccba22e4145d57e11b33fcc89806a20e83f2b4a16366f9b3a65523087",
@@ -5517,22 +5594,22 @@
     {
       "file": "records/npc-2000004.json",
       "bytes": 658,
-      "sha256": "c34914770771366b38e67f8671d1a35e1a59e3d7b57af9baa9d2a7cbf24d264c",
-      "checkedAt": "2026-11-23T21:34:19.374Z",
+      "sha256": "ca475560a2bd99294336f12b70ac176e93b9a249d5ee47fe0d7e3eccdfaf7f35",
+      "checkedAt": "2026-12-02T07:05:16.488Z",
       "kind": "npc"
     },
     {
       "file": "records/npc-2000005.json",
       "bytes": 677,
-      "sha256": "73fa3a47b4a0bf60b3c6fc08fe5276b0c55020d68519b99206bf4dec19d90af0",
-      "checkedAt": "2026-11-23T21:34:22.395Z",
+      "sha256": "f4b991eb090b5b1e6414bb7565ef2642fe302e40ec6cb7e232f2d4b93f8aec26",
+      "checkedAt": "2026-12-02T07:05:19.532Z",
       "kind": "npc"
     },
     {
       "file": "records/npc-2000006.json",
       "bytes": 674,
-      "sha256": "47b180852841d38c74cf7fdec025039965d0264a2290fd03daf4cd23a6622f96",
-      "checkedAt": "2026-11-23T21:34:16.381Z",
+      "sha256": "17bc3e406dc62131f8957d0b18645b745040858c51dbffed23c418bea76c7d0f",
+      "checkedAt": "2026-12-02T07:05:13.349Z",
       "kind": "npc"
     },
     {
@@ -5664,8 +5741,8 @@
     {
       "file": "records/npc-4000019.json",
       "bytes": 671,
-      "sha256": "0e485d123da257aaf1c4692ed6862b5ceb0e59380c3ae8dc72b838797906bf5d",
-      "checkedAt": "2026-11-23T21:34:25.348Z",
+      "sha256": "c57d12fc367333b8896bdc65df38806527f95c422bff12fc7101d0417ebf9501",
+      "checkedAt": "2026-12-02T07:05:22.426Z",
       "kind": "npc"
     },
     {

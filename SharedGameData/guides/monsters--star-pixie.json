@@ -5,7 +5,7 @@
   "name": "Star Pixie",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/monsters/star-pixie",
-  "checkedAt": "2026-10-19T10:01:10.750Z",
+  "checkedAt": "2026-12-02T07:05:01.511Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -84,130 +84,95 @@
         {
           "name": "Arrows for Bows",
           "path": "/items/arrows-for-bows",
-          "detail": "Arrows for bows, 3% historical rate"
+          "detail": "Arrows for bows, about 1.1%, usual for its kind"
         },
         {
           "name": "Arrows for Crossbows",
           "path": "/items/arrows-for-crossbows",
-          "detail": "Arrows for crossbows, 3% historical rate"
+          "detail": "Arrows for crossbows, about 1.1%, usual for its kind"
         },
         {
-          "name": "Battle Shield",
-          "path": "/items/battle-shield",
-          "detail": "Shield, 0.07% historical rate"
+          "name": "Blue Lutia",
+          "path": "/items/blue-lutia",
+          "detail": "Gloves, about 0.22%, usual for its kind"
         },
         {
-          "name": "Black Marker",
-          "path": "/items/black-marker",
-          "detail": "Gloves, 0.1% historical rate"
-        },
-        {
-          "name": "Blue Guiltian",
-          "path": "/items/blue-guiltian",
-          "detail": "Hat, 0.15% historical rate"
-        },
-        {
-          "name": "Blue Potion (for Olaf's Training: Olaf's First Training)",
+          "name": "Blue Potion",
           "path": "/items/blue-potion",
-          "detail": "Potions, 10% historical rate"
+          "detail": "Potions, about 2.4%, usual for its kind"
         },
         {
-          "name": "Blue White-Lined Boots",
-          "path": "/items/blue-white-lined-boots",
-          "detail": "Shoes, 0.08% historical rate"
+          "name": "Fairy Wing",
+          "path": "/items/fairy-wing",
+          "detail": "Crafting materials"
         },
         {
-          "name": "Brown Moonlight",
-          "path": "/items/brown-moonlight",
-          "detail": "Overall, 0.07% historical rate"
+          "name": "Fragment of Magic",
+          "path": "/items/fragment-of-magic",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
         },
         {
-          "name": "Cape STR Scroll: Lesser",
-          "path": "/items/cape-str-scroll-lesser",
-          "detail": "Cape scrolls, 0.03% historical rate"
+          "name": "Gloves Magic Attack Scroll: Intermediate",
+          "path": "/items/gloves-magic-attack-scroll-intermediate",
+          "detail": "Gloves scrolls"
         },
         {
-          "name": "Fish Spear",
-          "path": "/items/fish-spear",
-          "detail": "Spear, 0.05% historical rate"
+          "name": "Orange Potion",
+          "path": "/items/orange-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
         },
         {
-          "name": "Green Silky Boots",
-          "path": "/items/green-silky-boots",
-          "detail": "Shoes, 0.08% historical rate"
+          "name": "Purple Fairy Top",
+          "path": "/items/purple-fairy-top",
+          "detail": "Topwear, about 0.22%, usual for its kind"
         },
         {
-          "name": "Pan Lid",
-          "path": "/items/pan-lid",
-          "detail": "Shield, 0.07% historical rate"
+          "name": "Sapphire Ore",
+          "path": "/items/sapphire-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
         },
         {
-          "name": "Red Burgler",
-          "path": "/items/red-burgler",
-          "detail": "Hat, 0.15% historical rate"
+          "name": "Silver Ore",
+          "path": "/items/silver-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
         },
         {
-          "name": "Red Legolia",
-          "path": "/items/red-legolia",
-          "detail": "Topwear, 0.08% historical rate"
-        },
-        {
-          "name": "Red Legolia Pants",
-          "path": "/items/red-legolia-pants",
-          "detail": "Bottomwear, 0.08% historical rate"
-        },
-        {
-          "name": "Shield DEF Scroll: Greater",
-          "path": "/items/shield-def-scroll-greater",
-          "detail": "Shield scrolls, 0.03% historical rate"
-        },
-        {
-          "name": "Sky Blue Umbrella",
-          "path": "/items/sky-blue-umbrella",
-          "detail": "One-handed sword, 0.07% historical rate"
+          "name": "Star Earrings",
+          "path": "/items/star-earrings",
+          "detail": "Earring, about 0.22%, usual for its kind"
         },
         {
           "name": "Star Pixie's Starpiece",
           "path": "/items/star-pixie-s-starpiece",
-          "detail": "Monster drops, 60% historical rate"
-        },
-        {
-          "name": "Steel Missel",
-          "path": "/items/steel-missel",
-          "detail": "Gloves, 0.1% historical rate"
+          "detail": "Monster drops, about 41%, usual for its kind"
         },
         {
           "name": "Stiff Feather",
           "path": "/items/stiff-feather",
-          "detail": "Crafting materials, 20% historical rate"
+          "detail": "Crafting materials, about 3.2%, usual for its kind"
         },
         {
           "name": "The Magic Rock",
           "path": "/items/the-magic-rock",
-          "detail": "Magic rocks, 1% historical rate"
-        },
-        {
-          "name": "Traus",
-          "path": "/items/traus",
-          "detail": "One-handed sword, 0.07% historical rate"
-        },
-        {
-          "name": "Vaulter 2000",
-          "path": "/items/vaulter-2000",
-          "detail": "Bow, 0.05% historical rate"
+          "detail": "Magic rocks"
         },
         {
           "name": "White Potion",
           "path": "/items/white-potion",
-          "detail": "Potions, 10% historical rate"
+          "detail": "Potions, about 2.4%, usual for its kind"
         },
         {
           "name": "Wisdom Crystal Ore",
           "path": "/items/wisdom-crystal-ore",
-          "detail": "Crafting materials, 1% historical rate"
+          "detail": "Crafting materials, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Zeco",
+          "path": "/items/zeco",
+          "detail": "Spear, about 0.22%, usual for its kind"
         }
       ],
-      "total": 25
+      "total": 18
     }
   ]
 }

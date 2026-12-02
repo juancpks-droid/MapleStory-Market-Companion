@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/leaf",
+  "kind": "item",
+  "name": "Leaf",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/leaf",
+  "checkedAt": "2026-12-02T07:05:34.357Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Monster drops"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "11 mesos"
+    },
+    {
+      "label": "Stack limit",
+      "value": "200"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Dark Stump",
+          "path": "/monsters/dark-stump",
+          "detail": "Level 11, 47% drop rate, 118 kills counted"
+        },
+        {
+          "name": "Stumpy",
+          "path": "/monsters/stumpy",
+          "detail": "Level 35"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Needed for quests",
+      "links": [
+        {
+          "name": "Donating to Kerning City (Leaf)",
+          "path": "/quests/donating-to-kerning-city-506121",
+          "detail": "Level 12"
+        },
+        {
+          "name": "Dr. Betty's Research on Plants (Progress on Fossil Research)",
+          "path": "/quests/progress-on-fossil-research",
+          "detail": "Level 17"
+        },
+        {
+          "name": "Fixing Blackbull's House",
+          "path": "/quests/fixing-blackbull-s-house",
+          "detail": "Level 11"
+        },
+        {
+          "name": "Francois in Need of an Apprentice",
+          "path": "/quests/francois-in-need-of-an-apprentice",
+          "detail": "Level 10"
+        },
+        {
+          "name": "I Need Help on My Homework!",
+          "path": "/quests/i-need-help-on-my-homework",
+          "detail": "Level 10"
+        },
+        {
+          "name": "Maya and the Weird Medicine (Getting Arcon's Blood)",
+          "path": "/quests/getting-arcon-s-blood",
+          "detail": "Level 21"
+        },
+        {
+          "name": "Nella & Kerning City Citizen's Request (Shumi's Request)",
+          "path": "/quests/shumi-s-request",
+          "detail": "Level 10"
+        }
+      ],
+      "total": 7
+    },
+    {
+      "title": "Used in crafting",
+      "links": [
+        {
+          "name": "Green Winter Hat",
+          "path": "/recipes/craft-green-winter-hat",
+          "detail": ""
+        },
+        {
+          "name": "Processed Cloth (from Leaf + Leaf)",
+          "path": "/recipes/craft-processed-cloth-2-1-1",
+          "detail": ""
+        }
+      ],
+      "total": 2
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "path": "/monsters/jr-boogie-2",
+  "kind": "monster",
+  "name": "Jr. Boogie 2",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/monsters/jr-boogie-2",
+  "checkedAt": "2026-12-02T07:05:31.358Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Level",
+      "value": "35"
+    },
+    {
+      "label": "HP",
+      "value": "1,395"
+    },
+    {
+      "label": "EXP",
+      "value": "69"
+    },
+    {
+      "label": "MP",
+      "value": "300"
+    },
+    {
+      "label": "Attack",
+      "value": "154"
+    },
+    {
+      "label": "Defense",
+      "value": "50"
+    },
+    {
+      "label": "Accuracy",
+      "value": "125"
+    },
+    {
+      "label": "Avoidability",
+      "value": "26"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Where it spawns",
+      "links": [
+        {
+          "name": "Sleepy Dungeon V",
+          "path": "/maps/sleepy-dungeon-v",
+          "detail": "Victoria Island, 5 spawn points"
+        },
+        {
+          "name": "Perilous Descent I",
+          "path": "/maps/perilous-descent-i",
+          "detail": "Victoria Island, 3 spawn points"
+        },
+        {
+          "name": "Sleepy Dungeon IV",
+          "path": "/maps/sleepy-dungeon-iv",
+          "detail": "Victoria Island, 3 spawn points"
+        },
+        {
+          "name": "Land of Wild Boar",
+          "path": "/maps/land-of-wild-boar",
+          "detail": "Victoria Island, 3 spawn points"
+        },
+        {
+          "name": "The Cave of Evil Eye I",
+          "path": "/maps/the-cave-of-evil-eye-i",
+          "detail": "Victoria Island, 2 spawn points"
+        },
+        {
+          "name": "Drake Hunting Ground",
+          "path": "/maps/drake-hunting-ground",
+          "detail": "Victoria Island, 2 spawn points"
+        },
+        {
+          "name": "Decayed Tunnel II",
+          "path": "/maps/decayed-tunnel-ii",
+          "detail": "Victoria Island, 2 spawn points"
+        },
+        {
+          "name": "The Cave of Evil Eye IV",
+          "path": "/maps/the-cave-of-evil-eye-iv",
+          "detail": "Victoria Island, 2 spawn points"
+        },
+        {
+          "name": "The Cave of Evil Eye II",
+          "path": "/maps/the-cave-of-evil-eye-ii",
+          "detail": "Victoria Island, 2 spawn points"
+        },
+        {
+          "name": "The Cave of Evil Eye III",
+          "path": "/maps/the-cave-of-evil-eye-iii",
+          "detail": "Victoria Island, 2 spawn points"
+        },
+        {
+          "name": "Deep Ant Tunnel I",
+          "path": "/maps/deep-ant-tunnel-i",
+          "detail": "Victoria Island, 2 spawn points"
+        },
+        {
+          "name": "Parched Land",
+          "path": "/maps/parched-land",
+          "detail": "Victoria Island, 1 spawn point"
+        },
+        {
+          "name": "The Grave of Mushmom",
+          "path": "/maps/the-grave-of-mushmom",
+          "detail": "Victoria Island, 2 spawn points"
+        },
+        {
+          "name": "B3 <Subway Depot>",
+          "path": "/maps/b3-subway-depot",
+          "detail": "Victoria Island, 1 spawn point"
+        }
+      ],
+      "total": 14
+    },
+    {
+      "title": "Drops",
+      "links": [
+        {
+          "name": "Blue Potion",
+          "path": "/items/blue-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Bronze Guardian",
+          "path": "/items/bronze-guardian",
+          "detail": "Claw, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Earring LUK Scroll: Greater",
+          "path": "/items/earring-luk-scroll-greater",
+          "detail": "Earring scrolls"
+        },
+        {
+          "name": "Fragment of Magic",
+          "path": "/items/fragment-of-magic",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Garnet Ore",
+          "path": "/items/garnet-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Iron Ore",
+          "path": "/items/iron-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Jr. Boogie Horn",
+          "path": "/items/jr-boogie-horn",
+          "detail": "Monster drops, about 41%, usual for its kind"
+        },
+        {
+          "name": "Orange Potion",
+          "path": "/items/orange-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Wizard Wand",
+          "path": "/items/wizard-wand",
+          "detail": "Wand, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 9
+    }
+  ]
+}

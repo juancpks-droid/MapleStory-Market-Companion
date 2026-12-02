@@ -618,6 +618,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/brazillian-paint-brazil",
+      "name": "Brazillian Paint (Brazil)",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-bronze-chain-boots",
       "name": "Bronze Chain Boots",
       "kind": "recipe"
@@ -648,6 +653,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/recipes/craft-bronze-missel",
+      "name": "Bronze Missel",
+      "kind": "recipe"
+    },
+    {
       "path": "/items/bronze-ore",
       "name": "Bronze Ore",
       "kind": "item"
@@ -656,6 +666,11 @@
       "path": "/items/bronze-pride",
       "name": "Bronze Pride",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-bronze-pride",
+      "name": "Bronze Pride",
+      "kind": "recipe"
     },
     {
       "path": "/recipes/craft-bronze-scaler",
@@ -806,6 +821,11 @@
       "path": "/monsters/buffy",
       "name": "Buffy",
       "kind": "monster"
+    },
+    {
+      "path": "/items/bundes-paint-germany",
+      "name": "Bundes Paint (Germany)",
+      "kind": "item"
     },
     {
       "path": "/quests/camila-s-gem",
@@ -1268,6 +1288,11 @@
       "kind": "map"
     },
     {
+      "path": "/items/england-face-painting",
+      "name": "England Face Painting",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/evil-eye",
       "name": "Evil Eye",
       "kind": "monster"
@@ -1276,6 +1301,11 @@
       "path": "/items/eye-scar",
       "name": "Eye Scar",
       "kind": "item"
+    },
+    {
+      "path": "/monsters/fairy-3",
+      "name": "Fairy 3",
+      "kind": "monster"
     },
     {
       "path": "/quests/how-to-enjoy-mushrooms",
@@ -1778,6 +1808,11 @@
       "kind": "monster"
     },
     {
+      "path": "/monsters/jr-boogie-2",
+      "name": "Jr. Boogie 2",
+      "kind": "monster"
+    },
+    {
       "path": "/monsters/jr-cellion",
       "name": "Jr. Cellion",
       "kind": "monster"
@@ -1901,6 +1936,11 @@
       "path": "/monsters/lazy-buffy",
       "name": "Lazy Buffy",
       "kind": "monster"
+    },
+    {
+      "path": "/items/leaf",
+      "name": "Leaf",
+      "kind": "item"
     },
     {
       "path": "/items/leather",
@@ -3173,6 +3213,11 @@
       "kind": "map"
     },
     {
+      "path": "/items/tri-color-paint-france",
+      "name": "Tri-color Paint (France)",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/trixter",
       "name": "Trixter",
       "kind": "monster"
@@ -3265,6 +3310,11 @@
     {
       "path": "/items/white-anakamoon",
       "name": "White Anakamoon",
+      "kind": "item"
+    },
+    {
+      "path": "/items/white-bread",
+      "name": "White Bread",
       "kind": "item"
     },
     {
