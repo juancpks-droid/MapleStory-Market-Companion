@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1442006",
+    "name": "Iron Ball",
+    "id": "1442006",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-03T11:48:52.140Z",
+  "data": {
+    "sell": 3500,
+    "buy": 7000,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/iron-ball",
+    "checkedAt": "2026-12-03T11:48:52.140Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/iron-ball",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

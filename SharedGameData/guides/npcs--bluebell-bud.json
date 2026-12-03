@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "path": "/npcs/bluebell-bud",
+  "kind": "npc",
+  "name": "Bluebell Bud",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/npcs/bluebell-bud",
+  "checkedAt": "2026-12-03T11:48:31.326Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [],
+  "sections": [
+    {
+      "title": "Where to find them",
+      "links": [
+        {
+          "name": "Forgotten Hollow",
+          "path": "/maps/forgotten-hollow",
+          "detail": "Victoria Island"
+        },
+        {
+          "name": "Sleepy Dungeon I",
+          "path": "/maps/sleepy-dungeon-i",
+          "detail": "Victoria Island"
+        }
+      ],
+      "total": 2
+    }
+  ]
+}

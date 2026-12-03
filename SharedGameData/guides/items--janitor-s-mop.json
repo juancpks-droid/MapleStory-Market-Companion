@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/janitor-s-mop",
+  "kind": "item",
+  "name": "Janitor's Mop",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/janitor-s-mop",
+  "checkedAt": "2026-12-03T11:48:43.138Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Polearm"
+    },
+    {
+      "label": "Required level",
+      "value": "25"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior, Bowman, Thief"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+50"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "5,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "45"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Janitor's Mop",
+          "path": "/recipes/craft-janitor-s-mop",
+          "detail": "Crafting skill level 5"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Used in crafting",
+      "links": [
+        {
+          "name": "Indigo Mop",
+          "path": "/recipes/craft-indigo-mop",
+          "detail": ""
+        },
+        {
+          "name": "Yellow Mop",
+          "path": "/recipes/craft-yellow-mop",
+          "detail": ""
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Studded Polearm",
+          "path": "/items/studded-polearm",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Mithril Pole Arm",
+          "path": "/items/mithril-pole-arm",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Iron Ball",
+          "path": "/items/iron-ball",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Axe Pole Arm",
+          "path": "/items/axe-pole-arm",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Pole Arm",
+          "path": "/items/pole-arm",
+          "detail": "Level 10"
+        },
+        {
+          "name": "Crescent Polearm",
+          "path": "/items/crescent-polearm",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Indigo Mop",
+          "path": "/items/indigo-mop",
+          "detail": "Level 45"
+        },
+        {
+          "name": "White Mop",
+          "path": "/items/white-mop",
+          "detail": "Level 45"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

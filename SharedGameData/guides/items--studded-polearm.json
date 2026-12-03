@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/studded-polearm",
+  "kind": "item",
+  "name": "Studded Polearm",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/studded-polearm",
+  "checkedAt": "2026-12-03T11:48:46.174Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Polearm"
+    },
+    {
+      "label": "Required level",
+      "value": "20"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+42"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "4,500 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "13500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "45"
+    },
+    {
+      "label": "Required DEX",
+      "value": "20"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Wooden Mask",
+          "path": "/monsters/wooden-mask",
+          "detail": "Level 23, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "River's Shop",
+          "path": "/shops/river-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Iron Ball",
+          "path": "/items/iron-ball",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Janitor's Mop",
+          "path": "/items/janitor-s-mop",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Pole Arm",
+          "path": "/items/pole-arm",
+          "detail": "Level 10"
+        },
+        {
+          "name": "Mithril Pole Arm",
+          "path": "/items/mithril-pole-arm",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Axe Pole Arm",
+          "path": "/items/axe-pole-arm",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Crescent Polearm",
+          "path": "/items/crescent-polearm",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Indigo Mop",
+          "path": "/items/indigo-mop",
+          "detail": "Level 45"
+        },
+        {
+          "name": "White Mop",
+          "path": "/items/white-mop",
+          "detail": "Level 45"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

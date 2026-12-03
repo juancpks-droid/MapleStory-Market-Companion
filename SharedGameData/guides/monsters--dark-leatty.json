@@ -5,7 +5,7 @@
   "name": "Dark Leatty",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/monsters/dark-leatty",
-  "checkedAt": "2026-10-20T09:56:21.959Z",
+  "checkedAt": "2026-12-03T11:48:10.194Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -71,87 +71,77 @@
       "title": "Drops",
       "links": [
         {
-          "name": "Blue Pole-Feather Hat",
-          "path": "/items/blue-pole-feather-hat",
-          "detail": "Hat, 0.15% historical rate"
+          "name": "Animal Fur Bundle",
+          "path": "/items/animal-fur-bundle",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
         },
         {
-          "name": "Blue Potion (for Olaf's Training: Olaf's First Training)",
+          "name": "Arrows for Bows",
+          "path": "/items/arrows-for-bows",
+          "detail": "Arrows for bows, about 1.1%, usual for its kind"
+        },
+        {
+          "name": "Arrows for Crossbows",
+          "path": "/items/arrows-for-crossbows",
+          "detail": "Arrows for crossbows, about 1.1%, usual for its kind"
+        },
+        {
+          "name": "Blue Jangoon Armor",
+          "path": "/items/blue-jangoon-armor",
+          "detail": "Topwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Moon (Earring)",
+          "path": "/items/blue-moon",
+          "detail": "Earring, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Potion",
           "path": "/items/blue-potion",
-          "detail": "Potions, 10% historical rate"
+          "detail": "Potions, about 2.4%, usual for its kind"
         },
         {
-          "name": "Dark Briggon",
-          "path": "/items/dark-briggon",
-          "detail": "Gloves, 0.1% historical rate"
-        },
-        {
-          "name": "Dark Chaos Robe",
-          "path": "/items/dark-chaos-robe",
-          "detail": "Overall, 0.07% historical rate"
-        },
-        {
-          "name": "Dark Guise",
-          "path": "/items/dark-guise",
-          "detail": "Hat, 0.15% historical rate"
+          "name": "Dark Engrit",
+          "path": "/items/dark-engrit",
+          "detail": "Overall, about 0.22%, usual for its kind"
         },
         {
           "name": "Dark Leatty Furball",
           "path": "/items/dark-leatty-furball",
-          "detail": "Monster drops, 60% historical rate"
+          "detail": "Monster drops, about 41%, usual for its kind"
         },
         {
-          "name": "Dark Legolia",
-          "path": "/items/dark-legolia",
-          "detail": "Topwear, 0.08% historical rate"
+          "name": "Dexterity Crystal Ore",
+          "path": "/items/dexterity-crystal-ore",
+          "detail": "Crafting materials, about 3.2%, usual for its kind"
         },
         {
-          "name": "Dark Legolia Pants",
-          "path": "/items/dark-legolia-pants",
-          "detail": "Bottomwear, 0.08% historical rate"
+          "name": "Diamond Ore",
+          "path": "/items/diamond-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
         },
         {
-          "name": "Gephart",
-          "path": "/items/gephart",
-          "detail": "Dagger, 0.05% historical rate"
+          "name": "Orange Potion",
+          "path": "/items/orange-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
         },
         {
-          "name": "Green White-Lined Boots",
-          "path": "/items/green-white-lined-boots",
-          "detail": "Shoes, 0.08% historical rate"
+          "name": "Red Whitebottom Boots",
+          "path": "/items/red-whitebottom-boots",
+          "detail": "Shoes, about 0.22%, usual for its kind"
         },
         {
-          "name": "Purple Moonlight",
-          "path": "/items/purple-moonlight",
-          "detail": "Overall, 0.07% historical rate"
-        },
-        {
-          "name": "Scimitar",
-          "path": "/items/scimitar",
-          "detail": "Two-handed sword, 0.07% historical rate"
+          "name": "Silver Ore",
+          "path": "/items/silver-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
         },
         {
           "name": "The Summoning Rock",
           "path": "/items/the-summoning-rock",
-          "detail": "Magic rocks, 1% historical rate"
-        },
-        {
-          "name": "Topwear DEF Scroll: Greater",
-          "path": "/items/topwear-def-scroll-greater",
-          "detail": "Topwear scrolls, 0.03% historical rate"
-        },
-        {
-          "name": "White Potion",
-          "path": "/items/white-potion",
-          "detail": "Potions, 10% historical rate"
-        },
-        {
-          "name": "Wisdom Crystal Ore",
-          "path": "/items/wisdom-crystal-ore",
-          "detail": "Crafting materials, 1% historical rate"
+          "detail": "Magic rocks"
         }
       ],
-      "total": 16
+      "total": 14
     }
   ]
 }

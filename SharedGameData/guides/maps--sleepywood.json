@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "path": "/maps/sleepywood",
+  "kind": "map",
+  "name": "Sleepywood",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/maps/sleepywood",
+  "checkedAt": "2026-12-03T11:48:34.166Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Region",
+      "value": "Victoria Island"
+    },
+    {
+      "label": "Street",
+      "value": "Dungeon"
+    },
+    {
+      "label": "Type",
+      "value": "Town"
+    }
+  ],
+  "sections": [
+    {
+      "title": "NPCs",
+      "links": [
+        {
+          "name": "Arcane Station",
+          "path": "/npcs/arcane-station",
+          "detail": ""
+        },
+        {
+          "name": "Chrishrama",
+          "path": "/npcs/chrishrama",
+          "detail": "Arcforger"
+        },
+        {
+          "name": "Eurek the Alchemist",
+          "path": "/npcs/eurek-the-alchemist",
+          "detail": ""
+        },
+        {
+          "name": "Mr. Oh",
+          "path": "/npcs/mr-oh",
+          "detail": "Storage Keeper"
+        },
+        {
+          "name": "Mysterious Statue",
+          "path": "/npcs/mysterious-statue",
+          "detail": ""
+        },
+        {
+          "name": "Regular Cab",
+          "path": "/npcs/regular-cab",
+          "detail": ""
+        },
+        {
+          "name": "Sabitrama",
+          "path": "/npcs/sabitrama",
+          "detail": ""
+        }
+      ],
+      "total": 7
+    },
+    {
+      "title": "Connected maps",
+      "links": [
+        {
+          "name": "Ant Tunnel I",
+          "path": "/maps/ant-tunnel-i",
+          "detail": "Dungeon"
+        },
+        {
+          "name": "Sleepy Dungeon I",
+          "path": "/maps/sleepy-dungeon-i",
+          "detail": "Dungeon"
+        },
+        {
+          "name": "Sleepywood",
+          "path": "/maps/sleepywood",
+          "detail": "Dungeon"
+        },
+        {
+          "name": "Sleepywood Hotel",
+          "path": "/maps/sleepywood-hotel",
+          "detail": "Dungeon"
+        },
+        {
+          "name": "Swampy Land in a Deep Forest",
+          "path": "/maps/swampy-land-in-a-deep-forest",
+          "detail": "Dungeon"
+        }
+      ],
+      "total": 5
+    },
+    {
+      "title": "Quests set here",
+      "links": [
+        {
+          "name": "[Deep Forest of Patience] John's Present (John's Pink Flower Basket)",
+          "path": "/quests/deep-forest-of-patience-john-s-pink-flower-basket",
+          "detail": "Level 65"
+        },
+        {
+          "name": "[Forest of Patience] Sabitrama and the Mysterious Medicine (Sabitrama and the Diet Medicine)",
+          "path": "/quests/forest-of-patience-sabitrama-and-the-diet-medicine",
+          "detail": "Level 25"
+        },
+        {
+          "name": "[Forest of Patience] Sabitrama and the Mysterious Medicine (Sabitrama's Anti-Aging Medicine)",
+          "path": "/quests/forest-of-patience-sabitrama-s-anti-aging-medicine",
+          "detail": "Level 50"
+        },
+        {
+          "name": "An Arcforger in My Own Right!",
+          "path": "/quests/an-arcforger-in-my-own-right",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Building a New House For Blackbull",
+          "path": "/quests/building-a-new-house-for-blackbull",
+          "detail": "Level 48"
+        },
+        {
+          "name": "Caretaker's Ledger (Repairing the Book)",
+          "path": "/quests/repairing-the-book",
+          "detail": "Level 28"
+        },
+        {
+          "name": "Chrishrama in Need of an Apprentice",
+          "path": "/quests/chrishrama-in-need-of-an-apprentice",
+          "detail": "Level 10"
+        },
+        {
+          "name": "Chrishrama in Need of Help",
+          "path": "/quests/chrishrama-in-need-of-help",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Manji's Old Gladius (Old Gladius)",
+          "path": "/quests/old-gladius",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Manji's Old Gladius (Reawakening the Gladius)",
+          "path": "/quests/reawakening-the-gladius",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Maya and Her Peculiar Savior (A Man Atoning)",
+          "path": "/quests/a-man-atoning",
+          "detail": "Level 47"
+        },
+        {
+          "name": "Maya and Her Peculiar Savior (A Name on a Note)",
+          "path": "/quests/a-name-on-a-note",
+          "detail": "Level 47"
+        },
+        {
+          "name": "Maya and Her Peculiar Savior (A Price to Pay)",
+          "path": "/quests/a-price-to-pay",
+          "detail": "Level 47"
+        },
+        {
+          "name": "Mr. Wetbottom's Secret Book (A Clue to the Secret Book)",
+          "path": "/quests/a-clue-to-the-secret-book",
+          "detail": "Level 32"
+        },
+        {
+          "name": "Sleepless in Sleepywood (The Chime That Rings Alone)",
+          "path": "/quests/the-chime-that-rings-alone",
+          "detail": "Level 22"
+        },
+        {
+          "name": "The Cold Spring (A Patient Hunger)",
+          "path": "/quests/a-patient-hunger",
+          "detail": "Level 40"
+        },
+        {
+          "name": "The Cold Spring (Faces in the Dark)",
+          "path": "/quests/faces-in-the-dark",
+          "detail": "Level 40"
+        },
+        {
+          "name": "The Mushmom Who Woke",
+          "path": "/quests/the-mushmom-who-woke",
+          "detail": "Level 54"
+        }
+      ],
+      "total": 18
+    }
+  ]
+}

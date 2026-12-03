@@ -5,7 +5,7 @@
   "name": "Zombie Lupin",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/monsters/zombie-lupin",
-  "checkedAt": "2026-10-20T09:56:18.906Z",
+  "checkedAt": "2026-12-03T11:48:07.214Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "label": "Defense",
-      "value": "0"
+      "value": "5"
     },
     {
       "label": "Accuracy",
@@ -83,141 +83,165 @@
           "name": "The Forest of Evil I",
           "path": "/maps/the-forest-of-evil-i",
           "detail": "Victoria Island, 11 spawn points"
+        },
+        {
+          "name": "Decayed Tunnel II",
+          "path": "/maps/decayed-tunnel-ii",
+          "detail": "Victoria Island, 7 spawn points"
+        },
+        {
+          "name": "The Valley of Death",
+          "path": "/maps/the-valley-of-death",
+          "detail": "Victoria Island, 7 spawn points"
+        },
+        {
+          "name": "Precipice of Darkness",
+          "path": "/maps/precipice-of-darkness",
+          "detail": "Victoria Island, 7 spawn points"
         }
       ],
-      "total": 7
+      "total": 10
     },
     {
-      "title": "Reported drops",
+      "title": "Drops",
       "links": [
+        {
+          "name": "Adamantium Knuckle",
+          "path": "/items/adamantium-knuckle",
+          "detail": "Gloves, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Amethyst Ore",
+          "path": "/items/amethyst-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Animal Fur Bundle",
+          "path": "/items/animal-fur-bundle",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Arrows for Bows",
+          "path": "/items/arrows-for-bows",
+          "detail": "Arrows for bows, about 1.1%, usual for its kind"
+        },
+        {
+          "name": "Arrows for Crossbows",
+          "path": "/items/arrows-for-crossbows",
+          "detail": "Arrows for crossbows, about 1.1%, usual for its kind"
+        },
+        {
+          "name": "Black Magic Shoes",
+          "path": "/items/black-magic-shoes",
+          "detail": "Shoes, about 0.22%, usual for its kind"
+        },
         {
           "name": "Black Napoleon",
           "path": "/items/black-napoleon",
-          "detail": "Cape"
+          "detail": "Cape, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Jewelry Boots",
+          "path": "/items/blue-jewelry-boots",
+          "detail": "Shoes, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Moonlight",
+          "path": "/items/blue-moonlight",
+          "detail": "Overall, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Potion",
+          "path": "/items/blue-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Cape LUK Scroll: Greater",
+          "path": "/items/cape-luk-scroll-greater",
+          "detail": "Cape scrolls"
+        },
+        {
+          "name": "Cass",
+          "path": "/items/cass",
+          "detail": "Dagger, about 0.22%, usual for its kind"
         },
         {
           "name": "Cursed Doll",
           "path": "/items/cursed-doll",
-          "detail": "Monster drops, 60% historical rate"
+          "detail": "Monster drops, about 41%, usual for its kind"
+        },
+        {
+          "name": "Dagger Attack Scroll: Greater",
+          "path": "/items/dagger-attack-scroll-greater",
+          "detail": "Dagger scrolls"
+        },
+        {
+          "name": "Heckler",
+          "path": "/items/heckler",
+          "detail": "Crossbow, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Leather",
+          "path": "/items/leather",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
         },
         {
           "name": "Lionheart",
           "path": "/items/lionheart",
-          "detail": "Two-handed sword"
+          "detail": "Two-handed sword, about 0.22%, usual for its kind"
         },
         {
-          "name": "White Potion",
-          "path": "/items/white-potion",
-          "detail": "Potions, 10% historical rate"
-        }
-      ],
-      "total": 4
-    },
-    {
-      "title": "Older-version drops",
-      "links": [
-        {
-          "name": "Arc Staff",
-          "path": "/items/arc-staff",
-          "detail": "Staff, 0.07% historical rate"
+          "name": "Niam",
+          "path": "/items/niam",
+          "detail": "Two-handed axe, about 0.22%, usual for its kind"
         },
         {
-          "name": "Black Jangoon Armor",
-          "path": "/items/black-jangoon-armor",
-          "detail": "Topwear, 0.08% historical rate"
+          "name": "Orihalcon Ore",
+          "path": "/items/orihalcon-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
         },
         {
-          "name": "Black Jangoon Skirt",
-          "path": "/items/black-jangoon-skirt",
-          "detail": "Bottomwear, 0.08% historical rate"
+          "name": "Purple Moonlight",
+          "path": "/items/purple-moonlight",
+          "detail": "Overall, about 0.22%, usual for its kind"
         },
         {
-          "name": "Blood Avarice",
-          "path": "/items/blood-avarice",
-          "detail": "Claw, 0.05% historical rate"
+          "name": "Purple Shadow",
+          "path": "/items/purple-shadow",
+          "detail": "Topwear, about 0.22%, usual for its kind"
         },
         {
-          "name": "Blue Potion (for Olaf's Training: Olaf's First Training)",
-          "path": "/items/blue-potion",
-          "detail": "Potions, 10% historical rate"
+          "name": "Purple Shadow Pants",
+          "path": "/items/purple-shadow-pants",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
         },
         {
-          "name": "Bronze Wolfskin",
-          "path": "/items/bronze-wolfskin",
-          "detail": "Gloves, 0.1% historical rate"
+          "name": "Red Lutia",
+          "path": "/items/red-lutia",
+          "detail": "Gloves, about 0.22%, usual for its kind"
         },
         {
-          "name": "Brown Guiltian",
-          "path": "/items/brown-guiltian",
-          "detail": "Hat, 0.15% historical rate"
+          "name": "Red Noel",
+          "path": "/items/red-noel",
+          "detail": "Gloves, about 0.22%, usual for its kind"
         },
         {
-          "name": "Dark Legolia",
-          "path": "/items/dark-legolia",
-          "detail": "Topwear, 0.08% historical rate"
-        },
-        {
-          "name": "Dark Pilfer",
-          "path": "/items/dark-pilfer",
-          "detail": "Hat, 0.15% historical rate"
-        },
-        {
-          "name": "Dark Starlight",
-          "path": "/items/dark-starlight",
-          "detail": "Overall, 0.07% historical rate"
-        },
-        {
-          "name": "Emerald Fitted Mail",
-          "path": "/items/emerald-fitted-mail",
-          "detail": "Overall, 0.07% historical rate"
-        },
-        {
-          "name": "Green Legolier",
-          "path": "/items/green-legolier",
-          "detail": "Topwear, 0.08% historical rate"
-        },
-        {
-          "name": "Green Legolier Pants",
-          "path": "/items/green-legolier-pants",
-          "detail": "Bottomwear, 0.08% historical rate"
-        },
-        {
-          "name": "Purple Avenger",
-          "path": "/items/purple-avenger",
-          "detail": "Overall, 0.07% historical rate"
-        },
-        {
-          "name": "Rower",
-          "path": "/items/rower",
-          "detail": "Crossbow, 0.05% historical rate"
-        },
-        {
-          "name": "Shinkita",
-          "path": "/items/shinkita",
-          "detail": "Dagger, 0.05% historical rate"
-        },
-        {
-          "name": "Silver Crow",
-          "path": "/items/silver-crow",
-          "detail": "Crossbow, 0.05% historical rate"
+          "name": "Star Earrings",
+          "path": "/items/star-earrings",
+          "detail": "Earring, about 0.22%, usual for its kind"
         },
         {
           "name": "Stiff Feather",
           "path": "/items/stiff-feather",
-          "detail": "Crafting materials, 20% historical rate"
+          "detail": "Crafting materials, about 3.2%, usual for its kind"
         },
         {
-          "name": "The Nine Dragons",
-          "path": "/items/the-nine-dragons",
-          "detail": "Polearm, 0.07% historical rate"
-        },
-        {
-          "name": "Yellow Jangoon Armor",
-          "path": "/items/yellow-jangoon-armor",
-          "detail": "Topwear, 0.08% historical rate"
+          "name": "White Potion",
+          "path": "/items/white-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
         }
       ],
-      "total": 20
+      "total": 27
     },
     {
       "title": "Quests that need it",

@@ -193,6 +193,11 @@
       "kind": "item"
     },
     {
+      "path": "/recipes/craft-axe-pole-arm",
+      "name": "Axe Pole Arm",
+      "kind": "recipe"
+    },
+    {
       "path": "/monsters/axe-stump",
       "name": "Axe Stump",
       "kind": "monster"
@@ -601,6 +606,11 @@
       "path": "/recipes/craft-blue-willow",
       "name": "Blue Willow",
       "kind": "recipe"
+    },
+    {
+      "path": "/npcs/bluebell-bud",
+      "name": "Bluebell Bud",
+      "kind": "npc"
     },
     {
       "path": "/items/blush",
@@ -1768,6 +1778,11 @@
       "kind": "map"
     },
     {
+      "path": "/items/iron-ball",
+      "name": "Iron Ball",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/iron-hog",
       "name": "Iron Hog",
       "kind": "monster"
@@ -1791,6 +1806,11 @@
       "path": "/quests/jane-s-second-challenge",
       "name": "Jane the Alchemist (Jane's Second Challenge)",
       "kind": "quest"
+    },
+    {
+      "path": "/items/janitor-s-mop",
+      "name": "Janitor's Mop",
+      "kind": "item"
     },
     {
       "path": "/items/jester-mask",
@@ -2128,6 +2148,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/mithril-pole-arm",
+      "name": "Mithril Pole Arm",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-mithril-scaler",
       "name": "Mithril Scaler",
       "kind": "recipe"
@@ -2145,6 +2170,11 @@
     {
       "path": "/maps/monkey-forest-i",
       "name": "Monkey Forest I",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/monkey-forest-ii",
+      "name": "Monkey Forest II",
       "kind": "map"
     },
     {
@@ -2371,6 +2401,11 @@
       "path": "/quests/lucas-s-reply",
       "name": "Please bring this letter to Lucas (Lucas's Reply)",
       "kind": "quest"
+    },
+    {
+      "path": "/items/pole-arm",
+      "name": "Pole Arm",
+      "kind": "item"
     },
     {
       "path": "/items/power-crystal-ore",
@@ -2808,6 +2843,11 @@
       "kind": "map"
     },
     {
+      "path": "/maps/sleepywood",
+      "name": "Sleepywood",
+      "kind": "map"
+    },
+    {
       "path": "/monsters/slime",
       "name": "Slime",
       "kind": "monster"
@@ -2916,6 +2956,11 @@
       "path": "/monsters/stone-golem",
       "name": "Stone Golem",
       "kind": "monster"
+    },
+    {
+      "path": "/items/studded-polearm",
+      "name": "Studded Polearm",
+      "kind": "item"
     },
     {
       "path": "/monsters/stump",
@@ -3046,6 +3091,11 @@
       "path": "/quests/test-of-qualification-20102",
       "name": "The Magician's Next Journey (Test of Qualification)",
       "kind": "quest"
+    },
+    {
+      "path": "/items/the-nine-dragons",
+      "name": "The Nine Dragons",
+      "kind": "item"
     },
     {
       "path": "/maps/the-pig-beach",

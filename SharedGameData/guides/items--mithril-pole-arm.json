@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/mithril-pole-arm",
+  "kind": "item",
+  "name": "Mithril Pole Arm",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/mithril-pole-arm",
+  "checkedAt": "2026-12-03T11:48:40.143Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Polearm"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+55"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "6,500 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "26000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "65"
+    },
+    {
+      "label": "Required DEX",
+      "value": "30"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Horny Mushroom",
+          "path": "/monsters/horny-mushroom",
+          "detail": "Level 22, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "River's Shop",
+          "path": "/shops/river-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Janitor's Mop",
+          "path": "/items/janitor-s-mop",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Axe Pole Arm",
+          "path": "/items/axe-pole-arm",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Studded Polearm",
+          "path": "/items/studded-polearm",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Crescent Polearm",
+          "path": "/items/crescent-polearm",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Iron Ball",
+          "path": "/items/iron-ball",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Indigo Mop",
+          "path": "/items/indigo-mop",
+          "detail": "Level 45"
+        },
+        {
+          "name": "White Mop",
+          "path": "/items/white-mop",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Yellow Mop",
+          "path": "/items/yellow-mop",
+          "detail": "Level 45"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}
