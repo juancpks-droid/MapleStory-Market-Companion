@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/mystic-shield",
+  "kind": "item",
+  "name": "Mystic Shield",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/mystic-shield",
+  "checkedAt": "2026-12-04T18:11:37.253Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Shield"
+    },
+    {
+      "label": "Required level",
+      "value": "22"
+    },
+    {
+      "label": "Class",
+      "value": "Magician"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+20"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+42"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "4,400 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "34"
+    },
+    {
+      "label": "Required LUK",
+      "value": "12"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Fairy 1",
+          "path": "/monsters/fairy-1",
+          "detail": "Level 29, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Fairy 2",
+          "path": "/monsters/fairy-2",
+          "detail": "Level 29, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Fairy 3",
+          "path": "/monsters/fairy-3",
+          "detail": "Level 29, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Jurgen Wristguard",
+          "path": "/items/jurgen-wristguard",
+          "detail": "Level 22"
+        },
+        {
+          "name": "Nimble Wristguard",
+          "path": "/items/nimble-wristguard",
+          "detail": "Level 22"
+        },
+        {
+          "name": "Seclusion Wristguard",
+          "path": "/items/seclusion-wristguard",
+          "detail": "Level 22"
+        },
+        {
+          "name": "Mithril Buckler",
+          "path": "/items/mithril-buckler",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Red Triangular Shield",
+          "path": "/items/red-triangular-shield",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Steel Shield",
+          "path": "/items/steel-shield",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Red Cross Shield",
+          "path": "/items/red-cross-shield",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Pan Lid",
+          "path": "/items/pan-lid",
+          "detail": "Level 10"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

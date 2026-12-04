@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/esther-shield",
+  "kind": "item",
+  "name": "Esther Shield",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/esther-shield",
+  "checkedAt": "2026-12-04T18:11:19.295Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Shield"
+    },
+    {
+      "label": "Required level",
+      "value": "35"
+    },
+    {
+      "label": "Class",
+      "value": "Magician"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+28"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+55"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "10,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "60"
+    },
+    {
+      "label": "Required LUK",
+      "value": "25"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Battle Shield",
+          "path": "/items/battle-shield",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Red Cross Shield",
+          "path": "/items/red-cross-shield",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Adamantium Tower Shield",
+          "path": "/items/adamantium-tower-shield",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Mithril Tower Shield",
+          "path": "/items/mithril-tower-shield",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Steel Tower Shield",
+          "path": "/items/steel-tower-shield",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Red Triangular Shield",
+          "path": "/items/red-triangular-shield",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Jurgen Wristguard",
+          "path": "/items/jurgen-wristguard",
+          "detail": "Level 22"
+        },
+        {
+          "name": "Mystic Shield",
+          "path": "/items/mystic-shield",
+          "detail": "Level 22"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

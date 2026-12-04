@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/black-amoria-top",
+  "kind": "item",
+  "name": "Black Amoria Top",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/black-amoria-top",
+  "checkedAt": "2026-12-04T18:11:40.241Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Topwear"
+    },
+    {
+      "label": "Required level",
+      "value": "35"
+    },
+    {
+      "label": "Class",
+      "value": "Magician"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+28"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+33"
+    },
+    {
+      "label": "INT",
+      "value": "+1"
+    },
+    {
+      "label": "LUK",
+      "value": "+2"
+    },
+    {
+      "label": "Max HP",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "5,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "60"
+    },
+    {
+      "label": "Required LUK",
+      "value": "25"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Stone Golem",
+          "path": "/monsters/stone-golem",
+          "detail": "Level 56, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Knucklevest",
+          "path": "/items/black-knucklevest",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Amoria Top",
+          "path": "/items/blue-amoria-top",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Legolia",
+          "path": "/items/blue-legolia",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Legolier",
+          "path": "/items/blue-legolier",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Brown Legolia",
+          "path": "/items/brown-legolia",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Brown Legolier",
+          "path": "/items/brown-legolier",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Dark Legolia",
+          "path": "/items/dark-legolia",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Dark Legolier",
+          "path": "/items/dark-legolier",
+          "detail": "Level 35"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

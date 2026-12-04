@@ -5,7 +5,7 @@
   "name": "Black Hunter",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/black-hunter",
-  "checkedAt": "2026-10-20T09:56:33.937Z",
+  "checkedAt": "2026-12-04T18:10:58.317Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -66,9 +66,9 @@
       "title": "Dropped by",
       "links": [
         {
-          "name": "Mano",
-          "path": "/monsters/mano",
-          "detail": "Level 20, 1.5% historical rate"
+          "name": "Malady",
+          "path": "/monsters/malady",
+          "detail": "Level 55, about 0.22%, usual for its kind"
         }
       ],
       "total": 1

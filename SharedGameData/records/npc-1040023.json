@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-20T09:56:30.951Z",
+  "checkedAt": "2026-12-04T18:10:55.293Z",
   "data": {
     "sell": 2500,
     "buy": 7500,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/black-bennis-chainmail",
-    "checkedAt": "2026-10-20T09:56:30.951Z"
+    "checkedAt": "2026-12-04T18:10:55.293Z"
   },
   "provenance": {
     "source": "CCPLZ",

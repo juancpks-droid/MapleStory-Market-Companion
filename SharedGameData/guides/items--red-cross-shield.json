@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/red-cross-shield",
+  "kind": "item",
+  "name": "Red Cross Shield",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/red-cross-shield",
+  "checkedAt": "2026-12-04T18:11:22.231Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Shield"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+110"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "6,000 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "24000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "50"
+    },
+    {
+      "label": "Required DEX",
+      "value": "20"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Stone Golem",
+          "path": "/monsters/stone-golem",
+          "detail": "Level 56, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "River's Shop",
+          "path": "/shops/river-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Red Triangular Shield",
+          "path": "/items/red-triangular-shield",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Battle Shield",
+          "path": "/items/battle-shield",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Esther Shield",
+          "path": "/items/esther-shield",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Jurgen Wristguard",
+          "path": "/items/jurgen-wristguard",
+          "detail": "Level 22"
+        },
+        {
+          "name": "Mystic Shield",
+          "path": "/items/mystic-shield",
+          "detail": "Level 22"
+        },
+        {
+          "name": "Nimble Wristguard",
+          "path": "/items/nimble-wristguard",
+          "detail": "Level 22"
+        },
+        {
+          "name": "Seclusion Wristguard",
+          "path": "/items/seclusion-wristguard",
+          "detail": "Level 22"
+        },
+        {
+          "name": "Mithril Buckler",
+          "path": "/items/mithril-buckler",
+          "detail": "Level 20"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

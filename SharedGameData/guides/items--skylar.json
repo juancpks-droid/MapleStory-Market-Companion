@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/skylar",
+  "kind": "item",
+  "name": "Skylar",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/skylar",
+  "checkedAt": "2026-12-04T18:11:16.308Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Polearm"
+    },
+    {
+      "label": "Required level",
+      "value": "60"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+85"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "21,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "125"
+    },
+    {
+      "label": "Required DEX",
+      "value": "60"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "The Nine Dragons",
+          "path": "/items/the-nine-dragons",
+          "detail": "Level 50"
+        },
+        {
+          "name": "The Gold Dragon",
+          "path": "/items/the-gold-dragon",
+          "detail": "Level 70"
+        },
+        {
+          "name": "Indigo Mop",
+          "path": "/items/indigo-mop",
+          "detail": "Level 45"
+        },
+        {
+          "name": "White Mop",
+          "path": "/items/white-mop",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Yellow Mop",
+          "path": "/items/yellow-mop",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Crescent Polearm",
+          "path": "/items/crescent-polearm",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Axe Pole Arm",
+          "path": "/items/axe-pole-arm",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Mithril Pole Arm",
+          "path": "/items/mithril-pole-arm",
+          "detail": "Level 30"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

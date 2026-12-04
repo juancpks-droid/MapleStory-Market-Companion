@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1092002",
+    "name": "Red Cross Shield",
+    "id": "1092002",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-04T18:11:22.231Z",
+  "data": {
+    "sell": 6000,
+    "buy": 24000,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/red-cross-shield",
+    "checkedAt": "2026-12-04T18:11:22.231Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/red-cross-shield",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

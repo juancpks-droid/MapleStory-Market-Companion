@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1092029",
+    "name": "Esther Shield",
+    "id": "1092029",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-04T18:11:19.295Z",
+  "data": {
+    "sell": 10000,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/esther-shield",
+    "checkedAt": "2026-12-04T18:11:19.295Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/esther-shield",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

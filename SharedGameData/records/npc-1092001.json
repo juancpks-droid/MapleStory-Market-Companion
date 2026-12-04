@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1092001",
+    "name": "Red Triangular Shield",
+    "id": "1092001",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-04T18:11:31.261Z",
+  "data": {
+    "sell": 5000,
+    "buy": 15000,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/red-triangular-shield",
+    "checkedAt": "2026-12-04T18:11:31.261Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/red-triangular-shield",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

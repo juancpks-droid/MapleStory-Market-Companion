@@ -83,6 +83,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/adamantium-tower-shield",
+      "name": "Adamantium Tower Shield",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-adamantium-tower-shield",
       "name": "Adamantium Tower Shield",
       "kind": "recipe"
@@ -273,6 +278,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/black-amoria-top",
+      "name": "Black Amoria Top",
+      "kind": "item"
+    },
+    {
       "path": "/items/black-bennis-chainmail",
       "name": "Black Bennis Chainmail",
       "kind": "item"
@@ -420,6 +430,11 @@
     {
       "path": "/items/blood-moss-boots",
       "name": "Blood Moss Boots",
+      "kind": "item"
+    },
+    {
+      "path": "/items/blue-amoria-top",
+      "name": "Blue Amoria Top",
       "kind": "item"
     },
     {
@@ -1303,6 +1318,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/esther-shield",
+      "name": "Esther Shield",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/evil-eye",
       "name": "Evil Eye",
       "kind": "monster"
@@ -1873,6 +1893,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/jurgen-wristguard",
+      "name": "Jurgen Wristguard",
+      "kind": "item"
+    },
+    {
       "path": "/shops/karl-s-shop",
       "name": "Karl's Shop",
       "kind": "shop"
@@ -2158,6 +2183,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/mithril-tower-shield",
+      "name": "Mithril Tower Shield",
+      "kind": "item"
+    },
+    {
       "path": "/items/mithril-wolfskin",
       "name": "Mithril Wolfskin",
       "kind": "item"
@@ -2215,6 +2245,11 @@
     {
       "path": "/items/mushroom-spore",
       "name": "Mushroom Spore",
+      "kind": "item"
+    },
+    {
+      "path": "/items/mystic-shield",
+      "name": "Mystic Shield",
       "kind": "item"
     },
     {
@@ -2518,6 +2553,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/red-cross-shield",
+      "name": "Red Cross Shield",
+      "kind": "item"
+    },
+    {
       "path": "/items/red-doroness-robe",
       "name": "Red Doroness Robe",
       "kind": "item"
@@ -2600,6 +2640,11 @@
     {
       "path": "/items/red-tai",
       "name": "Red Tai",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-triangular-shield",
+      "name": "Red Triangular Shield",
       "kind": "item"
     },
     {
@@ -2816,6 +2861,11 @@
       "path": "/shops/silver-s-shop",
       "name": "Silver's Shop",
       "kind": "shop"
+    },
+    {
+      "path": "/items/skylar",
+      "name": "Skylar",
+      "kind": "item"
     },
     {
       "path": "/maps/sleepy-dungeon-i",
