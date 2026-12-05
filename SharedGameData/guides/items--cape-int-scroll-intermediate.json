@@ -5,7 +5,7 @@
   "name": "Cape INT Scroll: Intermediate",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/cape-int-scroll-intermediate",
-  "checkedAt": "2026-10-20T09:56:45.927Z",
+  "checkedAt": "2026-12-05T18:13:53.184Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -30,22 +30,12 @@
       "title": "Dropped by",
       "links": [
         {
-          "name": "Ice Sentinel",
-          "path": "/monsters/ice-sentinel",
-          "detail": "Level 30, 0.03% historical rate"
-        },
-        {
-          "name": "Mano",
-          "path": "/monsters/mano",
-          "detail": "Level 20, 0.3% historical rate"
-        },
-        {
-          "name": "Sentinel",
-          "path": "/monsters/sentinel",
-          "detail": "Level 30, 0.03% historical rate"
+          "name": "Clang",
+          "path": "/monsters/clang",
+          "detail": "Level 49"
         }
       ],
-      "total": 3
+      "total": 1
     },
     {
       "title": "Quest rewards",
@@ -54,9 +44,14 @@
           "name": "The Alligators at the Swamp (Taking Out the Alligators 2)",
           "path": "/quests/taking-out-the-alligators-2",
           "detail": "Level 48"
+        },
+        {
+          "name": "Where the Hero Fell",
+          "path": "/quests/where-the-hero-fell",
+          "detail": "Level 50"
         }
       ],
-      "total": 1
+      "total": 2
     },
     {
       "title": "Related items",

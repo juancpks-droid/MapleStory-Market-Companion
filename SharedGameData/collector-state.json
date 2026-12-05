@@ -1,18 +1,6 @@
 {
-  "cursor": 330,
+  "cursor": 336,
   "queue": [
-    "/items/blue-legolia",
-    "/items/blue-legolier",
-    "/items/brown-legolia",
-    "/items/brown-legolier",
-    "/items/dark-legolia",
-    "/items/dark-legolier",
-    "/recipes/craft-golden-pride",
-    "/recipes/craft-steel-pride",
-    "/items/black-jester",
-    "/items/blue-guise",
-    "/items/blue-hawkeye",
-    "/items/blue-jester",
     "/items/brown-guise",
     "/items/brown-hawkeye",
     "/items/brown-jester",
@@ -387,7 +375,6 @@
     "/items/cape-int-scroll-chaos",
     "/items/dagger-attack-scroll-lesser",
     "/items/dagger-attack-scroll-chaos",
-    "/items/black-sneak",
     "/items/blood-mesana",
     "/items/blue-savata",
     "/items/ocean-mesana",
@@ -2000,7 +1987,18 @@
     "/items/seclusion-wristguard",
     "/monsters/fairy-3",
     "/items/black-knucklevest",
-    "/items/black-amoria-top"
+    "/items/black-amoria-top",
+    "/items/yellow-belt",
+    "/items/blue-belt",
+    "/items/red-belt",
+    "/items/black-belt",
+    "/items/white-cookie-belt",
+    "/items/yellow-cookie-belt",
+    "/monsters/dark-stone-golem",
+    "/items/steel-pride",
+    "/items/black-jester",
+    "/items/blue-guise",
+    "/items/blue-hawkeye"
   ],
-  "priorityCursor": 0
+  "priorityCursor": 4
 }

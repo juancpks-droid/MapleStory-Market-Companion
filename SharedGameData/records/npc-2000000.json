@@ -7,13 +7,13 @@
     "category": "Use"
   },
   "kind": "npc",
-  "checkedAt": "2026-11-26T19:10:14.845Z",
+  "checkedAt": "2026-12-05T18:13:59.161Z",
   "data": {
     "sell": 5,
     "buy": 50,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/red-potion",
-    "checkedAt": "2026-11-26T19:10:14.845Z"
+    "checkedAt": "2026-12-05T18:13:59.161Z"
   },
   "provenance": {
     "source": "CCPLZ",

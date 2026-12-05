@@ -323,6 +323,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/black-jester",
+      "name": "Black Jester",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-black-justice-cape",
       "name": "Black Justice Cape",
       "kind": "recipe"
@@ -478,6 +483,16 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-guise",
+      "name": "Blue Guise",
+      "kind": "item"
+    },
+    {
+      "path": "/items/blue-hawkeye",
+      "name": "Blue Hawkeye",
+      "kind": "item"
+    },
+    {
       "path": "/items/blue-headband",
       "name": "Blue Headband",
       "kind": "item"
@@ -493,6 +508,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-jester",
+      "name": "Blue Jester",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-justice-cape",
       "name": "Blue Justice Cape",
       "kind": "recipe"
@@ -501,6 +521,16 @@
       "path": "/recipes/craft-blue-lappy-boots",
       "name": "Blue Lappy Boots",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/blue-legolia",
+      "name": "Blue Legolia",
+      "kind": "item"
+    },
+    {
+      "path": "/items/blue-legolier",
+      "name": "Blue Legolier",
+      "kind": "item"
     },
     {
       "path": "/items/blue-lumati",
@@ -751,6 +781,16 @@
       "path": "/recipes/craft-brown-jangoon-shoes",
       "name": "Brown Jangoon Shoes",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/brown-legolia",
+      "name": "Brown Legolia",
+      "kind": "item"
+    },
+    {
+      "path": "/items/brown-legolier",
+      "name": "Brown Legolier",
+      "kind": "item"
     },
     {
       "path": "/recipes/craft-brown-marker",
@@ -1051,6 +1091,16 @@
       "path": "/monsters/dark-leatty",
       "name": "Dark Leatty",
       "kind": "monster"
+    },
+    {
+      "path": "/items/dark-legolia",
+      "name": "Dark Legolia",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-legolier",
+      "name": "Dark Legolier",
+      "kind": "item"
     },
     {
       "path": "/items/dark-master-sergeant",
@@ -1520,6 +1570,11 @@
     {
       "path": "/recipes/craft-gold-sylvia",
       "name": "Gold Sylvia",
+      "kind": "recipe"
+    },
+    {
+      "path": "/recipes/craft-golden-pride",
+      "name": "Golden Pride",
       "kind": "recipe"
     },
     {
@@ -2991,6 +3046,11 @@
       "path": "/monsters/star-pixie",
       "name": "Star Pixie",
       "kind": "monster"
+    },
+    {
+      "path": "/recipes/craft-steel-pride",
+      "name": "Steel Pride",
+      "kind": "recipe"
     },
     {
       "path": "/items/steel-tower-shield",

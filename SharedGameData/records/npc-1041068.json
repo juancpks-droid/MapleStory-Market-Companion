@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1041068",
+    "name": "Dark Legolia",
+    "id": "1041068",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-05T18:14:17.213Z",
+  "data": {
+    "sell": 5000,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/dark-legolia",
+    "checkedAt": "2026-12-05T18:14:17.213Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/dark-legolia",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

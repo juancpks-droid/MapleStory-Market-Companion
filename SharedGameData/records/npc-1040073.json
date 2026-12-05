@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1040073",
+    "name": "Blue Legolier",
+    "id": "1040073",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-05T18:14:08.188Z",
+  "data": {
+    "sell": 5000,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/blue-legolier",
+    "checkedAt": "2026-12-05T18:14:08.188Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/blue-legolier",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}
