@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/brown-hawkeye",
+  "kind": "item",
+  "name": "Brown Hawkeye",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/brown-hawkeye",
+  "checkedAt": "2026-12-06T18:02:10.489Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Hat"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "Bowman"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+27"
+    },
+    {
+      "label": "STR",
+      "value": "+3"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "1,800 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "20"
+    },
+    {
+      "label": "Required DEX",
+      "value": "50"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Curse Eye",
+          "path": "/monsters/curse-eye",
+          "detail": "Level 33, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Evil Eye",
+          "path": "/monsters/evil-eye",
+          "detail": "Level 27, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Jester",
+          "path": "/items/black-jester",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Guise",
+          "path": "/items/blue-guise",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Hawkeye",
+          "path": "/items/blue-hawkeye",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Jester",
+          "path": "/items/blue-jester",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Bronze Pride",
+          "path": "/items/bronze-pride",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Brown Guise",
+          "path": "/items/brown-guise",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Brown Jester",
+          "path": "/items/brown-jester",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Cap of Memories",
+          "path": "/items/cap-of-memories",
+          "detail": "Level 30"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

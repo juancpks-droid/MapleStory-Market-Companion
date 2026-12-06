@@ -463,6 +463,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-burgler",
+      "name": "Blue Burgler",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-diros",
       "name": "Blue Diros",
       "kind": "recipe"
@@ -548,6 +553,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-matty",
+      "name": "Blue Matty",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-metal-gear",
       "name": "Blue Metal Gear",
       "kind": "recipe"
@@ -596,6 +606,11 @@
       "path": "/recipes/craft-blue-pierre-shoes",
       "name": "Blue Pierre Shoes",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/blue-pole-feather-hat",
+      "name": "Blue Pole-Feather Hat",
+      "kind": "item"
     },
     {
       "path": "/items/blue-potion",
@@ -748,6 +763,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/brown-burgler",
+      "name": "Brown Burgler",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-brown-duo",
       "name": "Brown Duo",
       "kind": "recipe"
@@ -763,8 +783,18 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/brown-guise",
+      "name": "Brown Guise",
+      "kind": "item"
+    },
+    {
       "path": "/items/brown-hard-leather-boots",
       "name": "Brown Hard Leather Boots",
+      "kind": "item"
+    },
+    {
+      "path": "/items/brown-hawkeye",
+      "name": "Brown Hawkeye",
       "kind": "item"
     },
     {
@@ -783,6 +813,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/brown-jester",
+      "name": "Brown Jester",
+      "kind": "item"
+    },
+    {
       "path": "/items/brown-legolia",
       "name": "Brown Legolia",
       "kind": "item"
@@ -796,6 +831,11 @@
       "path": "/recipes/craft-brown-marker",
       "name": "Brown Marker",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/brown-matty",
+      "name": "Brown Matty",
+      "kind": "item"
     },
     {
       "path": "/recipes/craft-brown-moon-gloves",
@@ -820,6 +860,11 @@
     {
       "path": "/items/brown-piette-pants",
       "name": "Brown Piette Pants",
+      "kind": "item"
+    },
+    {
+      "path": "/items/brown-pole-feather-hat",
+      "name": "Brown Pole-Feather Hat",
       "kind": "item"
     },
     {
@@ -896,6 +941,11 @@
       "path": "/quests/camila-s-gem",
       "name": "Camila's Gem",
       "kind": "quest"
+    },
+    {
+      "path": "/items/cap-of-memories",
+      "name": "Cap of Memories",
+      "kind": "item"
     },
     {
       "path": "/items/cape-int-scroll-intermediate",
@@ -1221,6 +1271,11 @@
       "path": "/items/diamond-ore",
       "name": "Diamond Ore",
       "kind": "item"
+    },
+    {
+      "path": "/quests/donating-to-henesys-506031",
+      "name": "Donating to Henesys (Curse Eye Tail)",
+      "kind": "quest"
     },
     {
       "path": "/quests/donating-to-henesys-506020",
@@ -1578,9 +1633,19 @@
       "kind": "recipe"
     },
     {
+      "path": "/recipes/craft-great-blue-helmet",
+      "name": "Great Blue Helmet",
+      "kind": "recipe"
+    },
+    {
       "path": "/items/great-brown-helmet",
       "name": "Great Brown Helmet",
       "kind": "item"
+    },
+    {
+      "path": "/recipes/craft-great-red-helmet",
+      "name": "Great Red Helmet",
+      "kind": "recipe"
     },
     {
       "path": "/items/green-apple",
@@ -2271,6 +2336,11 @@
       "path": "/shops/mr-sweatbottom-s-shop",
       "name": "Mr. Sweatbottom's Shop",
       "kind": "shop"
+    },
+    {
+      "path": "/quests/secret-to-unagi-special",
+      "name": "Mr. Wetbottom's Secret Book (Secret to Unagi Special)",
+      "kind": "quest"
     },
     {
       "path": "/quests/mrs-ming-ming-s-first-worry",

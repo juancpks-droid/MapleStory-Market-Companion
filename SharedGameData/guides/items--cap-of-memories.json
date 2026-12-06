@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/cap-of-memories",
+  "kind": "item",
+  "name": "Cap of Memories",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/cap-of-memories",
+  "checkedAt": "2026-12-06T18:02:16.516Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Hat"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "All classes"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+20"
+    },
+    {
+      "label": "STR",
+      "value": "+2"
+    },
+    {
+      "label": "DEX",
+      "value": "+2"
+    },
+    {
+      "label": "INT",
+      "value": "+2"
+    },
+    {
+      "label": "LUK",
+      "value": "+2"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "1,400 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Jester",
+          "path": "/items/black-jester",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Guise",
+          "path": "/items/blue-guise",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Hawkeye",
+          "path": "/items/blue-hawkeye",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Jester",
+          "path": "/items/blue-jester",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Bronze Pride",
+          "path": "/items/bronze-pride",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Brown Guise",
+          "path": "/items/brown-guise",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Brown Hawkeye",
+          "path": "/items/brown-hawkeye",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Brown Jester",
+          "path": "/items/brown-jester",
+          "detail": "Level 30"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

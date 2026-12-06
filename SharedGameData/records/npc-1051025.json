@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-21T09:57:55.611Z",
+  "checkedAt": "2026-12-06T18:02:04.484Z",
   "data": {
     "sell": 12600,
     "buy": null,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/blue-moonlight",
-    "checkedAt": "2026-10-21T09:57:55.611Z"
+    "checkedAt": "2026-12-06T18:02:04.484Z"
   },
   "provenance": {
     "source": "CCPLZ",

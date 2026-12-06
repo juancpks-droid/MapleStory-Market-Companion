@@ -5,7 +5,7 @@
   "name": "Dark Savata",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/dark-savata",
-  "checkedAt": "2026-10-20T09:56:58.034Z",
+  "checkedAt": "2026-12-06T18:02:01.520Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -62,17 +62,6 @@
     }
   ],
   "sections": [
-    {
-      "title": "Dropped by",
-      "links": [
-        {
-          "name": "Mano",
-          "path": "/monsters/mano",
-          "detail": "Level 20, 1% historical rate"
-        }
-      ],
-      "total": 1
-    },
     {
       "title": "How to craft it",
       "links": [

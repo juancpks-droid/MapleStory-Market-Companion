@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/brown-jester",
+  "kind": "item",
+  "name": "Brown Jester",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/brown-jester",
+  "checkedAt": "2026-12-06T18:02:13.526Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Hat"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "Magician"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+16"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+18"
+    },
+    {
+      "label": "INT",
+      "value": "+3"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "1,800 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "50"
+    },
+    {
+      "label": "Required LUK",
+      "value": "20"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Curse Eye",
+          "path": "/monsters/curse-eye",
+          "detail": "Level 33, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Horny Mushroom",
+          "path": "/monsters/horny-mushroom",
+          "detail": "Level 22, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Ligator",
+          "path": "/monsters/ligator",
+          "detail": "Level 31, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Zombie Mushroom",
+          "path": "/monsters/zombie-mushroom",
+          "detail": "Level 24, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 4
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Jester",
+          "path": "/items/black-jester",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Guise",
+          "path": "/items/blue-guise",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Hawkeye",
+          "path": "/items/blue-hawkeye",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Jester",
+          "path": "/items/blue-jester",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Bronze Pride",
+          "path": "/items/bronze-pride",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Brown Guise",
+          "path": "/items/brown-guise",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Brown Hawkeye",
+          "path": "/items/brown-hawkeye",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Cap of Memories",
+          "path": "/items/cap-of-memories",
+          "detail": "Level 30"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

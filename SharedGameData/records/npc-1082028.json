@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-20T09:56:55.059Z",
+  "checkedAt": "2026-12-06T18:01:58.512Z",
   "data": {
     "sell": 3000,
     "buy": null,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/dark-mesana",
-    "checkedAt": "2026-10-20T09:56:55.059Z"
+    "checkedAt": "2026-12-06T18:01:58.512Z"
   },
   "provenance": {
     "source": "CCPLZ",
