@@ -473,6 +473,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-distinction",
+      "name": "Blue Distinction",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-duo",
       "name": "Blue Duo",
       "kind": "recipe"
@@ -486,6 +491,11 @@
       "path": "/recipes/craft-blue-goni-shoes",
       "name": "Blue Goni Shoes",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/blue-guiltian",
+      "name": "Blue Guiltian",
+      "kind": "item"
     },
     {
       "path": "/items/blue-guise",
@@ -606,6 +616,11 @@
       "path": "/recipes/craft-blue-pierre-shoes",
       "name": "Blue Pierre Shoes",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/blue-pilfer",
+      "name": "Blue Pilfer",
+      "kind": "item"
     },
     {
       "path": "/items/blue-pole-feather-hat",
@@ -768,6 +783,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/brown-distinction",
+      "name": "Brown Distinction",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-brown-duo",
       "name": "Brown Duo",
       "kind": "recipe"
@@ -781,6 +801,11 @@
       "path": "/recipes/craft-brown-ghetto-beanie",
       "name": "Brown Ghetto Beanie",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/brown-guiltian",
+      "name": "Brown Guiltian",
+      "kind": "item"
     },
     {
       "path": "/items/brown-guise",
@@ -860,6 +885,11 @@
     {
       "path": "/items/brown-piette-pants",
       "name": "Brown Piette Pants",
+      "kind": "item"
+    },
+    {
+      "path": "/items/brown-pilfer",
+      "name": "Brown Pilfer",
       "kind": "item"
     },
     {
@@ -1003,6 +1033,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/chief-stan-hat",
+      "name": "Chief Stan Hat",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/chirppy",
       "name": "Chirppy",
       "kind": "monster"
@@ -1128,9 +1163,24 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/dark-burgler",
+      "name": "Dark Burgler",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-dark-cleave",
       "name": "Dark Cleave",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/dark-distinction",
+      "name": "Dark Distinction",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-guiltian",
+      "name": "Dark Guiltian",
+      "kind": "item"
     },
     {
       "path": "/monsters/dark-jr-yeti",
@@ -1810,6 +1860,11 @@
     {
       "path": "/items/heart",
       "name": "Heart",
+      "kind": "item"
+    },
+    {
+      "path": "/items/heart-face-painting",
+      "name": "Heart Face Painting",
       "kind": "item"
     },
     {
@@ -2803,6 +2858,11 @@
       "kind": "map"
     },
     {
+      "path": "/items/rising-sun-paint-japan",
+      "name": "Rising Sun Paint (Japan)",
+      "kind": "item"
+    },
+    {
       "path": "/npcs/robin",
       "name": "Robin",
       "kind": "npc"
@@ -3118,6 +3178,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/star-spangled-paint-usa",
+      "name": "Star Spangled Paint (USA)",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-steel-pride",
       "name": "Steel Pride",
       "kind": "recipe"
@@ -3165,6 +3230,11 @@
     {
       "path": "/items/sword",
       "name": "Sword",
+      "kind": "item"
+    },
+    {
+      "path": "/items/taegeuk-paint-korea",
+      "name": "Taegeuk Paint (Korea)",
       "kind": "item"
     },
     {
