@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/zard",
+  "kind": "item",
+  "name": "Zard",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/zard",
+  "checkedAt": "2026-12-08T21:29:08.108Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Two-handed sword"
+    },
+    {
+      "label": "Required level",
+      "value": "40"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+60"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "11,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "85"
+    },
+    {
+      "label": "Required DEX",
+      "value": "40"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Dark Stone Golem",
+          "path": "/monsters/dark-stone-golem",
+          "detail": "Level 58, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Jr. Pepe",
+          "path": "/monsters/jr-pepe",
+          "detail": "about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Lionheart",
+          "path": "/items/lionheart",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blade of Harmony",
+          "path": "/items/blade-of-harmony",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Aluminum Baseball Bat",
+          "path": "/items/aluminum-baseball-bat",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Scimitar",
+          "path": "/items/scimitar",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Lion's Fang",
+          "path": "/items/lion-s-fang",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Broadsword",
+          "path": "/items/broadsword",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Two-Handed Sword",
+          "path": "/items/two-handed-sword",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Sparta",
+          "path": "/items/sparta",
+          "detail": "Level 60"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

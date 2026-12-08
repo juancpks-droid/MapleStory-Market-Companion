@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "path": "/monsters/fairy-1",
+  "kind": "monster",
+  "name": "Fairy 1",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/monsters/fairy-1",
+  "checkedAt": "2026-12-08T21:28:47.078Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Level",
+      "value": "29"
+    },
+    {
+      "label": "HP",
+      "value": "593"
+    },
+    {
+      "label": "EXP",
+      "value": "54"
+    },
+    {
+      "label": "MP",
+      "value": "175"
+    },
+    {
+      "label": "Attack",
+      "value": "127"
+    },
+    {
+      "label": "Defense",
+      "value": "0"
+    },
+    {
+      "label": "Accuracy",
+      "value": "116"
+    },
+    {
+      "label": "Avoidability",
+      "value": "20"
+    },
+    {
+      "label": "Weak to",
+      "value": "Poison"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Drops",
+      "links": [
+        {
+          "name": "Amethyst Ore",
+          "path": "/items/amethyst-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Aquamarine Ore",
+          "path": "/items/aquamarine-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Fairy's Tentacle",
+          "path": "/items/fairy-s-tentacle",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Mithril Ore",
+          "path": "/items/mithril-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Monster Card",
+          "path": "/items/monster-card",
+          "detail": "Quest items"
+        },
+        {
+          "name": "Mystic Shield",
+          "path": "/items/mystic-shield",
+          "detail": "Shield, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Opal Ore",
+          "path": "/items/opal-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Orihalcon Ore",
+          "path": "/items/orihalcon-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Silver Ore",
+          "path": "/items/silver-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Topaz Ore",
+          "path": "/items/topaz-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Torn Ledger Pages",
+          "path": "/items/torn-ledger-pages",
+          "detail": "Quest items"
+        }
+      ],
+      "total": 11
+    }
+  ]
+}

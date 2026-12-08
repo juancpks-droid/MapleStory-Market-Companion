@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/two-handed-sword",
+  "kind": "item",
+  "name": "Two-Handed Sword",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/two-handed-sword",
+  "checkedAt": "2026-12-08T21:29:05.036Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Two-handed sword"
+    },
+    {
+      "label": "Required level",
+      "value": "20"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+40"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "4,500 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "13500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "45"
+    },
+    {
+      "label": "Required DEX",
+      "value": "20"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Rocky Mask",
+          "path": "/monsters/rocky-mask",
+          "detail": "Level 24, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Wooden Mask",
+          "path": "/monsters/wooden-mask",
+          "detail": "Level 23, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "River's Shop",
+          "path": "/shops/river-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Wooden Baseball Bat",
+          "path": "/items/wooden-baseball-bat",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Broadsword",
+          "path": "/items/broadsword",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Wooden Sword",
+          "path": "/items/wooden-sword",
+          "detail": "Level 10"
+        },
+        {
+          "name": "Aluminum Baseball Bat",
+          "path": "/items/aluminum-baseball-bat",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Scimitar",
+          "path": "/items/scimitar",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Lionheart",
+          "path": "/items/lionheart",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Zard",
+          "path": "/items/zard",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Blade of Harmony",
+          "path": "/items/blade-of-harmony",
+          "detail": "Level 45"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

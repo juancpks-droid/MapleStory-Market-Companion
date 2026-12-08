@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-21T09:58:37.604Z",
+  "checkedAt": "2026-12-08T21:28:32.036Z",
   "data": {
     "sell": 2500,
     "buy": 7500,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/gold-sneak",
-    "checkedAt": "2026-10-21T09:58:37.604Z"
+    "checkedAt": "2026-12-08T21:28:32.036Z"
   },
   "provenance": {
     "source": "CCPLZ",

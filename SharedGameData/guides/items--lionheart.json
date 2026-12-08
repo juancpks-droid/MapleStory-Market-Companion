@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/lionheart",
+  "kind": "item",
+  "name": "Lionheart",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/lionheart",
+  "checkedAt": "2026-12-08T21:29:02.011Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Two-handed sword"
+    },
+    {
+      "label": "Required level",
+      "value": "35"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+55"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "9,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "75"
+    },
+    {
+      "label": "Required DEX",
+      "value": "35"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Zombie Lupin",
+          "path": "/monsters/zombie-lupin",
+          "detail": "Level 41, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Aluminum Baseball Bat",
+          "path": "/items/aluminum-baseball-bat",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Scimitar",
+          "path": "/items/scimitar",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Zard",
+          "path": "/items/zard",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Broadsword",
+          "path": "/items/broadsword",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Blade of Harmony",
+          "path": "/items/blade-of-harmony",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Two-Handed Sword",
+          "path": "/items/two-handed-sword",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Lion's Fang",
+          "path": "/items/lion-s-fang",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Wooden Baseball Bat",
+          "path": "/items/wooden-baseball-bat",
+          "detail": "Level 15"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

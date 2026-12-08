@@ -5,7 +5,7 @@
   "name": "Earring INT Scroll: Intermediate",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/earring-int-scroll-intermediate",
-  "checkedAt": "2026-10-21T09:58:31.576Z",
+  "checkedAt": "2026-12-08T21:28:29.074Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -30,17 +30,22 @@
       "title": "Dropped by",
       "links": [
         {
-          "name": "Mano",
-          "path": "/monsters/mano",
-          "detail": "Level 20, 0.3% historical rate"
+          "name": "Malady",
+          "path": "/monsters/malady",
+          "detail": "Level 55"
         },
         {
           "name": "Mushmom",
           "path": "/monsters/mushmom",
-          "detail": "Level 40, 0.3% historical rate"
+          "detail": "Level 40"
+        },
+        {
+          "name": "Stumpy",
+          "path": "/monsters/stumpy",
+          "detail": "Level 35"
         }
       ],
-      "total": 2
+      "total": 3
     },
     {
       "title": "Quest rewards",

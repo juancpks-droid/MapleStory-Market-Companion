@@ -5,7 +5,7 @@
   "name": "Overall Armor DEX Scroll: Intermediate",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/overall-armor-dex-scroll-intermediate",
-  "checkedAt": "2026-10-21T09:58:40.551Z",
+  "checkedAt": "2026-12-08T21:28:35.040Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -30,17 +30,12 @@
       "title": "Dropped by",
       "links": [
         {
-          "name": "Mano",
-          "path": "/monsters/mano",
-          "detail": "Level 20, 0.3% historical rate"
-        },
-        {
-          "name": "Mushmom",
-          "path": "/monsters/mushmom",
-          "detail": "Level 40, 0.3% historical rate"
+          "name": "Officer Skeleton",
+          "path": "/monsters/officer-skeleton",
+          "detail": "Level 63"
         }
       ],
-      "total": 2
+      "total": 1
     },
     {
       "title": "Quest rewards",
@@ -75,9 +70,14 @@
           "name": "Overall Armor DEX Scroll: Chaos",
           "path": "/items/overall-armor-dex-scroll-chaos",
           "detail": ""
+        },
+        {
+          "name": "Overall Armor DEX Scroll: Lesser (Account-shared)",
+          "path": "/items/overall-armor-dex-scroll-lesser-2040521",
+          "detail": ""
         }
       ],
-      "total": 3
+      "total": 4
     }
   ]
 }

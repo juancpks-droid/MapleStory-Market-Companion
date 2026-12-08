@@ -5,7 +5,7 @@
   "name": "Red Doroness Robe",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/red-doroness-robe",
-  "checkedAt": "2026-10-21T09:58:43.549Z",
+  "checkedAt": "2026-12-08T21:28:38.169Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -62,22 +62,6 @@
     }
   ],
   "sections": [
-    {
-      "title": "Dropped by",
-      "links": [
-        {
-          "name": "Mano",
-          "path": "/monsters/mano",
-          "detail": "Level 20, 0.7% historical rate"
-        },
-        {
-          "name": "Wild Boar",
-          "path": "/monsters/wild-boar",
-          "detail": "Level 25, 0.07% historical rate"
-        }
-      ],
-      "total": 2
-    },
     {
       "title": "Sold in",
       "links": [

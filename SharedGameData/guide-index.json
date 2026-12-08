@@ -103,6 +103,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/aluminum-baseball-bat",
+      "name": "Aluminum Baseball Bat",
+      "kind": "item"
+    },
+    {
       "path": "/maps/amherst",
       "name": "Amherst",
       "kind": "map"
@@ -206,6 +211,11 @@
       "path": "/monsters/axe-stump",
       "name": "Axe Stump",
       "kind": "monster"
+    },
+    {
+      "path": "/items/aztec-paint-mexico",
+      "name": "Aztec Paint (Mexico)",
+      "kind": "item"
     },
     {
       "path": "/monsters/bain",
@@ -705,6 +715,11 @@
     {
       "path": "/items/brazillian-paint-brazil",
       "name": "Brazillian Paint (Brazil)",
+      "kind": "item"
+    },
+    {
+      "path": "/items/broadsword",
+      "name": "Broadsword",
       "kind": "item"
     },
     {
@@ -1453,6 +1468,11 @@
       "kind": "map"
     },
     {
+      "path": "/monsters/echopus",
+      "name": "Echopus",
+      "kind": "monster"
+    },
+    {
       "path": "/items/egg",
       "name": "Egg",
       "kind": "item"
@@ -1486,6 +1506,11 @@
       "path": "/items/eye-scar",
       "name": "Eye Scar",
       "kind": "item"
+    },
+    {
+      "path": "/monsters/fairy-1",
+      "name": "Fairy 1",
+      "kind": "monster"
     },
     {
       "path": "/monsters/fairy-3",
@@ -2193,9 +2218,19 @@
       "kind": "shop"
     },
     {
+      "path": "/items/lion-s-fang",
+      "name": "Lion's Fang",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/lioner",
       "name": "Lioner",
       "kind": "monster"
+    },
+    {
+      "path": "/items/lionheart",
+      "name": "Lionheart",
+      "kind": "item"
     },
     {
       "path": "/items/long-brown-beard",
@@ -2520,6 +2555,11 @@
     {
       "path": "/recipes/craft-orihalcon-arbion",
       "name": "Orihalcon Arbion",
+      "kind": "recipe"
+    },
+    {
+      "path": "/recipes/craft-orihalcon-ingot",
+      "name": "Orihalcon Ingot",
       "kind": "recipe"
     },
     {
@@ -2861,6 +2901,11 @@
       "path": "/items/rising-sun-paint-japan",
       "name": "Rising Sun Paint (Japan)",
       "kind": "item"
+    },
+    {
+      "path": "/shops/river-s-shop",
+      "name": "River's Shop",
+      "kind": "shop"
     },
     {
       "path": "/npcs/robin",
@@ -3248,6 +3293,11 @@
       "kind": "monster"
     },
     {
+      "path": "/quests/teo-s-even-weirder-hobby",
+      "name": "Teo's Collection (Teo's Even Weirder Hobby)",
+      "kind": "quest"
+    },
+    {
       "path": "/quests/teo-s-weird-hobby",
       "name": "Teo's Collection (Teo's Weird Hobby)",
       "kind": "quest"
@@ -3528,6 +3578,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/two-handed-sword",
+      "name": "Two-Handed Sword",
+      "kind": "item"
+    },
+    {
       "path": "/items/two-handed-sword-attack-scroll-intermediate",
       "name": "Two-handed Sword Attack Scroll: Intermediate",
       "kind": "item"
@@ -3693,6 +3748,16 @@
       "kind": "item"
     },
     {
+      "path": "/items/wooden-baseball-bat",
+      "name": "Wooden Baseball Bat",
+      "kind": "item"
+    },
+    {
+      "path": "/items/wooden-sword",
+      "name": "Wooden Sword",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/wraith",
       "name": "Wraith",
       "kind": "monster"
@@ -3721,6 +3786,11 @@
       "path": "/monsters/yeti-and-pepe",
       "name": "Yeti and Pepe",
       "kind": "monster"
+    },
+    {
+      "path": "/items/zard",
+      "name": "Zard",
+      "kind": "item"
     },
     {
       "path": "/monsters/zeta-gray",

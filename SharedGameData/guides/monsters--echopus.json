@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "path": "/monsters/echopus",
+  "kind": "monster",
+  "name": "Echopus",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/monsters/echopus",
+  "checkedAt": "2026-12-08T21:28:44.034Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Level",
+      "value": "45"
+    },
+    {
+      "label": "HP",
+      "value": "2,163"
+    },
+    {
+      "label": "EXP",
+      "value": "107"
+    },
+    {
+      "label": "MP",
+      "value": "80"
+    },
+    {
+      "label": "Attack",
+      "value": "239"
+    },
+    {
+      "label": "Defense",
+      "value": "10"
+    },
+    {
+      "label": "Accuracy",
+      "value": "124"
+    },
+    {
+      "label": "Avoidability",
+      "value": "28"
+    },
+    {
+      "label": "Weak to",
+      "value": "Lightning"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Where it spawns",
+      "links": [
+        {
+          "name": "Lingering Regret",
+          "path": "/maps/lingering-regret",
+          "detail": "Victoria Island, 16 spawn points"
+        },
+        {
+          "name": "Perilous Descent I",
+          "path": "/maps/perilous-descent-i",
+          "detail": "Victoria Island, 13 spawn points"
+        },
+        {
+          "name": "The Faded Canopy",
+          "path": "/maps/the-faded-canopy",
+          "detail": "Victoria Island, 12 spawn points"
+        },
+        {
+          "name": "Perilous Descent II",
+          "path": "/maps/perilous-descent-ii",
+          "detail": "Victoria Island, 11 spawn points"
+        },
+        {
+          "name": "Primeval Forest II",
+          "path": "/maps/primeval-forest-ii",
+          "detail": "Victoria Island, 9 spawn points"
+        },
+        {
+          "name": "Primeval Forest I",
+          "path": "/maps/primeval-forest-i",
+          "detail": "Victoria Island, 6 spawn points"
+        },
+        {
+          "name": "Perilous Descent III",
+          "path": "/maps/perilous-descent-iii",
+          "detail": "Victoria Island, 5 spawn points"
+        }
+      ],
+      "total": 7
+    },
+    {
+      "title": "Drops",
+      "links": [
+        {
+          "name": "Blue Calaf",
+          "path": "/items/blue-calaf",
+          "detail": "Overall, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Calas",
+          "path": "/items/blue-calas",
+          "detail": "Overall, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Counter",
+          "path": "/items/blue-counter",
+          "detail": "One-handed axe, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Potion",
+          "path": "/items/blue-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Bottomwear HP Scroll: Intermediate",
+          "path": "/items/bottomwear-hp-scroll-intermediate",
+          "detail": "Bottomwear scrolls"
+        },
+        {
+          "name": "Echopus Leg",
+          "path": "/items/echopus-leg",
+          "detail": "Monster drops, about 41%, usual for its kind"
+        },
+        {
+          "name": "Fragment of Magic",
+          "path": "/items/fragment-of-magic",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Orihalcon Ore",
+          "path": "/items/orihalcon-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "White Potion",
+          "path": "/items/white-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        }
+      ],
+      "total": 9
+    },
+    {
+      "title": "Quests that need it",
+      "links": [
+        {
+          "name": "A Step Toward Home",
+          "path": "/quests/the-road-back-home",
+          "detail": "Level 42"
+        },
+        {
+          "name": "Winter in the Hollow (A Night of Lights)",
+          "path": "/quests/a-heart-of-stillness-and-wood",
+          "detail": "Level 45"
+        }
+      ],
+      "total": 2
+    }
+  ]
+}

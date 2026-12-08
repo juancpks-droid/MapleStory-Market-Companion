@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "path": "/shops/river-s-shop",
+  "kind": "shop",
+  "name": "River's Shop",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/shops/river-s-shop",
+  "checkedAt": "2026-12-08T21:28:53.071Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Shopkeeper",
+      "value": "River"
+    },
+    {
+      "label": "Location",
+      "value": "Perion Weapon Store"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Reported stock",
+      "links": [
+        {
+          "name": "Long Sword",
+          "path": "/items/long-sword",
+          "detail": "One-handed sword, 3,000 mesos"
+        },
+        {
+          "name": "Wooden Buckler",
+          "path": "/items/wooden-buckler",
+          "detail": "Shield, 4,000 mesos"
+        },
+        {
+          "name": "Battle Axe",
+          "path": "/items/battle-axe",
+          "detail": "One-handed axe, 5,000 mesos"
+        },
+        {
+          "name": "Field Dagger",
+          "path": "/items/field-dagger",
+          "detail": "Dagger, 5,000 mesos"
+        },
+        {
+          "name": "Mace",
+          "path": "/items/mace",
+          "detail": "One-handed blunt, 5,000 mesos"
+        },
+        {
+          "name": "Metal Axe",
+          "path": "/items/metal-axe",
+          "detail": "Two-handed axe, 5,000 mesos"
+        },
+        {
+          "name": "Pole Arm",
+          "path": "/items/pole-arm",
+          "detail": "Polearm, 5,000 mesos"
+        },
+        {
+          "name": "Sabre",
+          "path": "/items/sabre",
+          "detail": "One-handed sword, 5,000 mesos"
+        },
+        {
+          "name": "Spear",
+          "path": "/items/spear",
+          "detail": "Spear, 5,000 mesos"
+        },
+        {
+          "name": "Wooden Mallet",
+          "path": "/items/wooden-mallet",
+          "detail": "Two-handed blunt, 5,000 mesos"
+        },
+        {
+          "name": "Wooden Sword",
+          "path": "/items/wooden-sword",
+          "detail": "Two-handed sword, 5,000 mesos"
+        },
+        {
+          "name": "Steel Shield",
+          "path": "/items/steel-shield",
+          "detail": "Shield, 6,000 mesos"
+        },
+        {
+          "name": "Fork on a Stick",
+          "path": "/items/fork-on-a-stick",
+          "detail": "Spear, 7,000 mesos"
+        },
+        {
+          "name": "Iron Ball",
+          "path": "/items/iron-ball",
+          "detail": "Polearm, 7,000 mesos"
+        },
+        {
+          "name": "Coconut Knife",
+          "path": "/items/coconut-knife",
+          "detail": "Dagger, 10,500 mesos"
+        },
+        {
+          "name": "Iron Mace",
+          "path": "/items/iron-mace",
+          "detail": "One-handed blunt, 10,500 mesos"
+        },
+        {
+          "name": "Machete",
+          "path": "/items/machete",
+          "detail": "One-handed sword, 10,500 mesos"
+        },
+        {
+          "name": "Viking Sword",
+          "path": "/items/viking-sword",
+          "detail": "One-handed sword, 10,500 mesos"
+        },
+        {
+          "name": "Mithril Buckler",
+          "path": "/items/mithril-buckler",
+          "detail": "Shield, 12,000 mesos"
+        },
+        {
+          "name": "Eloon",
+          "path": "/items/eloon",
+          "detail": "One-handed sword, 13,500 mesos"
+        },
+        {
+          "name": "Fusion Mace",
+          "path": "/items/fusion-mace",
+          "detail": "One-handed blunt, 13,500 mesos"
+        },
+        {
+          "name": "Iron Axe",
+          "path": "/items/iron-axe",
+          "detail": "Two-handed axe, 13,500 mesos"
+        },
+        {
+          "name": "Iron Dagger",
+          "path": "/items/iron-dagger",
+          "detail": "Dagger, 13,500 mesos"
+        },
+        {
+          "name": "Mithril Axe",
+          "path": "/items/mithril-axe",
+          "detail": "One-handed axe, 13,500 mesos"
+        },
+        {
+          "name": "Square Hammer",
+          "path": "/items/square-hammer",
+          "detail": "Two-handed blunt, 13,500 mesos"
+        },
+        {
+          "name": "Studded Polearm",
+          "path": "/items/studded-polearm",
+          "detail": "Polearm, 13,500 mesos"
+        },
+        {
+          "name": "Two-Handed Sword",
+          "path": "/items/two-handed-sword",
+          "detail": "Two-handed sword, 13,500 mesos"
+        },
+        {
+          "name": "Red Triangular Shield",
+          "path": "/items/red-triangular-shield",
+          "detail": "Shield, 15,000 mesos"
+        },
+        {
+          "name": "Broadsword",
+          "path": "/items/broadsword",
+          "detail": "Two-handed sword, 16,500 mesos"
+        },
+        {
+          "name": "Heavy Mace",
+          "path": "/items/heavy-mace",
+          "detail": "Two-handed blunt, 16,500 mesos"
+        },
+        {
+          "name": "Two-Handed Axe",
+          "path": "/items/two-handed-axe",
+          "detail": "Two-handed axe, 16,500 mesos"
+        },
+        {
+          "name": "Cass",
+          "path": "/items/cass",
+          "detail": "Dagger, 22,000 mesos"
+        },
+        {
+          "name": "Fireman's Axe",
+          "path": "/items/fireman-s-axe",
+          "detail": "One-handed axe, 22,000 mesos"
+        },
+        {
+          "name": "Gladius",
+          "path": "/items/gladius",
+          "detail": "One-handed sword, 22,000 mesos"
+        },
+        {
+          "name": "War Hammer",
+          "path": "/items/war-hammer",
+          "detail": "One-handed blunt, 22,000 mesos"
+        },
+        {
+          "name": "Red Cross Shield",
+          "path": "/items/red-cross-shield",
+          "detail": "Shield, 24,000 mesos"
+        },
+        {
+          "name": "Blue Axe",
+          "path": "/items/blue-axe",
+          "detail": "Two-handed axe, 26,000 mesos"
+        },
+        {
+          "name": "Forked Spear",
+          "path": "/items/forked-spear",
+          "detail": "Spear, 26,000 mesos"
+        },
+        {
+          "name": "Mithril Maul",
+          "path": "/items/mithril-maul",
+          "detail": "Two-handed blunt, 26,000 mesos"
+        },
+        {
+          "name": "Mithril Pole Arm",
+          "path": "/items/mithril-pole-arm",
+          "detail": "Polearm, 26,000 mesos"
+        },
+        {
+          "name": "Scimitar",
+          "path": "/items/scimitar",
+          "detail": "Two-handed sword, 26,000 mesos"
+        }
+      ],
+      "total": 41
+    },
+    {
+      "title": "Shopkeeper",
+      "links": [
+        {
+          "name": "River",
+          "path": "/npcs/river",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Location",
+      "links": [
+        {
+          "name": "Perion Weapon Store",
+          "path": "/maps/perion-weapon-store",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

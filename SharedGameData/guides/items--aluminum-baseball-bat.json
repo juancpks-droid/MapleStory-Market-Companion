@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/aluminum-baseball-bat",
+  "kind": "item",
+  "name": "Aluminum Baseball Bat",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/aluminum-baseball-bat",
+  "checkedAt": "2026-12-08T21:28:56.021Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Two-handed sword"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "All classes"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+50"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "6,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "55"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Copper Drake",
+          "path": "/monsters/copper-drake",
+          "detail": "Level 45, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Lupin",
+          "path": "/monsters/lupin",
+          "detail": "Level 37, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Aluminum Baseball Bat",
+          "path": "/recipes/craft-aluminum-baseball-bat",
+          "detail": "Crafting skill level 6"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Scimitar",
+          "path": "/items/scimitar",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Broadsword",
+          "path": "/items/broadsword",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Lionheart",
+          "path": "/items/lionheart",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Two-Handed Sword",
+          "path": "/items/two-handed-sword",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Zard",
+          "path": "/items/zard",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Wooden Baseball Bat",
+          "path": "/items/wooden-baseball-bat",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Blade of Harmony",
+          "path": "/items/blade-of-harmony",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Wooden Sword",
+          "path": "/items/wooden-sword",
+          "detail": "Level 10"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}
