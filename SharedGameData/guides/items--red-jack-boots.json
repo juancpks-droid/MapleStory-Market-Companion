@@ -5,7 +5,7 @@
   "name": "Red Jack Boots",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/red-jack-boots",
-  "checkedAt": "2026-10-21T09:58:46.550Z",
+  "checkedAt": "2026-12-10T00:14:11.762Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -72,26 +72,10 @@
         {
           "name": "Jr. Wraith",
           "path": "/monsters/jr-wraith",
-          "detail": "Level 34"
+          "detail": "Level 34, about 0.22%, usual for its kind"
         }
       ],
       "total": 1
-    },
-    {
-      "title": "Also dropped by, in older versions",
-      "links": [
-        {
-          "name": "Jr. Necki",
-          "path": "/monsters/jr-necki",
-          "detail": "Level 21, 0.08% historical rate"
-        },
-        {
-          "name": "Mano",
-          "path": "/monsters/mano",
-          "detail": "Level 20, 0.8% historical rate"
-        }
-      ],
-      "total": 2
     },
     {
       "title": "How to craft it",

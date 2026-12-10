@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-21T09:58:46.550Z",
+  "checkedAt": "2026-12-10T00:14:11.762Z",
   "data": {
     "sell": 1500,
     "buy": null,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/red-jack-boots",
-    "checkedAt": "2026-10-21T09:58:46.550Z"
+    "checkedAt": "2026-12-10T00:14:11.762Z"
   },
   "provenance": {
     "source": "CCPLZ",

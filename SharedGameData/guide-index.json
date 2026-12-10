@@ -288,6 +288,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/black-amoria-skirt",
+      "name": "Black Amoria Skirt",
+      "kind": "item"
+    },
+    {
       "path": "/items/black-amoria-top",
       "name": "Black Amoria Top",
       "kind": "item"
@@ -448,6 +453,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/blue-amoria-skirt",
+      "name": "Blue Amoria Skirt",
+      "kind": "item"
+    },
+    {
       "path": "/items/blue-amoria-top",
       "name": "Blue Amoria Top",
       "kind": "item"
@@ -543,6 +553,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-knucklevest-pants",
+      "name": "Blue Knucklevest Pants",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-lappy-boots",
       "name": "Blue Lappy Boots",
       "kind": "recipe"
@@ -553,8 +568,18 @@
       "kind": "item"
     },
     {
+      "path": "/items/blue-legolia-pants",
+      "name": "Blue Legolia Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/blue-legolier",
       "name": "Blue Legolier",
+      "kind": "item"
+    },
+    {
+      "path": "/items/blue-legolier-pants",
+      "name": "Blue Legolier Pants",
       "kind": "item"
     },
     {
@@ -863,8 +888,18 @@
       "kind": "item"
     },
     {
+      "path": "/items/brown-legolia-pants",
+      "name": "Brown Legolia Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/brown-legolier",
       "name": "Brown Legolier",
+      "kind": "item"
+    },
+    {
+      "path": "/items/brown-legolier-pants",
+      "name": "Brown Legolier Pants",
       "kind": "item"
     },
     {
@@ -1210,6 +1245,11 @@
     {
       "path": "/items/dark-legolia",
       "name": "Dark Legolia",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-legolia-pants",
+      "name": "Dark Legolia Pants",
       "kind": "item"
     },
     {
@@ -3473,6 +3513,11 @@
       "kind": "map"
     },
     {
+      "path": "/recipes/craft-topaz",
+      "name": "Topaz",
+      "kind": "recipe"
+    },
+    {
       "path": "/items/topaz-ore",
       "name": "Topaz Ore",
       "kind": "item"
@@ -3488,8 +3533,23 @@
       "kind": "item"
     },
     {
+      "path": "/items/topwear-mp-scroll-chaos",
+      "name": "Topwear MP Scroll: Chaos",
+      "kind": "item"
+    },
+    {
       "path": "/items/topwear-mp-scroll-greater",
       "name": "Topwear MP Scroll: Greater",
+      "kind": "item"
+    },
+    {
+      "path": "/items/topwear-mp-scroll-intermediate",
+      "name": "Topwear MP Scroll: Intermediate",
+      "kind": "item"
+    },
+    {
+      "path": "/items/topwear-mp-scroll-lesser",
+      "name": "Topwear MP Scroll: Lesser",
       "kind": "item"
     },
     {

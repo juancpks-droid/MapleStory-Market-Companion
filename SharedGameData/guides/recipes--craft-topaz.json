@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "path": "/recipes/craft-topaz",
+  "kind": "recipe",
+  "name": "Topaz",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/recipes/craft-topaz",
+  "checkedAt": "2026-12-10T00:14:29.762Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Crafting skill",
+      "value": "Arcforge"
+    },
+    {
+      "label": "Crafting skill level",
+      "value": "2"
+    },
+    {
+      "label": "Meso cost",
+      "value": "400"
+    },
+    {
+      "label": "Crafts",
+      "value": "1"
+    },
+    {
+      "label": "Crafting EXP",
+      "value": "6"
+    },
+    {
+      "label": "Crafting fee (mesos)",
+      "value": "400"
+    },
+    {
+      "label": "Result quantity",
+      "value": "1"
+    },
+    {
+      "label": "Required skill level",
+      "value": "2"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Makes",
+      "links": [
+        {
+          "name": "Topaz",
+          "path": "/items/topaz",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Ingredients",
+      "links": [
+        {
+          "name": "Topaz Ore",
+          "path": "/items/topaz-ore",
+          "detail": "x1"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Result",
+      "links": [
+        {
+          "name": "Topaz",
+          "path": "/items/topaz",
+          "detail": "Quantity: 1"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/blue-amoria-skirt",
+  "kind": "item",
+  "name": "Blue Amoria Skirt",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/blue-amoria-skirt",
+  "checkedAt": "2026-12-10T00:14:44.754Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Bottomwear"
+    },
+    {
+      "label": "Required level",
+      "value": "35"
+    },
+    {
+      "label": "Class",
+      "value": "Magician"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+19"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+22"
+    },
+    {
+      "label": "INT",
+      "value": "+3"
+    },
+    {
+      "label": "Max MP",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "4,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "60"
+    },
+    {
+      "label": "Required LUK",
+      "value": "25"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Fire Boar",
+          "path": "/monsters/fire-boar",
+          "detail": "Level 32, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Amoria Skirt",
+          "path": "/items/black-amoria-skirt",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Black Knucklevest Pants",
+          "path": "/items/black-knucklevest-pants",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Knucklevest Pants",
+          "path": "/items/blue-knucklevest-pants",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Legolia Pants",
+          "path": "/items/blue-legolia-pants",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Legolier Pants",
+          "path": "/items/blue-legolier-pants",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Brown Legolia Pants",
+          "path": "/items/brown-legolia-pants",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Brown Legolier Pants",
+          "path": "/items/brown-legolier-pants",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Dark Legolia Pants",
+          "path": "/items/dark-legolia-pants",
+          "detail": "Level 35"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}
