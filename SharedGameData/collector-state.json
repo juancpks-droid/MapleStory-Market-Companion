@@ -1,16 +1,6 @@
 {
-  "cursor": 360,
+  "cursor": 366,
   "queue": [
-    "/shops/harry-s-shop",
-    "/items/black-huntress-pants",
-    "/items/black-steal-pants",
-    "/items/blue-fairy-skirt",
-    "/items/blue-hunter-s-pants",
-    "/items/blue-steal-pants",
-    "/items/brown-martial-arts-pants",
-    "/items/dark-brown-stealer-pants",
-    "/items/dark-hunter-s-pants",
-    "/quests/building-a-new-house-for-blackbull",
     "/quests/taking-out-the-alligators-1",
     "/items/bow-attack-scroll-lesser",
     "/items/bow-attack-scroll-intermediate",
@@ -976,7 +966,6 @@
     "/items/opal-ore",
     "/items/overall-armor-def-scroll-intermediate",
     "/monsters/mushmom",
-    "/recipes/craft-brown-skullcap",
     "/recipes/craft-green-skullcap",
     "/items/blue-anakamoon",
     "/items/blue-choro",
@@ -2000,7 +1989,18 @@
     "/items/blue-legolia-pants",
     "/items/blue-legolier-pants",
     "/items/brown-legolia-pants",
-    "/items/brown-legolier-pants"
+    "/items/brown-legolier-pants",
+    "/items/pink-bean-slayer-medal",
+    "/items/gallant-warrior-medal",
+    "/items/wiseman-medal",
+    "/items/lord-sniper-medal",
+    "/items/legendary-thief-medal",
+    "/items/king-pirate-medal",
+    "/items/black-huntress-pants",
+    "/shops/harry-s-shop",
+    "/items/black-martial-arts-pants",
+    "/shops/sam-s-shop",
+    "/npcs/blackbull"
   ],
-  "priorityCursor": 4
+  "priorityCursor": 8
 }

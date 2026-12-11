@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-22T09:59:33.638Z",
+  "checkedAt": "2026-12-11T02:46:21.861Z",
   "data": {
     "sell": 1200,
     "buy": 3600,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/red-wizardry-hat",
-    "checkedAt": "2026-10-22T09:59:33.638Z"
+    "checkedAt": "2026-12-11T02:46:21.861Z"
   },
   "provenance": {
     "source": "CCPLZ",

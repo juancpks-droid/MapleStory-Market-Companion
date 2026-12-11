@@ -338,6 +338,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/black-huntress-pants",
+      "name": "Black Huntress Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/black-jester",
       "name": "Black Jester",
       "kind": "item"
@@ -410,6 +415,11 @@
     {
       "path": "/items/black-sneak",
       "name": "Black Sneak",
+      "kind": "item"
+    },
+    {
+      "path": "/items/black-steal-pants",
+      "name": "Black Steal Pants",
       "kind": "item"
     },
     {
@@ -503,6 +513,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-fairy-skirt",
+      "name": "Blue Fairy Skirt",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-goldwind-shoes",
       "name": "Blue Goldwind Shoes",
       "kind": "recipe"
@@ -536,6 +551,11 @@
       "path": "/recipes/craft-blue-hunter-boots",
       "name": "Blue Hunter Boots",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/blue-hunter-s-pants",
+      "name": "Blue Hunter's Pants",
+      "kind": "item"
     },
     {
       "path": "/recipes/craft-blue-jangoon-shoes",
@@ -700,6 +720,11 @@
     {
       "path": "/items/blue-starlight",
       "name": "Blue Starlight",
+      "kind": "item"
+    },
+    {
+      "path": "/items/blue-steal-pants",
+      "name": "Blue Steal Pants",
       "kind": "item"
     },
     {
@@ -908,6 +933,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/brown-martial-arts-pants",
+      "name": "Brown Martial Arts Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/brown-matty",
       "name": "Brown Matty",
       "kind": "item"
@@ -1011,6 +1041,11 @@
       "path": "/monsters/buffy",
       "name": "Buffy",
       "kind": "monster"
+    },
+    {
+      "path": "/quests/building-a-new-house-for-blackbull",
+      "name": "Building a New House For Blackbull",
+      "kind": "quest"
     },
     {
       "path": "/items/bundes-paint-germany",
@@ -1213,6 +1248,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/dark-brown-stealer-pants",
+      "name": "Dark Brown Stealer Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/dark-burgler",
       "name": "Dark Burgler",
       "kind": "item"
@@ -1230,6 +1270,11 @@
     {
       "path": "/items/dark-guiltian",
       "name": "Dark Guiltian",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-hunter-s-pants",
+      "name": "Dark Hunter's Pants",
       "kind": "item"
     },
     {
@@ -1916,6 +1961,11 @@
       "path": "/items/hardwood-wand",
       "name": "Hardwood Wand",
       "kind": "item"
+    },
+    {
+      "path": "/shops/harry-s-shop",
+      "name": "Harry's Shop",
+      "kind": "shop"
     },
     {
       "path": "/items/hat-hp-scroll-intermediate",

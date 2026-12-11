@@ -7,13 +7,13 @@
     "category": "Use"
   },
   "kind": "npc",
-  "checkedAt": "2026-12-02T07:05:13.349Z",
+  "checkedAt": "2026-12-11T02:46:27.829Z",
   "data": {
     "sell": 1000,
     "buy": null,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/mana-elixir",
-    "checkedAt": "2026-12-02T07:05:13.349Z"
+    "checkedAt": "2026-12-11T02:46:27.829Z"
   },
   "provenance": {
     "source": "CCPLZ",

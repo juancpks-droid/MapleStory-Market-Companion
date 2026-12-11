@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "path": "/quests/building-a-new-house-for-blackbull",
+  "kind": "quest",
+  "name": "Building a New House For Blackbull",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/quests/building-a-new-house-for-blackbull",
+  "checkedAt": "2026-12-11T02:47:06.823Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Minimum level",
+      "value": "48"
+    },
+    {
+      "label": "Category",
+      "value": "Perion"
+    },
+    {
+      "label": "EXP reward",
+      "value": "11,800"
+    },
+    {
+      "label": "Meso reward",
+      "value": "1,506"
+    },
+    {
+      "label": "Starts with",
+      "value": "Blackbull"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Quest NPCs",
+      "links": [
+        {
+          "name": "Blackbull",
+          "path": "/npcs/blackbull",
+          "detail": "Starts the quest"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Complete first",
+      "links": [
+        {
+          "name": "Fixing Blackbull's House",
+          "path": "/quests/fixing-blackbull-s-house",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Items to bring",
+      "links": [
+        {
+          "name": "Blackbull's Deed to the Land",
+          "path": "/items/blackbull-s-deed-to-the-land",
+          "detail": "x1"
+        },
+        {
+          "name": "Processed Wood",
+          "path": "/items/processed-wood",
+          "detail": "x30"
+        },
+        {
+          "name": "Screw",
+          "path": "/items/screw",
+          "detail": "x30"
+        },
+        {
+          "name": "Stone Golem Rubble",
+          "path": "/items/stone-golem-rubble",
+          "detail": "x100"
+        }
+      ],
+      "total": 4
+    },
+    {
+      "title": "Item rewards",
+      "links": [
+        {
+          "name": "Bow Attack Scroll: Greater",
+          "path": "/items/bow-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Claw Attack Scroll: Greater",
+          "path": "/items/claw-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Crossbow Attack Scroll: Greater",
+          "path": "/items/crossbow-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Dagger Attack Scroll: Greater",
+          "path": "/items/dagger-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "One-Handed Axe Attack Scroll: Greater",
+          "path": "/items/one-handed-axe-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "One-Handed Blunt Weapon Attack Scroll: Greater",
+          "path": "/items/one-handed-blunt-weapon-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "One-Handed Sword Attack Scroll: Greater",
+          "path": "/items/one-handed-sword-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Polearm Attack Scroll: Greater",
+          "path": "/items/polearm-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Spear Attack Scroll: Greater",
+          "path": "/items/spear-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Staff Magic Attack Scroll: Greater",
+          "path": "/items/staff-magic-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Two-handed Axe Attack Scroll: Greater",
+          "path": "/items/two-handed-axe-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Two-handed Blunt Weapon Attack Scroll: Greater",
+          "path": "/items/two-handed-blunt-weapon-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Two-handed Sword Attack Scroll: Greater",
+          "path": "/items/two-handed-sword-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Wand Magic Attack Scroll: Greater",
+          "path": "/items/wand-magic-attack-scroll-greater",
+          "detail": ""
+        }
+      ],
+      "total": 14
+    },
+    {
+      "title": "Where it takes place",
+      "links": [
+        {
+          "name": "Henesys",
+          "path": "/maps/henesys",
+          "detail": ""
+        },
+        {
+          "name": "Perion",
+          "path": "/maps/perion",
+          "detail": ""
+        },
+        {
+          "name": "Sleepywood",
+          "path": "/maps/sleepywood",
+          "detail": ""
+        }
+      ],
+      "total": 3
+    }
+  ]
+}

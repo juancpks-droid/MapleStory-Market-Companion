@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/black-steal-pants",
+  "kind": "item",
+  "name": "Black Steal Pants",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/black-steal-pants",
+  "checkedAt": "2026-12-11T02:46:45.733Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Bottomwear"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "Thief"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+29"
+    },
+    {
+      "label": "LUK",
+      "value": "+3"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "2,400 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "9600 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "20"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "50"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "Don Hwang's Shop",
+          "path": "/shops/don-hwang-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Huntress Pants",
+          "path": "/items/black-huntress-pants",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Black Martial Arts Pants",
+          "path": "/items/black-martial-arts-pants",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Fairy Skirt",
+          "path": "/items/blue-fairy-skirt",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Hunter's Pants",
+          "path": "/items/blue-hunter-s-pants",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Steal Pants",
+          "path": "/items/blue-steal-pants",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Brown Martial Arts Pants",
+          "path": "/items/brown-martial-arts-pants",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Dark Brown Stealer Pants",
+          "path": "/items/dark-brown-stealer-pants",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Dark Hunter's Pants",
+          "path": "/items/dark-hunter-s-pants",
+          "detail": "Level 30"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

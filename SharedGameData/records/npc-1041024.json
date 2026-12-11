@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-22T09:59:30.640Z",
+  "checkedAt": "2026-12-11T02:46:18.730Z",
   "data": {
     "sell": 2500,
     "buy": 7500,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/red-shark",
-    "checkedAt": "2026-10-22T09:59:30.640Z"
+    "checkedAt": "2026-12-11T02:46:18.730Z"
   },
   "provenance": {
     "source": "CCPLZ",

@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "path": "/shops/harry-s-shop",
+  "kind": "shop",
+  "name": "Harry's Shop",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/shops/harry-s-shop",
+  "checkedAt": "2026-12-11T02:46:39.710Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Shopkeeper",
+      "value": "Harry (Perion Weapon Store)"
+    },
+    {
+      "label": "Location",
+      "value": "Perion Weapon Store"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Reported stock",
+      "links": [
+        {
+          "name": "Bronze Koif",
+          "path": "/items/bronze-koif",
+          "detail": "Hat, 1,200 mesos"
+        },
+        {
+          "name": "Bronze Helmet",
+          "path": "/items/bronze-helmet",
+          "detail": "Hat, 1,400 mesos"
+        },
+        {
+          "name": "Blue Lolico Pants",
+          "path": "/items/blue-lolico-pants",
+          "detail": "Bottomwear, 1,600 mesos"
+        },
+        {
+          "name": "Brown Lolico Pants",
+          "path": "/items/brown-lolico-pants",
+          "detail": "Bottomwear, 1,600 mesos"
+        },
+        {
+          "name": "Rookie Pants",
+          "path": "/items/rookie-pants",
+          "detail": "Bottomwear, 1,600 mesos"
+        },
+        {
+          "name": "Sophia Pants",
+          "path": "/items/sophia-pants",
+          "detail": "Bottomwear, 1,600 mesos"
+        },
+        {
+          "name": "Bronze Full Helm",
+          "path": "/items/bronze-full-helm",
+          "detail": "Hat, 1,800 mesos"
+        },
+        {
+          "name": "Bronze Grieves",
+          "path": "/items/bronze-grieves",
+          "detail": "Shoes, 1,800 mesos"
+        },
+        {
+          "name": "Steel Grieves",
+          "path": "/items/steel-grieves",
+          "detail": "Shoes, 1,800 mesos"
+        },
+        {
+          "name": "Blue Lolico Armor",
+          "path": "/items/blue-lolico-armor",
+          "detail": "Topwear, 2,000 mesos"
+        },
+        {
+          "name": "Blueberry Lolica Armor",
+          "path": "/items/blueberry-lolica-armor",
+          "detail": "Topwear, 2,000 mesos"
+        },
+        {
+          "name": "Brown Lolico Armor",
+          "path": "/items/brown-lolico-armor",
+          "detail": "Topwear, 2,000 mesos"
+        },
+        {
+          "name": "Orange Lolica Armor",
+          "path": "/items/orange-lolica-armor",
+          "detail": "Topwear, 2,000 mesos"
+        },
+        {
+          "name": "Brown Corporal Pants",
+          "path": "/items/brown-corporal-pants",
+          "detail": "Bottomwear, 2,400 mesos"
+        },
+        {
+          "name": "Steel Corporal Pants",
+          "path": "/items/steel-corporal-pants",
+          "detail": "Bottomwear, 2,400 mesos"
+        },
+        {
+          "name": "Brown Corporal",
+          "path": "/items/brown-corporal",
+          "detail": "Topwear, 3,000 mesos"
+        },
+        {
+          "name": "Steel Corporal",
+          "path": "/items/steel-corporal",
+          "detail": "Topwear, 3,000 mesos"
+        },
+        {
+          "name": "Blue High Boots",
+          "path": "/items/blue-high-boots",
+          "detail": "Shoes, 3,600 mesos"
+        },
+        {
+          "name": "Bronze Football Helmet",
+          "path": "/items/bronze-football-helmet",
+          "detail": "Hat, 3,600 mesos"
+        },
+        {
+          "name": "Bronze Viking Helm",
+          "path": "/items/bronze-viking-helm",
+          "detail": "Hat, 3,600 mesos"
+        },
+        {
+          "name": "Brown High Boots",
+          "path": "/items/brown-high-boots",
+          "detail": "Shoes, 3,600 mesos"
+        },
+        {
+          "name": "Orange High Boots",
+          "path": "/items/orange-high-boots",
+          "detail": "Shoes, 3,600 mesos"
+        },
+        {
+          "name": "Steel Sharp Helm",
+          "path": "/items/steel-sharp-helm",
+          "detail": "Hat, 3,900 mesos"
+        },
+        {
+          "name": "Iron Burgonet Helm",
+          "path": "/items/iron-burgernet-helm",
+          "detail": "Hat, 4,500 mesos"
+        },
+        {
+          "name": "Brown Ramel Skirt",
+          "path": "/items/brown-ramel-skirt",
+          "detail": "Bottomwear, 4,800 mesos"
+        },
+        {
+          "name": "Green Ramel Skirt",
+          "path": "/items/green-ramel-skirt",
+          "detail": "Bottomwear, 4,800 mesos"
+        },
+        {
+          "name": "Red Ramel Skirt",
+          "path": "/items/red-ramel-skirt",
+          "detail": "Bottomwear, 4,800 mesos"
+        },
+        {
+          "name": "Red Sergeant Kilt",
+          "path": "/items/red-sergeant-kilt",
+          "detail": "Bottomwear, 4,800 mesos"
+        },
+        {
+          "name": "Steel Sergeant Kilt",
+          "path": "/items/steel-sergeant-kilt",
+          "detail": "Bottomwear, 4,800 mesos"
+        },
+        {
+          "name": "Steel Fitted Mail",
+          "path": "/items/steel-fitted-mail",
+          "detail": "Overall, 5,400 mesos"
+        },
+        {
+          "name": "Blue Sergeant",
+          "path": "/items/blue-sergeant",
+          "detail": "Topwear, 6,000 mesos"
+        },
+        {
+          "name": "Blue Shark Skirt",
+          "path": "/items/blue-shark-skirt",
+          "detail": "Bottomwear, 6,000 mesos"
+        },
+        {
+          "name": "Brown Lamelle",
+          "path": "/items/brown-lamelle",
+          "detail": "Topwear, 6,000 mesos"
+        },
+        {
+          "name": "Dark Master Sergeant Kilt",
+          "path": "/items/dark-master-sergeant-kilt",
+          "detail": "Bottomwear, 6,000 mesos"
+        },
+        {
+          "name": "Green Lamelle",
+          "path": "/items/green-lamelle",
+          "detail": "Topwear, 6,000 mesos"
+        },
+        {
+          "name": "Orihalcon Master Sergeant Kilt",
+          "path": "/items/orihalcon-master-sergeant-kilt",
+          "detail": "Bottomwear, 6,000 mesos"
+        },
+        {
+          "name": "Red Lamelle",
+          "path": "/items/red-lamelle",
+          "detail": "Topwear, 6,000 mesos"
+        },
+        {
+          "name": "Red Sergeant",
+          "path": "/items/red-sergeant",
+          "detail": "Topwear, 6,000 mesos"
+        },
+        {
+          "name": "Red Shark Skirt",
+          "path": "/items/red-shark-skirt",
+          "detail": "Bottomwear, 6,000 mesos"
+        },
+        {
+          "name": "Silver Master Sergeant Kilt",
+          "path": "/items/silver-master-sergeant-kilt",
+          "detail": "Bottomwear, 6,000 mesos"
+        },
+        {
+          "name": "Sky Shark Skirt",
+          "path": "/items/sky-shark-skirt",
+          "detail": "Bottomwear, 6,000 mesos"
+        },
+        {
+          "name": "Jousting Helmet",
+          "path": "/items/jousting-helmet",
+          "detail": "Hat, 7,200 mesos"
+        },
+        {
+          "name": "Blue Shark",
+          "path": "/items/blue-shark",
+          "detail": "Topwear, 7,500 mesos"
+        },
+        {
+          "name": "Dark Master Sergeant",
+          "path": "/items/dark-master-sergeant",
+          "detail": "Topwear, 7,500 mesos"
+        },
+        {
+          "name": "Orihalcon Master Sergeant",
+          "path": "/items/orihalcon-master-sergeant",
+          "detail": "Topwear, 7,500 mesos"
+        },
+        {
+          "name": "Red Shark",
+          "path": "/items/red-shark",
+          "detail": "Topwear, 7,500 mesos"
+        },
+        {
+          "name": "Silver Master Sergeant",
+          "path": "/items/silver-master-sergeant",
+          "detail": "Topwear, 7,500 mesos"
+        },
+        {
+          "name": "Sky Shark",
+          "path": "/items/sky-shark",
+          "detail": "Topwear, 7,500 mesos"
+        },
+        {
+          "name": "Black Martial Arts Pants",
+          "path": "/items/black-martial-arts-pants",
+          "detail": "Bottomwear, 9,600 mesos"
+        },
+        {
+          "name": "Brown Martial Arts Pants",
+          "path": "/items/brown-martial-arts-pants",
+          "detail": "Bottomwear, 9,600 mesos"
+        },
+        {
+          "name": "Red Martial Arts Pants",
+          "path": "/items/red-martial-arts-pants",
+          "detail": "Bottomwear, 9,600 mesos"
+        },
+        {
+          "name": "White Martial Arts Pants",
+          "path": "/items/white-martial-arts-pants",
+          "detail": "Bottomwear, 9,600 mesos"
+        },
+        {
+          "name": "Blue Kendo Robe",
+          "path": "/items/blue-kendo-robe",
+          "detail": "Overall, 10,800 mesos"
+        },
+        {
+          "name": "Red Kendo Robe",
+          "path": "/items/red-kendo-robe",
+          "detail": "Overall, 10,800 mesos"
+        },
+        {
+          "name": "White Kendo Robe",
+          "path": "/items/white-kendo-robe",
+          "detail": "Overall, 10,800 mesos"
+        },
+        {
+          "name": "Green Hwarang Shirt",
+          "path": "/items/green-hwarang-shirt",
+          "detail": "Topwear, 12,000 mesos"
+        },
+        {
+          "name": "Red Hwarang Shirt",
+          "path": "/items/red-hwarang-shirt",
+          "detail": "Topwear, 12,000 mesos"
+        },
+        {
+          "name": "Black Dragon Robe",
+          "path": "/items/black-dragon-robe",
+          "detail": "Overall, 21,600 mesos"
+        },
+        {
+          "name": "Blue Engrit",
+          "path": "/items/blue-engrit",
+          "detail": "Overall, 21,600 mesos"
+        },
+        {
+          "name": "Dark Engrit",
+          "path": "/items/dark-engrit",
+          "detail": "Overall, 21,600 mesos"
+        }
+      ],
+      "total": 62
+    },
+    {
+      "title": "Shopkeeper",
+      "links": [
+        {
+          "name": "Harry (Perion Weapon Store)",
+          "path": "/npcs/harry",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Location",
+      "links": [
+        {
+          "name": "Perion Weapon Store",
+          "path": "/maps/perion-weapon-store",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

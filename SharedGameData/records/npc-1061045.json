@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1061045",
+    "name": "Blue Steal Pants",
+    "id": "1061045",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-11T02:46:54.716Z",
+  "data": {
+    "sell": 2400,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/blue-steal-pants",
+    "checkedAt": "2026-12-11T02:46:54.716Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/blue-steal-pants",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

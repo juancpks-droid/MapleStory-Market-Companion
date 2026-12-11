@@ -7,13 +7,13 @@
     "category": "Use"
   },
   "kind": "npc",
-  "checkedAt": "2026-12-02T07:05:16.488Z",
+  "checkedAt": "2026-12-11T02:46:30.809Z",
   "data": {
     "sell": 500,
     "buy": 3000,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/elixir",
-    "checkedAt": "2026-12-02T07:05:16.488Z"
+    "checkedAt": "2026-12-11T02:46:30.809Z"
   },
   "provenance": {
     "source": "CCPLZ",
