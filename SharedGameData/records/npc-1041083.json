@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1041083",
+    "name": "Dark Piettra",
+    "id": "1041083",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-12T02:39:55.869Z",
+  "data": {
+    "sell": 7000,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/dark-piettra",
+    "checkedAt": "2026-12-12T02:39:55.869Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/dark-piettra",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

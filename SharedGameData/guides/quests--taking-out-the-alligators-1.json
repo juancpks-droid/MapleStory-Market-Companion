@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "path": "/quests/taking-out-the-alligators-1",
+  "kind": "quest",
+  "name": "The Alligators at the Swamp (Taking Out the Alligators 1)",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/quests/taking-out-the-alligators-1",
+  "checkedAt": "2026-12-12T02:39:28.840Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Minimum level",
+      "value": "48"
+    },
+    {
+      "label": "Category",
+      "value": "Perion"
+    },
+    {
+      "label": "EXP reward",
+      "value": "11,800"
+    },
+    {
+      "label": "Meso reward",
+      "value": "1,506"
+    },
+    {
+      "label": "Starts with",
+      "value": "Ayan"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Quest NPCs",
+      "links": [
+        {
+          "name": "Ayan",
+          "path": "/npcs/ayan",
+          "detail": "Starts the quest"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Complete first",
+      "links": [
+        {
+          "name": "I Need to Find My Daughter (I Need to Find My Daughter 2)",
+          "path": "/quests/i-need-to-find-my-daughter-2",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Monsters to defeat",
+      "links": [
+        {
+          "name": "Jr. Necki",
+          "path": "/monsters/jr-necki",
+          "detail": "x40"
+        },
+        {
+          "name": "Ligator",
+          "path": "/monsters/ligator",
+          "detail": "x100"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Items to bring",
+      "links": [
+        {
+          "name": "Jr. Necki Skin",
+          "path": "/items/jr-necki-skin",
+          "detail": "x20"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Item rewards",
+      "links": [
+        {
+          "name": "Bow Attack Scroll: Greater",
+          "path": "/items/bow-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Claw Attack Scroll: Greater",
+          "path": "/items/claw-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Crossbow Attack Scroll: Greater",
+          "path": "/items/crossbow-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Dagger Attack Scroll: Greater",
+          "path": "/items/dagger-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "One-Handed Axe Attack Scroll: Greater",
+          "path": "/items/one-handed-axe-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "One-Handed Blunt Weapon Attack Scroll: Greater",
+          "path": "/items/one-handed-blunt-weapon-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "One-Handed Sword Attack Scroll: Greater",
+          "path": "/items/one-handed-sword-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Polearm Attack Scroll: Greater",
+          "path": "/items/polearm-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Spear Attack Scroll: Greater",
+          "path": "/items/spear-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Staff Magic Attack Scroll: Greater",
+          "path": "/items/staff-magic-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Two-handed Axe Attack Scroll: Greater",
+          "path": "/items/two-handed-axe-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Two-handed Blunt Weapon Attack Scroll: Greater",
+          "path": "/items/two-handed-blunt-weapon-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Two-handed Sword Attack Scroll: Greater",
+          "path": "/items/two-handed-sword-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Wand Magic Attack Scroll: Greater",
+          "path": "/items/wand-magic-attack-scroll-greater",
+          "detail": ""
+        }
+      ],
+      "total": 14
+    },
+    {
+      "title": "Where it takes place",
+      "links": [
+        {
+          "name": "Perion",
+          "path": "/maps/perion",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

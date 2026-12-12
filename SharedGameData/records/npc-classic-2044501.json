@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "classic:2044501",
+    "name": "Bow Attack Scroll: Intermediate",
+    "id": "2044501",
+    "category": "Use"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-12T02:39:34.820Z",
+  "data": {
+    "sell": 1,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/bow-attack-scroll-intermediate",
+    "checkedAt": "2026-12-12T02:39:34.820Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/bow-attack-scroll-intermediate",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

@@ -5,7 +5,7 @@
   "name": "Topwear DEF Scroll: Greater",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/topwear-def-scroll-greater",
-  "checkedAt": "2026-10-22T09:59:42.608Z",
+  "checkedAt": "2026-12-12T02:39:07.847Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -47,9 +47,14 @@
           "name": "Topwear DEF Scroll: Chaos",
           "path": "/items/topwear-def-scroll-chaos",
           "detail": ""
+        },
+        {
+          "name": "Topwear DEF Scroll: Lesser (Account-shared)",
+          "path": "/items/topwear-def-scroll-lesser-2040412",
+          "detail": ""
         }
       ],
-      "total": 3
+      "total": 4
     }
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/bow-attack-scroll-chaos",
+  "kind": "item",
+  "name": "Bow Attack Scroll: Chaos",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/bow-attack-scroll-chaos",
+  "checkedAt": "2026-12-12T02:39:37.938Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Bow scrolls"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+5"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "1 meso"
+    },
+    {
+      "label": "Success rate (%)",
+      "value": "10"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Quest rewards",
+      "links": [
+        {
+          "name": "Into the Cursed Sanctuary (Where Tristan Stood)",
+          "path": "/quests/where-tristan-stood",
+          "detail": "Level 65"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Related items",
+      "links": [
+        {
+          "name": "Bow Attack Scroll: Lesser",
+          "path": "/items/bow-attack-scroll-lesser",
+          "detail": ""
+        },
+        {
+          "name": "Bow Attack Scroll: Intermediate",
+          "path": "/items/bow-attack-scroll-intermediate",
+          "detail": ""
+        },
+        {
+          "name": "Bow Attack Scroll: Greater",
+          "path": "/items/bow-attack-scroll-greater",
+          "detail": ""
+        }
+      ],
+      "total": 3
+    }
+  ]
+}

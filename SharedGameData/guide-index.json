@@ -343,6 +343,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/black-jangoon-armor",
+      "name": "Black Jangoon Armor",
+      "kind": "item"
+    },
+    {
       "path": "/items/black-jester",
       "name": "Black Jester",
       "kind": "item"
@@ -558,6 +563,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/blue-jangoon-armor",
+      "name": "Blue Jangoon Armor",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-jangoon-shoes",
       "name": "Blue Jangoon Shoes",
       "kind": "recipe"
@@ -758,8 +768,23 @@
       "kind": "item"
     },
     {
+      "path": "/items/bow-attack-scroll-chaos",
+      "name": "Bow Attack Scroll: Chaos",
+      "kind": "item"
+    },
+    {
       "path": "/items/bow-attack-scroll-greater",
       "name": "Bow Attack Scroll: Greater",
+      "kind": "item"
+    },
+    {
+      "path": "/items/bow-attack-scroll-intermediate",
+      "name": "Bow Attack Scroll: Intermediate",
+      "kind": "item"
+    },
+    {
+      "path": "/items/bow-attack-scroll-lesser",
+      "name": "Bow Attack Scroll: Lesser",
       "kind": "item"
     },
     {
@@ -898,6 +923,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/brown-jangoon-armor",
+      "name": "Brown Jangoon Armor",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-brown-jangoon-shoes",
       "name": "Brown Jangoon Shoes",
       "kind": "recipe"
@@ -965,6 +995,11 @@
     {
       "path": "/items/brown-piette-pants",
       "name": "Brown Piette Pants",
+      "kind": "item"
+    },
+    {
+      "path": "/items/brown-piettra",
+      "name": "Brown Piettra",
       "kind": "item"
     },
     {
@@ -1346,6 +1381,16 @@
       "path": "/monsters/dark-pepe",
       "name": "Dark Pepe",
       "kind": "monster"
+    },
+    {
+      "path": "/items/dark-piette",
+      "name": "Dark Piette",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-piettra",
+      "name": "Dark Piettra",
+      "kind": "item"
     },
     {
       "path": "/items/dark-savata",
@@ -3396,6 +3441,11 @@
       "path": "/monsters/thanatos",
       "name": "Thanatos",
       "kind": "monster"
+    },
+    {
+      "path": "/quests/taking-out-the-alligators-1",
+      "name": "The Alligators at the Swamp (Taking Out the Alligators 1)",
+      "kind": "quest"
     },
     {
       "path": "/maps/the-blue-mushroom-forest",

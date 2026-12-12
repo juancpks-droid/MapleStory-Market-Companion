@@ -5,7 +5,7 @@
   "name": "Two-handed Sword Attack Scroll: Intermediate",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/two-handed-sword-attack-scroll-intermediate",
-  "checkedAt": "2026-10-22T09:59:48.554Z",
+  "checkedAt": "2026-12-12T02:39:13.995Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -26,6 +26,22 @@
     }
   ],
   "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Rocky Mask",
+          "path": "/monsters/rocky-mask",
+          "detail": "Level 24"
+        },
+        {
+          "name": "Wooden Mask",
+          "path": "/monsters/wooden-mask",
+          "detail": "Level 23"
+        }
+      ],
+      "total": 2
+    },
     {
       "title": "Quest rewards",
       "links": [

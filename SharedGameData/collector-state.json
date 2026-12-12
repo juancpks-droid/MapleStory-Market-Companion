@@ -1,16 +1,6 @@
 {
-  "cursor": 366,
+  "cursor": 372,
   "queue": [
-    "/quests/taking-out-the-alligators-1",
-    "/items/bow-attack-scroll-lesser",
-    "/items/bow-attack-scroll-intermediate",
-    "/items/bow-attack-scroll-chaos",
-    "/items/black-jangoon-armor",
-    "/items/blue-jangoon-armor",
-    "/items/brown-jangoon-armor",
-    "/items/brown-piettra",
-    "/items/dark-piette",
-    "/items/dark-piettra",
     "/items/dark-shadow-1041073",
     "/items/dark-shadow",
     "/items/black-jangoon-pants",
@@ -372,7 +362,6 @@
     "/items/staff-magic-attack-scroll-chaos",
     "/items/topwear-def-scroll-lesser",
     "/items/topwear-def-scroll-chaos",
-    "/items/topwear-def-scroll-greater",
     "/items/two-handed-sword-attack-scroll-lesser",
     "/items/two-handed-sword-attack-scroll-greater",
     "/items/two-handed-sword-attack-scroll-chaos",
@@ -2000,7 +1989,18 @@
     "/shops/harry-s-shop",
     "/items/black-martial-arts-pants",
     "/shops/sam-s-shop",
-    "/npcs/blackbull"
+    "/npcs/blackbull",
+    "/items/henesys-donor-medal",
+    "/items/ellinia-donor-medal",
+    "/items/perion-donor-medal",
+    "/items/kerning-city-donor-medal",
+    "/items/sleepywood-donor-medal",
+    "/items/the-nautilus-donor-medal",
+    "/monsters/dark-leatty",
+    "/items/black-jangoon-armor",
+    "/items/blue-jangoon-armor",
+    "/monsters/croco",
+    "/monsters/red-drake"
   ],
-  "priorityCursor": 8
+  "priorityCursor": 12
 }

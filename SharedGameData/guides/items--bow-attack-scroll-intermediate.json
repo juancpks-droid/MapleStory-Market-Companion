@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/bow-attack-scroll-intermediate",
+  "kind": "item",
+  "name": "Bow Attack Scroll: Intermediate",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/bow-attack-scroll-intermediate",
+  "checkedAt": "2026-12-12T02:39:34.820Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Bow scrolls"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+2"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "1 meso"
+    },
+    {
+      "label": "Success rate (%)",
+      "value": "60"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Jr. Lioner",
+          "path": "/monsters/jr-lioner",
+          "detail": ""
+        },
+        {
+          "name": "Stone Golem",
+          "path": "/monsters/stone-golem",
+          "detail": "Level 56"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Quest rewards",
+      "links": [
+        {
+          "name": "Jane and the Mushroom",
+          "path": "/quests/jane-and-the-mushroom",
+          "detail": "Level 20"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Related items",
+      "links": [
+        {
+          "name": "Bow Attack Scroll: Lesser",
+          "path": "/items/bow-attack-scroll-lesser",
+          "detail": ""
+        },
+        {
+          "name": "Bow Attack Scroll: Greater",
+          "path": "/items/bow-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Bow Attack Scroll: Chaos",
+          "path": "/items/bow-attack-scroll-chaos",
+          "detail": ""
+        }
+      ],
+      "total": 3
+    }
+  ]
+}
