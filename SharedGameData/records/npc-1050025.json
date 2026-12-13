@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-22T09:59:57.653Z",
+  "checkedAt": "2026-12-13T01:21:56.886Z",
   "data": {
     "sell": 4500,
     "buy": 13500,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/white-doros-robe",
-    "checkedAt": "2026-10-22T09:59:57.653Z"
+    "checkedAt": "2026-12-13T01:21:56.886Z"
   },
   "provenance": {
     "source": "CCPLZ",

@@ -348,6 +348,16 @@
       "kind": "item"
     },
     {
+      "path": "/items/black-jangoon-pants",
+      "name": "Black Jangoon Pants",
+      "kind": "item"
+    },
+    {
+      "path": "/items/black-jangoon-skirt",
+      "name": "Black Jangoon Skirt",
+      "kind": "item"
+    },
+    {
       "path": "/items/black-jester",
       "name": "Black Jester",
       "kind": "item"
@@ -683,6 +693,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-piette-pants",
+      "name": "Blue Piette Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/blue-pilfer",
       "name": "Blue Pilfer",
       "kind": "item"
@@ -928,9 +943,19 @@
       "kind": "item"
     },
     {
+      "path": "/items/brown-jangoon-pants",
+      "name": "Brown Jangoon Pants",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-brown-jangoon-shoes",
       "name": "Brown Jangoon Shoes",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/brown-jangoon-skirt",
+      "name": "Brown Jangoon Skirt",
+      "kind": "item"
     },
     {
       "path": "/items/brown-jester",
@@ -1000,6 +1025,11 @@
     {
       "path": "/items/brown-piettra",
       "name": "Brown Piettra",
+      "kind": "item"
+    },
+    {
+      "path": "/items/brown-piettra-skirt",
+      "name": "Brown Piettra Skirt",
       "kind": "item"
     },
     {
@@ -1388,8 +1418,18 @@
       "kind": "item"
     },
     {
+      "path": "/items/dark-piette-pants",
+      "name": "Dark Piette Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/dark-piettra",
       "name": "Dark Piettra",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-piettra-skirt",
+      "name": "Dark Piettra Skirt",
       "kind": "item"
     },
     {
@@ -1401,6 +1441,11 @@
       "path": "/recipes/craft-dark-savata",
       "name": "Dark Savata",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/dark-shadow-1041073",
+      "name": "Dark Shadow (Female)",
+      "kind": "item"
     },
     {
       "path": "/items/dark-starlight",

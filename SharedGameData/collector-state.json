@@ -1,16 +1,6 @@
 {
-  "cursor": 372,
+  "cursor": 378,
   "queue": [
-    "/items/dark-shadow-1041073",
-    "/items/dark-shadow",
-    "/items/black-jangoon-pants",
-    "/items/black-jangoon-skirt",
-    "/items/blue-piette-pants",
-    "/items/brown-jangoon-pants",
-    "/items/brown-jangoon-skirt",
-    "/items/brown-piettra-skirt",
-    "/items/dark-piette-pants",
-    "/items/dark-piettra-skirt",
     "/items/forked-spear",
     "/items/zeco",
     "/items/fish-spear",
@@ -367,7 +357,6 @@
     "/items/two-handed-sword-attack-scroll-chaos",
     "/items/wand-magic-attack-scroll-lesser",
     "/items/wand-magic-attack-scroll-chaos",
-    "/items/wand-magic-attack-scroll-greater",
     "/recipes/craft-white-fingerless-gloves",
     "/items/cold-sweat",
     "/items/smiling-mask",
@@ -1322,7 +1311,6 @@
     "/items/mokbi-throwing-stars",
     "/items/pet-equip-speed-scroll-greater",
     "/items/tablecloth",
-    "/items/white-doros-robe",
     "/items/wooden-buckler",
     "/quests/second-material-delivery-for-building-a-new-house",
     "/maps/golem-s-temple-iii",
@@ -2000,7 +1988,19 @@
     "/items/black-jangoon-armor",
     "/items/blue-jangoon-armor",
     "/monsters/croco",
-    "/monsters/red-drake"
+    "/monsters/red-drake",
+    "/items/el-nath-donor-medal",
+    "/items/aquarium-donor-medal",
+    "/items/ludibrium-donor-medal",
+    "/items/omega-sector-donor-medal",
+    "/items/korean-folk-town-donor-medal",
+    "/items/leafre-donor-medal",
+    "/monsters/skeleton-soldier",
+    "/items/black-jangoon-pants",
+    "/items/black-jangoon-skirt",
+    "/items/blue-piette-pants",
+    "/items/brown-jangoon-pants",
+    "/items/brown-jangoon-skirt"
   ],
-  "priorityCursor": 12
+  "priorityCursor": 0
 }

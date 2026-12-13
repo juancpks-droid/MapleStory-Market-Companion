@@ -5,7 +5,7 @@
   "name": "Wand Magic Attack Scroll: Intermediate",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/wand-magic-attack-scroll-intermediate",
-  "checkedAt": "2026-10-22T09:59:54.642Z",
+  "checkedAt": "2026-12-13T01:21:53.897Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -26,6 +26,17 @@
     }
   ],
   "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Wild Kargo",
+          "path": "/monsters/wild-kargo",
+          "detail": "Level 62"
+        }
+      ],
+      "total": 1
+    },
     {
       "title": "Quest rewards",
       "links": [

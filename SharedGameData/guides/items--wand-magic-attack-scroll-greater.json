@@ -5,7 +5,7 @@
   "name": "Wand Magic Attack Scroll: Greater",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/wand-magic-attack-scroll-greater",
-  "checkedAt": "2026-10-22T09:59:51.654Z",
+  "checkedAt": "2026-12-13T01:21:50.894Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -27,6 +27,17 @@
   ],
   "sections": [
     {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Fairy 4",
+          "path": "/monsters/fairy-4",
+          "detail": "Level 29"
+        }
+      ],
+      "total": 1
+    },
+    {
       "title": "Quest rewards",
       "links": [
         {
@@ -35,12 +46,17 @@
           "detail": "Level 48"
         },
         {
+          "name": "Shadow of the World Tree (Welcome to the Hollow)",
+          "path": "/quests/welcome-to-the-hollow",
+          "detail": "Level 39"
+        },
+        {
           "name": "The Alligators at the Swamp (Taking Out the Alligators 1)",
           "path": "/quests/taking-out-the-alligators-1",
           "detail": "Level 48"
         }
       ],
-      "total": 2
+      "total": 3
     },
     {
       "title": "Related items",

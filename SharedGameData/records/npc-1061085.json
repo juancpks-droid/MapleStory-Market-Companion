@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1061085",
+    "name": "Black Jangoon Skirt",
+    "id": "1061085",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-13T01:22:23.866Z",
+  "data": {
+    "sell": 5600,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/black-jangoon-skirt",
+    "checkedAt": "2026-12-13T01:22:23.866Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/black-jangoon-skirt",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}
