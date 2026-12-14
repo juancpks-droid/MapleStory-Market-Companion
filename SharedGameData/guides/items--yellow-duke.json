@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/yellow-duke",
+  "kind": "item",
+  "name": "Yellow Duke",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/yellow-duke",
+  "checkedAt": "2026-12-14T01:11:38.209Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Hat"
+    },
+    {
+      "label": "Required level",
+      "value": "42"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+48"
+    },
+    {
+      "label": "DEX",
+      "value": "+4"
+    },
+    {
+      "label": "Accuracy",
+      "value": "+4"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "4,200 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "74"
+    },
+    {
+      "label": "Required DEX",
+      "value": "32"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Rotten Mushroom",
+          "path": "/monsters/rotten-mushroom",
+          "detail": "Level 56, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blue Duke",
+          "path": "/items/blue-duke",
+          "detail": "Level 42"
+        },
+        {
+          "name": "Red Duke",
+          "path": "/items/red-duke",
+          "detail": "Level 42"
+        },
+        {
+          "name": "Blue Distinction",
+          "path": "/items/blue-distinction",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Blue Guiltian",
+          "path": "/items/blue-guiltian",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Blue Pilfer",
+          "path": "/items/blue-pilfer",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Distinction",
+          "path": "/items/brown-distinction",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Guiltian",
+          "path": "/items/brown-guiltian",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Pilfer",
+          "path": "/items/brown-pilfer",
+          "detail": "Level 40"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

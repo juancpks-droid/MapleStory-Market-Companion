@@ -1,18 +1,6 @@
 {
-  "cursor": 378,
+  "cursor": 384,
   "queue": [
-    "/items/forked-spear",
-    "/items/zeco",
-    "/items/fish-spear",
-    "/items/serpent-s-tongue",
-    "/items/fork-on-a-stick",
-    "/items/holy-spear",
-    "/items/redemption",
-    "/items/blue-duke",
-    "/items/yellow-duke",
-    "/items/black-huntress-armor",
-    "/items/black-steal",
-    "/items/blue-fairy-top",
     "/items/blue-hunter-s-armor",
     "/items/blue-steal",
     "/items/dark-brown-stealer",
@@ -384,7 +372,6 @@
     "/items/dollish-pink",
     "/items/white-mouse-kit",
     "/items/cherry-bubblegum",
-    "/items/5-o-clock-shadow",
     "/items/blackbull-s-deed-to-the-land",
     "/items/green-hawkeye",
     "/items/monster-card",
@@ -2000,7 +1987,20 @@
     "/items/black-jangoon-skirt",
     "/items/blue-piette-pants",
     "/items/brown-jangoon-pants",
-    "/items/brown-jangoon-skirt"
+    "/items/brown-jangoon-skirt",
+    "/items/mu-lung-donor-medal",
+    "/items/herb-town-donor-medal",
+    "/items/ariant-donor-medal",
+    "/items/magatia-donor-medal",
+    "/items/lith-harbor-donor-medal",
+    "/items/orbis-donor-medal",
+    "/monsters/yeti",
+    "/items/holy-spear",
+    "/items/red-duke",
+    "/monsters/rotten-mushroom",
+    "/items/green-fairy-top",
+    "/items/black-huntress-armor",
+    "/items/black-steal"
   ],
-  "priorityCursor": 0
+  "priorityCursor": 4
 }

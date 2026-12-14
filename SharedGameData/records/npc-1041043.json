@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1041043",
+    "name": "Blue Fairy Top",
+    "id": "1041043",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-14T01:11:47.223Z",
+  "data": {
+    "sell": 3000,
+    "buy": 12000,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/blue-fairy-top",
+    "checkedAt": "2026-12-14T01:11:47.223Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/blue-fairy-top",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

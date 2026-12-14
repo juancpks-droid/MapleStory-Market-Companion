@@ -338,6 +338,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/black-huntress-armor",
+      "name": "Black Huntress Armor",
+      "kind": "item"
+    },
+    {
       "path": "/items/black-huntress-pants",
       "name": "Black Huntress Pants",
       "kind": "item"
@@ -433,6 +438,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/black-steal",
+      "name": "Black Steal",
+      "kind": "item"
+    },
+    {
       "path": "/items/black-steal-pants",
       "name": "Black Steal Pants",
       "kind": "item"
@@ -523,6 +533,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/blue-duke",
+      "name": "Blue Duke",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-duo",
       "name": "Blue Duo",
       "kind": "recipe"
@@ -530,6 +545,11 @@
     {
       "path": "/items/blue-fairy-skirt",
       "name": "Blue Fairy Skirt",
+      "kind": "item"
+    },
+    {
+      "path": "/items/blue-fairy-top",
+      "name": "Blue Fairy Top",
       "kind": "item"
     },
     {
@@ -1718,6 +1738,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/fish-spear",
+      "name": "Fish Spear",
+      "kind": "item"
+    },
+    {
       "path": "/shops/flint-s-shop",
       "name": "Flint's Shop",
       "kind": "shop"
@@ -1731,6 +1756,16 @@
       "path": "/maps/forest-west-of-henesys",
       "name": "Forest West of Henesys",
       "kind": "map"
+    },
+    {
+      "path": "/items/fork-on-a-stick",
+      "name": "Fork on a Stick",
+      "kind": "item"
+    },
+    {
+      "path": "/items/forked-spear",
+      "name": "Forked Spear",
+      "kind": "item"
     },
     {
       "path": "/quests/francois-in-need-of-help",
@@ -2106,6 +2141,11 @@
       "path": "/maps/henesys-town-hall",
       "name": "Henesys Town Hall",
       "kind": "map"
+    },
+    {
+      "path": "/items/holy-spear",
+      "name": "Holy Spear",
+      "kind": "item"
     },
     {
       "path": "/monsters/horny-mushroom",
@@ -3058,6 +3098,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/redemption",
+      "name": "Redemption",
+      "kind": "item"
+    },
+    {
       "path": "/items/return-scroll-to-henesys",
       "name": "Return Scroll to Henesys",
       "kind": "item"
@@ -3221,6 +3266,11 @@
       "path": "/monsters/sentinel",
       "name": "Sentinel",
       "kind": "monster"
+    },
+    {
+      "path": "/items/serpent-s-tongue",
+      "name": "Serpent's Tongue",
+      "kind": "item"
     },
     {
       "path": "/items/sf-ninja-mask",
@@ -3973,6 +4023,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/yellow-duke",
+      "name": "Yellow Duke",
+      "kind": "item"
+    },
+    {
       "path": "/items/yellow-headband",
       "name": "Yellow Headband",
       "kind": "item"
@@ -3995,6 +4050,11 @@
     {
       "path": "/items/zard",
       "name": "Zard",
+      "kind": "item"
+    },
+    {
+      "path": "/items/zeco",
+      "name": "Zeco",
       "kind": "item"
     },
     {
