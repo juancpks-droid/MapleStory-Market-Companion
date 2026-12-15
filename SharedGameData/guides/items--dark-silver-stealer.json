@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/dark-silver-stealer",
+  "kind": "item",
+  "name": "Dark Silver Stealer",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/dark-silver-stealer",
+  "checkedAt": "2026-12-15T06:52:26.709Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Topwear"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "Thief"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+40"
+    },
+    {
+      "label": "DEX",
+      "value": "+3"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "3,000 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "12000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "20"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "50"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Iron Hog",
+          "path": "/monsters/iron-hog",
+          "detail": "Level 28, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "Don Hwang's Shop",
+          "path": "/shops/don-hwang-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Huntress Armor",
+          "path": "/items/black-huntress-armor",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Black Steal",
+          "path": "/items/black-steal",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Fairy Top",
+          "path": "/items/blue-fairy-top",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Hunter's Armor",
+          "path": "/items/blue-hunter-s-armor",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Steal",
+          "path": "/items/blue-steal",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Dark Brown Stealer",
+          "path": "/items/dark-brown-stealer",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Dark Hunter's Armor",
+          "path": "/items/dark-hunter-s-armor",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Green Fairy Top",
+          "path": "/items/green-fairy-top",
+          "detail": "Level 30"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

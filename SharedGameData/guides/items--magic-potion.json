@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/magic-potion",
+  "kind": "item",
+  "name": "Magic Potion",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/magic-potion",
+  "checkedAt": "2026-12-15T06:52:35.567Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Buff potions"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "250 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "500 mesos"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Blue Mushroom",
+          "path": "/monsters/blue-mushroom",
+          "detail": "Level 19, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Horny Mushroom",
+          "path": "/monsters/horny-mushroom",
+          "detail": "Level 22, 0.95% drop rate, 633 kills counted"
+        },
+        {
+          "name": "Rocky Mask",
+          "path": "/monsters/rocky-mask",
+          "detail": "Level 24, about 2.4%, usual for its kind"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "Len the Fairy's Shop",
+          "path": "/shops/len-the-fairy-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Quest rewards",
+      "links": [
+        {
+          "name": "Ronnie & the Fairies Building a New House (First Material Delivery for Building a New House)",
+          "path": "/quests/first-material-delivery-for-building-a-new-house",
+          "detail": "Level 41"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

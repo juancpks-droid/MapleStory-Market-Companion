@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1040057",
+    "name": "Dark Brown Stealer",
+    "id": "1040057",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-15T06:52:20.590Z",
+  "data": {
+    "sell": 3000,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/dark-brown-stealer",
+    "checkedAt": "2026-12-15T06:52:20.590Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/dark-brown-stealer",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

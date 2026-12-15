@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-14T01:11:47.340Z",
+  "publishedAt": "2026-12-15T06:52:53.799Z",
   "catalogItems": 12726,
-  "guideRecords": 814,
-  "referenceRecords": 287,
+  "guideRecords": 828,
+  "referenceRecords": 296,
   "entries": [
     {
       "file": "guides/items--5-o-clock-shadow.json",
@@ -66,6 +66,13 @@
       "bytes": 1877,
       "sha256": "5d153b181ae6ac4d543ce401e941ffcecb00189e484fb3e93fcf13f61afc774e",
       "checkedAt": "2026-11-15T16:28:56.577Z",
+      "kind": "item"
+    },
+    {
+      "file": "guides/items--aqua-golden-circlet.json",
+      "bytes": 2618,
+      "sha256": "7140a4d5eb4a2a5bbc8ac8b9eb4dc629d215e1cde4498726247fccd13e0de511",
+      "checkedAt": "2026-12-15T06:52:47.736Z",
       "kind": "item"
     },
     {
@@ -391,6 +398,13 @@
       "kind": "item"
     },
     {
+      "file": "guides/items--blue-hunter-s-armor.json",
+      "bytes": 2590,
+      "sha256": "29455a0594aa48cbc8d00335ccfca2b735b993537258bbc3565c2fecbdce428e",
+      "checkedAt": "2026-12-15T06:52:14.542Z",
+      "kind": "item"
+    },
+    {
       "file": "guides/items--blue-hunter-s-pants.json",
       "bytes": 2665,
       "sha256": "7a26bbd3bc97016e96932760de26963f3d5b9006aaa78bf34e1e49f0b0ec8601",
@@ -451,6 +465,13 @@
       "bytes": 2319,
       "sha256": "bacc03855e4f1fc25bef3a861f771c907d04a7ab8d9fc25ff0315f78ba2d4a4a",
       "checkedAt": "2026-10-30T10:13:27.152Z",
+      "kind": "item"
+    },
+    {
+      "file": "guides/items--blue-maro.json",
+      "bytes": 2544,
+      "sha256": "c0f6e4db712d296ce01818cf3c417e51d6416aa492edc233ccc652b570905f57",
+      "checkedAt": "2026-12-15T06:52:50.605Z",
       "kind": "item"
     },
     {
@@ -524,6 +545,13 @@
       "kind": "item"
     },
     {
+      "file": "guides/items--blue-sonata.json",
+      "bytes": 2567,
+      "sha256": "ce76adbd1715a8ee0829101cd013a58bb6db5fe76883597f594a6b476c63a8c0",
+      "checkedAt": "2026-12-15T06:52:53.574Z",
+      "kind": "item"
+    },
+    {
       "file": "guides/items--blue-starlight.json",
       "bytes": 2625,
       "sha256": "6581bbc4b41b417f08fea8e07c1a52e243944073eb6848ee85f0999ba90d2d8f",
@@ -535,6 +563,13 @@
       "bytes": 2661,
       "sha256": "0e95623b1cf138e31171882a59bc174286ffa92eb1a02dfc110978929ed26428",
       "checkedAt": "2026-12-11T02:46:54.716Z",
+      "kind": "item"
+    },
+    {
+      "file": "guides/items--blue-steal.json",
+      "bytes": 2580,
+      "sha256": "03bb8220763ca96d64c7228fcf5aa7104fe75ff098f56d02e0e8d50810f7f055",
+      "checkedAt": "2026-12-15T06:52:17.595Z",
       "kind": "item"
     },
     {
@@ -937,6 +972,13 @@
       "kind": "item"
     },
     {
+      "file": "guides/items--dark-brown-stealer.json",
+      "bytes": 2584,
+      "sha256": "30d5a8d6f1857b32428b0ccd7d55e70141a74294f105d593e0036779fe31a699",
+      "checkedAt": "2026-12-15T06:52:20.590Z",
+      "kind": "item"
+    },
+    {
       "file": "guides/items--dark-burgler.json",
       "bytes": 2596,
       "sha256": "d98b1c604bd06aeb937feca2587d9b3582331b609068f6c1f2dac2576f90888e",
@@ -955,6 +997,13 @@
       "bytes": 2711,
       "sha256": "959891d2ee7c15c1b178cdf95e2fdccf823db19d677700710ba68258bb253227",
       "checkedAt": "2026-12-07T23:04:42.791Z",
+      "kind": "item"
+    },
+    {
+      "file": "guides/items--dark-hunter-s-armor.json",
+      "bytes": 2639,
+      "sha256": "2319ba6e95ba187f148003d010f8db42ae3c8d52ac8b474a8b76fa3c9a27cde4",
+      "checkedAt": "2026-12-15T06:52:23.598Z",
       "kind": "item"
     },
     {
@@ -1046,6 +1095,13 @@
       "bytes": 2579,
       "sha256": "2ee34c73d55a3b8175306095fa365e3cdadf5cb1f935b0d50bcae3d3c614b72d",
       "checkedAt": "2026-12-13T01:22:14.877Z",
+      "kind": "item"
+    },
+    {
+      "file": "guides/items--dark-silver-stealer.json",
+      "bytes": 2889,
+      "sha256": "0ff72584a7ce392e077087c88c800291e52f27b9b2da6e935fa2f7ecb393f23a",
+      "checkedAt": "2026-12-15T06:52:26.709Z",
       "kind": "item"
     },
     {
@@ -1557,6 +1613,13 @@
       "bytes": 3055,
       "sha256": "7d4991049c896be0d0f347183fd638979a4a83f64b664522465195828699b153",
       "checkedAt": "2026-11-20T17:55:41.736Z",
+      "kind": "item"
+    },
+    {
+      "file": "guides/items--magic-potion.json",
+      "bytes": 1812,
+      "sha256": "41be282fe1148811afdff4625066dd827f9440bd9431720e5890b5b0820cf4ab",
+      "checkedAt": "2026-12-15T06:52:35.567Z",
       "kind": "item"
     },
     {
@@ -2514,8 +2577,8 @@
     {
       "file": "guides/maps--construction-site-north-of-kerning-city.json",
       "bytes": 3016,
-      "sha256": "86166f2fc407d9017d5161e2b6113f32cc6c6bcb6ebe8bd2b61b9f7bb8e1a845",
-      "checkedAt": "2026-10-23T09:58:02.460Z",
+      "sha256": "0a1fab7f88017332960a8fdcfcd3808f39202e9b790a71378f9ab722b95fcc82",
+      "checkedAt": "2026-12-15T06:52:08.541Z",
       "kind": "map"
     },
     {
@@ -2647,8 +2710,8 @@
     {
       "file": "guides/maps--henesys-hunting-ground-iii.json",
       "bytes": 1784,
-      "sha256": "88ad7b2900feddc82db14860a17b34aedb70ef872f882e103a83e2949b904216",
-      "checkedAt": "2026-10-23T09:57:59.465Z",
+      "sha256": "9028850f65b36f42254908cf1481fd5b260b6c179f63fa8c9a9561d39c9566d5",
+      "checkedAt": "2026-12-15T06:52:05.528Z",
       "kind": "map"
     },
     {
@@ -2807,9 +2870,9 @@
     },
     {
       "file": "guides/maps--mushroom-garden-10001021.json",
-      "bytes": 1464,
-      "sha256": "a3adff64e3b764cdd8ef497770edbf0ed512b97ab9cd4843c2d984038aa0f43b",
-      "checkedAt": "2026-10-23T09:57:56.474Z",
+      "bytes": 1406,
+      "sha256": "c7c897e462240a1331f22d5c4cd712973683ee24c164aaad6852d0b86a6f018a",
+      "checkedAt": "2026-12-15T06:52:02.617Z",
       "kind": "map"
     },
     {
@@ -2976,8 +3039,8 @@
     {
       "file": "guides/maps--sunset-sky.json",
       "bytes": 1910,
-      "sha256": "aa43887fc727ed580e4e3cfa0b3adb3d21c51ca0932bc9856cbc871993a895c2",
-      "checkedAt": "2026-10-23T09:58:05.485Z",
+      "sha256": "657f3088fda0a1253a80d9607180ccfeeba3fef84a4a7bbcb19cb05351df1a2a",
+      "checkedAt": "2026-12-15T06:52:11.535Z",
       "kind": "map"
     },
     {
@@ -3002,6 +3065,13 @@
       "kind": "map"
     },
     {
+      "file": "guides/maps--the-cave-of-trial-ii.json",
+      "bytes": 1525,
+      "sha256": "606f47aa1b96e6c463c23dbbc9d6fe863173bb22a3e37ff0c5f6e6d0461e3578",
+      "checkedAt": "2026-12-15T06:52:38.647Z",
+      "kind": "map"
+    },
+    {
       "file": "guides/maps--the-cave-of-trial-iii.json",
       "bytes": 1611,
       "sha256": "7ca7f829eec180a290cd0f2168a38ad5466db55ad1fd0c57712d9a1192cf9a36",
@@ -3013,6 +3083,13 @@
       "bytes": 1202,
       "sha256": "af985936aebba9a74159f55422cbdb8ba8cde7b3d07972dd73a0cb1ec29aa4a0",
       "checkedAt": "2026-10-29T10:13:23.941Z",
+      "kind": "map"
+    },
+    {
+      "file": "guides/maps--the-door-to-zakum.json",
+      "bytes": 1013,
+      "sha256": "a2390ef16a0ca0623b6b5bbeca4f149171bc170e42f32889545068074698c8de",
+      "checkedAt": "2026-12-15T06:52:41.542Z",
       "kind": "map"
     },
     {
@@ -3083,6 +3160,13 @@
       "bytes": 1532,
       "sha256": "bf81196a072078a7e7599ad8e056d9cca932a6c87e976699abd03d3b2e534392",
       "checkedAt": "2026-11-15T16:29:32.740Z",
+      "kind": "map"
+    },
+    {
+      "file": "guides/maps--the-passage.json",
+      "bytes": 1198,
+      "sha256": "fe6bfee782744f65e8af83f62bcbd8699b311c3e16ba250c3c21e7a449b9ab4a",
+      "checkedAt": "2026-12-15T06:52:44.578Z",
       "kind": "map"
     },
     {
@@ -4297,6 +4381,13 @@
       "kind": "npc"
     },
     {
+      "file": "guides/npcs--ronnie.json",
+      "bytes": 3352,
+      "sha256": "051021a350487737058132f0ca963d7da68929fa8e1bbf7f1945ecebb53575d6",
+      "checkedAt": "2026-12-15T06:52:29.523Z",
+      "kind": "npc"
+    },
+    {
       "file": "guides/npcs--rowen-the-fairy.json",
       "bytes": 2320,
       "sha256": "2de0489e1350ded14f9f3c5c9d715645aa22df78f70061d627aa8f71cc63ecf4",
@@ -4595,6 +4686,13 @@
       "bytes": 2055,
       "sha256": "acbea72704fa228d81acb75e37a1ffe568c05c59a70148ab66f8f23a6986362c",
       "checkedAt": "2026-10-25T09:53:53.375Z",
+      "kind": "quest"
+    },
+    {
+      "file": "guides/quests--returned-secret-book.json",
+      "bytes": 2052,
+      "sha256": "29f9c8ac49f61517c4337de0fbf0a7699ed7e7f55be87bcb27f0445fc608ef89",
+      "checkedAt": "2026-12-15T06:52:32.599Z",
       "kind": "quest"
     },
     {
@@ -6047,6 +6145,13 @@
       "kind": "npc"
     },
     {
+      "file": "records/npc-1002208.json",
+      "bytes": 680,
+      "sha256": "96738fb8c5312c63152fb277fcc45d101548e8c6810a46048c8bc5416924cf32",
+      "checkedAt": "2026-12-15T06:52:53.574Z",
+      "kind": "npc"
+    },
+    {
       "file": "records/npc-1002209.json",
       "bytes": 683,
       "sha256": "cb6cea965e2377f98e7fb085c340020a00bd128b6e4c5b3aac2889cba7e587cd",
@@ -6054,10 +6159,24 @@
       "kind": "npc"
     },
     {
+      "file": "records/npc-1002211.json",
+      "bytes": 674,
+      "sha256": "d427bdd92521b21e7ccafa8ef8c56325031262ebeea0f4027abf7a832fa64666",
+      "checkedAt": "2026-12-15T06:52:50.605Z",
+      "kind": "npc"
+    },
+    {
       "file": "records/npc-1002214.json",
       "bytes": 677,
       "sha256": "15709ca58210e08cee28c941d216d1ccfabaf210abe0e9cd66ceaaa268f04a1e",
       "checkedAt": "2026-11-26T19:10:05.890Z",
+      "kind": "npc"
+    },
+    {
+      "file": "records/npc-1002216.json",
+      "bytes": 704,
+      "sha256": "02895579a81c8a1b3b1a3c24f9597c616dcfd2cc912a1f8442b271f6145b8725",
+      "checkedAt": "2026-12-15T06:52:47.736Z",
       "kind": "npc"
     },
     {
@@ -6124,10 +6243,38 @@
       "kind": "npc"
     },
     {
+      "file": "records/npc-1040057.json",
+      "bytes": 701,
+      "sha256": "920ca6dced2f9ba312f6e6c57205f66be8e707b223c68f83f7ce2087dc90760b",
+      "checkedAt": "2026-12-15T06:52:20.590Z",
+      "kind": "npc"
+    },
+    {
+      "file": "records/npc-1040058.json",
+      "bytes": 705,
+      "sha256": "d663cf602b4dba33a4d5d2397b981af0ba3a48ac70c404721545447eb17e54e6",
+      "checkedAt": "2026-12-15T06:52:26.709Z",
+      "kind": "npc"
+    },
+    {
       "file": "records/npc-1040063.json",
       "bytes": 698,
       "sha256": "8d38511fefb718dea82b4c576fc271f526791d39bc097d1b71447ed5b687054e",
       "checkedAt": "2026-11-20T17:54:59.638Z",
+      "kind": "npc"
+    },
+    {
+      "file": "records/npc-1040068.json",
+      "bytes": 705,
+      "sha256": "a83a6abfb2d57887bd8a405a074020e5049d6bf5f80f7c836c1eb63dad879a52",
+      "checkedAt": "2026-12-15T06:52:23.598Z",
+      "kind": "npc"
+    },
+    {
+      "file": "records/npc-1040070.json",
+      "bytes": 704,
+      "sha256": "9051a27a5e254d50bf1baf9f1bb9567f8ad5eb9134b52052f979f12a4f0721e7",
+      "checkedAt": "2026-12-15T06:52:14.542Z",
       "kind": "npc"
     },
     {
@@ -6198,6 +6345,13 @@
       "bytes": 681,
       "sha256": "a53331cceb9eb8de5dbccdde94477ab1cd17a4d57adceb1e59024d90536cd5c1",
       "checkedAt": "2026-12-14T01:11:44.218Z",
+      "kind": "npc"
+    },
+    {
+      "file": "records/npc-1041049.json",
+      "bytes": 677,
+      "sha256": "4562fdc42680910e3e512330164ab190b0abd56ac73904f5c2ca26616a6294bf",
+      "checkedAt": "2026-12-15T06:52:17.595Z",
       "kind": "npc"
     },
     {
@@ -7164,6 +7318,13 @@
       "bytes": 674,
       "sha256": "7e18884e907d55ca9f3384e5fdaa82824834908d0209491a4c7ccfbb5df11625",
       "checkedAt": "2026-12-11T02:46:27.829Z",
+      "kind": "npc"
+    },
+    {
+      "file": "records/npc-2002002.json",
+      "bytes": 675,
+      "sha256": "63dede73caeb77a16d5bff829945e85735eed08a31fdb8eb75503d6ce5d2bb65",
+      "checkedAt": "2026-12-15T06:52:35.567Z",
       "kind": "npc"
     },
     {

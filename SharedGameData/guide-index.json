@@ -143,6 +143,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/aqua-golden-circlet",
+      "name": "Aqua Golden Circlet",
+      "kind": "item"
+    },
+    {
       "path": "/items/armillary-shield-paint-portugal",
       "name": "Armillary Shield Paint (Portugal)",
       "kind": "item"
@@ -588,6 +593,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-hunter-s-armor",
+      "name": "Blue Hunter's Armor",
+      "kind": "item"
+    },
+    {
       "path": "/items/blue-hunter-s-pants",
       "name": "Blue Hunter's Pants",
       "kind": "item"
@@ -656,6 +666,11 @@
       "path": "/recipes/craft-blue-magic-shoes",
       "name": "Blue Magic Shoes",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/blue-maro",
+      "name": "Blue Maro",
+      "kind": "item"
     },
     {
       "path": "/items/blue-matty",
@@ -763,8 +778,18 @@
       "kind": "item"
     },
     {
+      "path": "/items/blue-sonata",
+      "name": "Blue Sonata",
+      "kind": "item"
+    },
+    {
       "path": "/items/blue-starlight",
       "name": "Blue Starlight",
+      "kind": "item"
+    },
+    {
+      "path": "/items/blue-steal",
+      "name": "Blue Steal",
       "kind": "item"
     },
     {
@@ -1333,6 +1358,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/dark-brown-stealer",
+      "name": "Dark Brown Stealer",
+      "kind": "item"
+    },
+    {
       "path": "/items/dark-brown-stealer-pants",
       "name": "Dark Brown Stealer Pants",
       "kind": "item"
@@ -1355,6 +1385,11 @@
     {
       "path": "/items/dark-guiltian",
       "name": "Dark Guiltian",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-hunter-s-armor",
+      "name": "Dark Hunter's Armor",
       "kind": "item"
     },
     {
@@ -1465,6 +1500,11 @@
     {
       "path": "/items/dark-shadow-1041073",
       "name": "Dark Shadow (Female)",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-silver-stealer",
+      "name": "Dark Silver Stealer",
       "kind": "item"
     },
     {
@@ -2508,6 +2548,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/magic-potion",
+      "name": "Magic Potion",
+      "kind": "item"
+    },
+    {
       "path": "/npcs/magician-job-instructor",
       "name": "Magician Job Instructor (The Forest North of Ellinia)",
       "kind": "npc"
@@ -2646,6 +2691,11 @@
       "path": "/shops/mr-sweatbottom-s-shop",
       "name": "Mr. Sweatbottom's Shop",
       "kind": "shop"
+    },
+    {
+      "path": "/quests/returned-secret-book",
+      "name": "Mr. Wetbottom's Secret Book (Returned Secret Book)",
+      "kind": "quest"
     },
     {
       "path": "/quests/secret-to-unagi-special",
@@ -3163,6 +3213,11 @@
       "kind": "monster"
     },
     {
+      "path": "/npcs/ronnie",
+      "name": "Ronnie",
+      "kind": "npc"
+    },
+    {
       "path": "/quests/first-material-delivery-for-building-a-new-house",
       "name": "Ronnie & the Fairies Building a New House (First Material Delivery for Building a New House)",
       "kind": "quest"
@@ -3553,6 +3608,11 @@
       "kind": "map"
     },
     {
+      "path": "/maps/the-cave-of-trial-ii",
+      "name": "The Cave of Trial II",
+      "kind": "map"
+    },
+    {
       "path": "/maps/the-cave-of-trial-iii",
       "name": "The Cave of Trial III",
       "kind": "map"
@@ -3560,6 +3620,11 @@
     {
       "path": "/maps/the-crown-flyer",
       "name": "The Crown-Flyer",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/the-door-to-zakum",
+      "name": "The Door to Zakum",
       "kind": "map"
     },
     {
@@ -3631,6 +3696,11 @@
       "path": "/items/the-nine-dragons",
       "name": "The Nine Dragons",
       "kind": "item"
+    },
+    {
+      "path": "/maps/the-passage",
+      "name": "The Passage",
+      "kind": "map"
     },
     {
       "path": "/maps/the-pig-beach",

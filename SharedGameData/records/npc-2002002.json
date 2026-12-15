@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:2002002",
+    "name": "Magic Potion",
+    "id": "2002002",
+    "category": "Use"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-15T06:52:35.567Z",
+  "data": {
+    "sell": 250,
+    "buy": 500,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/magic-potion",
+    "checkedAt": "2026-12-15T06:52:35.567Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/magic-potion",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

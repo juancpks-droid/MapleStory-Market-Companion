@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/dark-brown-stealer",
+  "kind": "item",
+  "name": "Dark Brown Stealer",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/dark-brown-stealer",
+  "checkedAt": "2026-12-15T06:52:20.590Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Topwear"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "Thief"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+40"
+    },
+    {
+      "label": "STR",
+      "value": "+3"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "3,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "20"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "50"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Malady",
+          "path": "/monsters/malady",
+          "detail": "Level 55, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Huntress Armor",
+          "path": "/items/black-huntress-armor",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Black Steal",
+          "path": "/items/black-steal",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Fairy Top",
+          "path": "/items/blue-fairy-top",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Hunter's Armor",
+          "path": "/items/blue-hunter-s-armor",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Steal",
+          "path": "/items/blue-steal",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Dark Hunter's Armor",
+          "path": "/items/dark-hunter-s-armor",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Dark Silver Stealer",
+          "path": "/items/dark-silver-stealer",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Green Fairy Top",
+          "path": "/items/green-fairy-top",
+          "detail": "Level 30"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}
