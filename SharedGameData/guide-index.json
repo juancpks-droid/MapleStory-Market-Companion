@@ -533,6 +533,16 @@
       "kind": "item"
     },
     {
+      "path": "/items/blue-china",
+      "name": "Blue China",
+      "kind": "item"
+    },
+    {
+      "path": "/items/blue-china-pants",
+      "name": "Blue China Pants",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-diros",
       "name": "Blue Diros",
       "kind": "recipe"
@@ -698,9 +708,19 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-moon-1041078",
+      "name": "Blue Moon (Topwear)",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-moon-gloves",
       "name": "Blue Moon Gloves",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/blue-moon-pants",
+      "name": "Blue Moon Pants",
+      "kind": "item"
     },
     {
       "path": "/recipes/craft-blue-moon-shoes",
@@ -953,6 +973,16 @@
       "kind": "item"
     },
     {
+      "path": "/items/brown-china",
+      "name": "Brown China",
+      "kind": "item"
+    },
+    {
+      "path": "/items/brown-china-pants",
+      "name": "Brown China Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/brown-distinction",
       "name": "Brown Distinction",
       "kind": "item"
@@ -1060,6 +1090,11 @@
     {
       "path": "/items/brown-matty",
       "name": "Brown Matty",
+      "kind": "item"
+    },
+    {
+      "path": "/items/brown-moon",
+      "name": "Brown Moon",
       "kind": "item"
     },
     {
@@ -1535,6 +1570,11 @@
     {
       "path": "/items/dark-shadow-1041073",
       "name": "Dark Shadow (Female)",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-shouldermail",
+      "name": "Dark Shouldermail",
       "kind": "item"
     },
     {
@@ -2023,6 +2063,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/green-china",
+      "name": "Green China",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-green-diros",
       "name": "Green Diros",
       "kind": "recipe"
@@ -2326,6 +2371,11 @@
       "path": "/monsters/iron-hog",
       "name": "Iron Hog",
       "kind": "monster"
+    },
+    {
+      "path": "/items/ivory-shouldermail",
+      "name": "Ivory Shouldermail",
+      "kind": "item"
     },
     {
       "path": "/npcs/jane",
@@ -2648,6 +2698,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/maroon-moon",
+      "name": "Maroon Moon",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/master-chronos",
       "name": "Master Chronos",
       "kind": "monster"
@@ -2851,6 +2906,11 @@
       "path": "/monsters/octopus",
       "name": "Octopus",
       "kind": "monster"
+    },
+    {
+      "path": "/items/ogre-mask",
+      "name": "Ogre Mask",
+      "kind": "item"
     },
     {
       "path": "/quests/olaf-s-second-training",
