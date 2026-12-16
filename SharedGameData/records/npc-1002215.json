@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1002215",
+    "name": "Flame Golden Circlet",
+    "id": "1002215",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-16T04:26:24.515Z",
+  "data": {
+    "sell": 6600,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/flame-golden-circlet",
+    "checkedAt": "2026-12-16T04:26:24.515Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/flame-golden-circlet",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

@@ -483,6 +483,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blood-camel-boots",
+      "name": "Blood Camel Boots",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blood-mesana",
       "name": "Blood Mesana",
       "kind": "recipe"
@@ -558,6 +563,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/blue-goldrunners",
+      "name": "Blue Goldrunners",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-goldwind-shoes",
       "name": "Blue Goldwind Shoes",
       "kind": "recipe"
@@ -566,6 +576,11 @@
       "path": "/recipes/craft-blue-goni-shoes",
       "name": "Blue Goni Shoes",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/blue-gore-boots",
+      "name": "Blue Gore Boots",
+      "kind": "item"
     },
     {
       "path": "/items/blue-guiltian",
@@ -863,6 +878,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/bronze-crusader-helm",
+      "name": "Bronze Crusader Helm",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-bronze-guardian",
       "name": "Bronze Guardian",
       "kind": "recipe"
@@ -1101,6 +1121,11 @@
       "path": "/recipes/craft-brown-skullcap",
       "name": "Brown Skullcap",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/brown-sonata",
+      "name": "Brown Sonata",
+      "kind": "item"
     },
     {
       "path": "/items/brown-starlight",
@@ -1383,6 +1408,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/dark-golden-circlet",
+      "name": "Dark Golden Circlet",
+      "kind": "item"
+    },
+    {
       "path": "/items/dark-guiltian",
       "name": "Dark Guiltian",
       "kind": "item"
@@ -1445,6 +1475,11 @@
     {
       "path": "/items/dark-moonlight",
       "name": "Dark Moonlight",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-moss-boots",
+      "name": "Dark Moss Boots",
       "kind": "item"
     },
     {
@@ -1783,6 +1818,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/flame-golden-circlet",
+      "name": "Flame Golden Circlet",
+      "kind": "item"
+    },
+    {
       "path": "/shops/flint-s-shop",
       "name": "Flint's Shop",
       "kind": "shop"
@@ -1820,6 +1860,11 @@
     {
       "path": "/items/fruit-knife",
       "name": "Fruit Knife",
+      "kind": "item"
+    },
+    {
+      "path": "/items/fu-manchu",
+      "name": "Fu Manchu",
       "kind": "item"
     },
     {
@@ -1998,9 +2043,19 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/green-goldrunners",
+      "name": "Green Goldrunners",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-green-goni-shoes",
       "name": "Green Goni Shoes",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/green-gore-boots",
+      "name": "Green Gore Boots",
+      "kind": "item"
     },
     {
       "path": "/items/green-headband",
@@ -2031,6 +2086,11 @@
       "path": "/recipes/craft-green-marker",
       "name": "Green Marker",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/green-maro",
+      "name": "Green Maro",
+      "kind": "item"
     },
     {
       "path": "/items/green-matty",
@@ -2708,6 +2768,11 @@
       "kind": "quest"
     },
     {
+      "path": "/items/mummy-mask",
+      "name": "Mummy Mask",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/mushmom",
       "name": "Mushmom",
       "kind": "monster"
@@ -2800,6 +2865,11 @@
     {
       "path": "/items/one-handed-weapon-crafting-catalyst",
       "name": "One-Handed Weapon Crafting Catalyst",
+      "kind": "item"
+    },
+    {
+      "path": "/items/orange-goldrunners",
+      "name": "Orange Goldrunners",
       "kind": "item"
     },
     {

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1072138",
+    "name": "Orange Goldrunners",
+    "id": "1072138",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-16T04:26:48.484Z",
+  "data": {
+    "sell": 9000,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/orange-goldrunners",
+    "checkedAt": "2026-12-16T04:26:48.484Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/orange-goldrunners",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

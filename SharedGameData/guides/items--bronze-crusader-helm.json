@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/bronze-crusader-helm",
+  "kind": "item",
+  "name": "Bronze Crusader Helm",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/bronze-crusader-helm",
+  "checkedAt": "2026-12-16T04:26:15.449Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Hat"
+    },
+    {
+      "label": "Required level",
+      "value": "50"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+54"
+    },
+    {
+      "label": "DEX",
+      "value": "+5"
+    },
+    {
+      "label": "Accuracy",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "6,600 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "90"
+    },
+    {
+      "label": "Required DEX",
+      "value": "40"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Officer Skeleton",
+          "path": "/monsters/officer-skeleton",
+          "detail": "Level 63, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Quest rewards",
+      "links": [
+        {
+          "name": "Luke the Security Guy's Wish to Travel",
+          "path": "/quests/luke-the-security-guy-s-wish-to-travel",
+          "detail": "Level 46"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Used in crafting",
+      "links": [
+        {
+          "name": "Mithril Crusader Helm",
+          "path": "/recipes/craft-mithril-crusader-helm",
+          "detail": ""
+        },
+        {
+          "name": "Silver Crusader Helm",
+          "path": "/recipes/craft-silver-crusader-helm",
+          "detail": ""
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Aqua Golden Circlet",
+          "path": "/items/aqua-golden-circlet",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Black Maro",
+          "path": "/items/black-maro",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Maro",
+          "path": "/items/blue-maro",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Sonata",
+          "path": "/items/blue-sonata",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Brown Sonata",
+          "path": "/items/brown-sonata",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Dark Golden Circlet",
+          "path": "/items/dark-golden-circlet",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Flame Golden Circlet",
+          "path": "/items/flame-golden-circlet",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green Maro",
+          "path": "/items/green-maro",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

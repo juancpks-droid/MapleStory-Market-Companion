@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/flame-golden-circlet",
+  "kind": "item",
+  "name": "Flame Golden Circlet",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/flame-golden-circlet",
+  "checkedAt": "2026-12-16T04:26:24.515Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Hat"
+    },
+    {
+      "label": "Required level",
+      "value": "50"
+    },
+    {
+      "label": "Class",
+      "value": "Magician"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+24"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+26"
+    },
+    {
+      "label": "Max HP",
+      "value": "+50"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "6,600 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "90"
+    },
+    {
+      "label": "Required LUK",
+      "value": "40"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Luster Pixie",
+          "path": "/monsters/luster-pixie",
+          "detail": "about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Red Drake",
+          "path": "/monsters/red-drake",
+          "detail": "Level 60, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Aqua Golden Circlet",
+          "path": "/items/aqua-golden-circlet",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Black Maro",
+          "path": "/items/black-maro",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Maro",
+          "path": "/items/blue-maro",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Sonata",
+          "path": "/items/blue-sonata",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Bronze Crusader Helm",
+          "path": "/items/bronze-crusader-helm",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Brown Sonata",
+          "path": "/items/brown-sonata",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Dark Golden Circlet",
+          "path": "/items/dark-golden-circlet",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green Maro",
+          "path": "/items/green-maro",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}
