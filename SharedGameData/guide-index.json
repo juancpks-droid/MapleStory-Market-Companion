@@ -458,6 +458,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/black-tube",
+      "name": "Black Tube",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-black-wind-shoes",
       "name": "Black Wind Shoes",
       "kind": "recipe"
@@ -1103,6 +1108,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/brown-moon-pants",
+      "name": "Brown Moon Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/brown-moonlight",
       "name": "Brown Moonlight",
       "kind": "item"
@@ -1578,6 +1588,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/dark-shouldermail-pants",
+      "name": "Dark Shouldermail Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/dark-silver-stealer",
       "name": "Dark Silver Stealer",
       "kind": "item"
@@ -1796,6 +1811,11 @@
       "path": "/maps/ellinia",
       "name": "Ellinia",
       "kind": "map"
+    },
+    {
+      "path": "/items/emergency-rescue-tube",
+      "name": "Emergency Rescue Tube",
+      "kind": "item"
     },
     {
       "path": "/items/england-face-painting",
@@ -2068,6 +2088,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/green-china-pants",
+      "name": "Green China Pants",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-green-diros",
       "name": "Green Diros",
       "kind": "recipe"
@@ -2253,6 +2278,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/heavy-hammer",
+      "name": "Heavy Hammer",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/hector",
       "name": "Hector",
       "kind": "monster"
@@ -2375,6 +2405,16 @@
     {
       "path": "/items/ivory-shouldermail",
       "name": "Ivory Shouldermail",
+      "kind": "item"
+    },
+    {
+      "path": "/items/ivory-shouldermail-pants",
+      "name": "Ivory Shouldermail Pants",
+      "kind": "item"
+    },
+    {
+      "path": "/items/jacker",
+      "name": "Jacker",
       "kind": "item"
     },
     {
@@ -2603,6 +2643,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/lollipop",
+      "name": "Lollipop",
+      "kind": "item"
+    },
+    {
       "path": "/items/long-brown-beard",
       "name": "Long Brown Beard",
       "kind": "item"
@@ -2700,6 +2745,11 @@
     {
       "path": "/items/maroon-moon",
       "name": "Maroon Moon",
+      "kind": "item"
+    },
+    {
+      "path": "/items/maroon-moon-pants",
+      "name": "Maroon Moon Pants",
       "kind": "item"
     },
     {
@@ -3130,6 +3180,11 @@
     {
       "path": "/items/purple-salt-shoes",
       "name": "Purple Salt Shoes",
+      "kind": "item"
+    },
+    {
+      "path": "/items/purple-tube",
+      "name": "Purple Tube",
       "kind": "item"
     },
     {
@@ -3695,6 +3750,11 @@
     {
       "path": "/items/taegeuk-paint-korea",
       "name": "Taegeuk Paint (Korea)",
+      "kind": "item"
+    },
+    {
+      "path": "/items/tamus",
+      "name": "Tamus",
       "kind": "item"
     },
     {

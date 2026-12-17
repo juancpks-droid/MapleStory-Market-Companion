@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/black-tube",
+  "kind": "item",
+  "name": "Black Tube",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/black-tube",
+  "checkedAt": "2026-12-17T15:55:29.833Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "One-handed blunt"
+    },
+    {
+      "label": "Required level",
+      "value": "50"
+    },
+    {
+      "label": "Class",
+      "value": "All classes"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+66"
+    },
+    {
+      "label": "Avoidability",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "13,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "90"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Tortie",
+          "path": "/monsters/tortie",
+          "detail": "Level 46, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Knuckle Mace",
+          "path": "/items/knuckle-mace",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Red Flowery Tube",
+          "path": "/items/red-flowery-tube",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Frying Pan",
+          "path": "/items/frying-pan",
+          "detail": "Level 55"
+        },
+        {
+          "name": "Jacker",
+          "path": "/items/jacker",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Purple Tube",
+          "path": "/items/purple-tube",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Emergency Rescue Tube",
+          "path": "/items/emergency-rescue-tube",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Tamus",
+          "path": "/items/tamus",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Blue Flowery Tube",
+          "path": "/items/blue-flowery-tube",
+          "detail": "Level 35"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

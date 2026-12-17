@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/jacker",
+  "kind": "item",
+  "name": "Jacker",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/jacker",
+  "checkedAt": "2026-12-17T15:55:32.813Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "One-handed blunt"
+    },
+    {
+      "label": "Required level",
+      "value": "40"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+59"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "9,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "80"
+    },
+    {
+      "label": "Required DEX",
+      "value": "35"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Croco",
+          "path": "/monsters/croco",
+          "detail": "Level 52, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Purple Tube",
+          "path": "/items/purple-tube",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Blue Flowery Tube",
+          "path": "/items/blue-flowery-tube",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Heavy Hammer",
+          "path": "/items/heavy-hammer",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Red Flowery Tube",
+          "path": "/items/red-flowery-tube",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Lollipop",
+          "path": "/items/lollipop",
+          "detail": "Level 30"
+        },
+        {
+          "name": "War Hammer",
+          "path": "/items/war-hammer",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Black Tube",
+          "path": "/items/black-tube",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Knuckle Mace",
+          "path": "/items/knuckle-mace",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

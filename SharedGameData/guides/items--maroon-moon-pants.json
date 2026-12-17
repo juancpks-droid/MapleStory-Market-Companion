@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/maroon-moon-pants",
+  "kind": "item",
+  "name": "Maroon Moon Pants",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/maroon-moon-pants",
+  "checkedAt": "2026-12-17T15:55:26.813Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Bottomwear"
+    },
+    {
+      "label": "Required level",
+      "value": "50"
+    },
+    {
+      "label": "Class",
+      "value": "Thief"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+41"
+    },
+    {
+      "label": "DEX",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "8,800 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "40"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "90"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Lunar Pixie",
+          "path": "/monsters/lunar-pixie",
+          "detail": "about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Malady",
+          "path": "/monsters/malady",
+          "detail": "Level 55, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blue China Pants",
+          "path": "/items/blue-china-pants",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Moon Pants",
+          "path": "/items/blue-moon-pants",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Shouldermail Pants",
+          "path": "/items/blue-shouldermail-pants",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Brown China Pants",
+          "path": "/items/brown-china-pants",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Brown Moon Pants",
+          "path": "/items/brown-moon-pants",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Dark Shouldermail Pants",
+          "path": "/items/dark-shouldermail-pants",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green China Pants",
+          "path": "/items/green-china-pants",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Ivory Shouldermail Pants",
+          "path": "/items/ivory-shouldermail-pants",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

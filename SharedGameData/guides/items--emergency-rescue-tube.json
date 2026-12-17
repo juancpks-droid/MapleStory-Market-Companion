@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/emergency-rescue-tube",
+  "kind": "item",
+  "name": "Emergency Rescue Tube",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/emergency-rescue-tube",
+  "checkedAt": "2026-12-17T15:55:38.853Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "One-handed blunt"
+    },
+    {
+      "label": "Required level",
+      "value": "60"
+    },
+    {
+      "label": "Class",
+      "value": "All classes"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+76"
+    },
+    {
+      "label": "Max HP",
+      "value": "+60"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "17,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "110"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Tamus",
+          "path": "/items/tamus",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Frying Pan",
+          "path": "/items/frying-pan",
+          "detail": "Level 55"
+        },
+        {
+          "name": "Black Tube",
+          "path": "/items/black-tube",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Knuckle Mace",
+          "path": "/items/knuckle-mace",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Colorful Tube",
+          "path": "/items/colorful-tube",
+          "detail": "Level 70"
+        },
+        {
+          "name": "The Judgement",
+          "path": "/items/the-judgement",
+          "detail": "Level 70"
+        },
+        {
+          "name": "Red Flowery Tube",
+          "path": "/items/red-flowery-tube",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Jacker",
+          "path": "/items/jacker",
+          "detail": "Level 40"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

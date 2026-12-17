@@ -5,7 +5,7 @@
   "name": "Firebomb",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/monsters/firebomb",
-  "checkedAt": "2026-10-24T09:53:20.080Z",
+  "checkedAt": "2026-12-17T15:55:02.826Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -73,7 +73,7 @@
         {
           "name": "Firebomb Flame",
           "path": "/items/firebomb-flame",
-          "detail": "Monster drops"
+          "detail": "Monster drops, about 41%, usual for its kind"
         },
         {
           "name": "Gold Ore",
