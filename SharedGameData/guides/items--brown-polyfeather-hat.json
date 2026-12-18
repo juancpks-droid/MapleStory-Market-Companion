@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/brown-polyfeather-hat",
+  "kind": "item",
+  "name": "Brown Polyfeather Hat",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/brown-polyfeather-hat",
+  "checkedAt": "2026-12-18T15:53:07.803Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Hat"
+    },
+    {
+      "label": "Required level",
+      "value": "60"
+    },
+    {
+      "label": "Class",
+      "value": "Bowman"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+45"
+    },
+    {
+      "label": "DEX",
+      "value": "+6"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "9,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "50"
+    },
+    {
+      "label": "Required DEX",
+      "value": "110"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Polyfeather Hat",
+          "path": "/items/black-polyfeather-hat",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Blue Oriental Helmet",
+          "path": "/items/blue-oriental-helmet",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Blue Seraphis",
+          "path": "/items/blue-seraphis",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Bronze Identity",
+          "path": "/items/bronze-identity",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Dark Identity",
+          "path": "/items/dark-identity",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Dark Seraphis",
+          "path": "/items/dark-seraphis",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Green Seraphis",
+          "path": "/items/green-seraphis",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Red Oriental Helmet",
+          "path": "/items/red-oriental-helmet",
+          "detail": "Level 60"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

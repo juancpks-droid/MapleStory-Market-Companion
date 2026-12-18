@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/war-hammer",
+  "kind": "item",
+  "name": "War Hammer",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/war-hammer",
+  "checkedAt": "2026-12-18T15:52:46.763Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "One-handed blunt"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+49"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "5,500 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "22000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "60"
+    },
+    {
+      "label": "Required DEX",
+      "value": "25"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Evil Eye",
+          "path": "/monsters/evil-eye",
+          "detail": "Level 27, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "River's Shop",
+          "path": "/shops/river-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Lollipop",
+          "path": "/items/lollipop",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Fusion Mace",
+          "path": "/items/fusion-mace",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Pig Illustrated",
+          "path": "/items/pig-illustrated",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Plunger",
+          "path": "/items/plunger",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Blue Flowery Tube",
+          "path": "/items/blue-flowery-tube",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Heavy Hammer",
+          "path": "/items/heavy-hammer",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Pointed Shovel",
+          "path": "/items/pointed-shovel",
+          "detail": "Level 22"
+        },
+        {
+          "name": "Hard Briefcase",
+          "path": "/items/hard-briefcase",
+          "detail": "Level 20"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

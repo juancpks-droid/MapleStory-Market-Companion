@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "path": "/monsters/leatty",
+  "kind": "monster",
+  "name": "Leatty",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/monsters/leatty",
+  "checkedAt": "2026-12-18T15:52:49.835Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Level",
+      "value": "32"
+    },
+    {
+      "label": "HP",
+      "value": "841"
+    },
+    {
+      "label": "EXP",
+      "value": "62"
+    },
+    {
+      "label": "MP",
+      "value": "50"
+    },
+    {
+      "label": "Attack",
+      "value": "198"
+    },
+    {
+      "label": "Defense",
+      "value": "20"
+    },
+    {
+      "label": "Accuracy",
+      "value": "99"
+    },
+    {
+      "label": "Avoidability",
+      "value": "20"
+    },
+    {
+      "label": "Weak to",
+      "value": "Fire"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Where it spawns",
+      "links": [
+        {
+          "name": "Snowy Hill",
+          "path": "/maps/snowy-hill",
+          "detail": "Ossyria, 27 spawn points"
+        },
+        {
+          "name": "Orbis Tower <5th Floor>",
+          "path": "/maps/orbis-tower-5th-floor",
+          "detail": "Ossyria, 26 spawn points"
+        },
+        {
+          "name": "Orbis Tower <4th Floor>",
+          "path": "/maps/orbis-tower-4th-floor",
+          "detail": "Ossyria, 12 spawn points"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "title": "Drops",
+      "links": [
+        {
+          "name": "Animal Fur Bundle",
+          "path": "/items/animal-fur-bundle",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Blue Potion",
+          "path": "/items/blue-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Emerald Ore",
+          "path": "/items/emerald-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Leatty Furball",
+          "path": "/items/leatty-furball",
+          "detail": "Monster drops, about 41%, usual for its kind"
+        },
+        {
+          "name": "Orange Potion",
+          "path": "/items/orange-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Power Crystal Ore",
+          "path": "/items/power-crystal-ore",
+          "detail": "Crafting materials"
+        },
+        {
+          "name": "The Summoning Rock",
+          "path": "/items/the-summoning-rock",
+          "detail": "Magic rocks"
+        },
+        {
+          "name": "Wolbi Throwing Stars",
+          "path": "/items/wolbi-throwing-stars",
+          "detail": "Throwing stars"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

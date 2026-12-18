@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-24T09:53:44.113Z",
+  "checkedAt": "2026-12-18T15:52:31.803Z",
   "data": {
     "sell": 600,
     "buy": 1200,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/bronze-koif",
-    "checkedAt": "2026-10-24T09:53:44.113Z"
+    "checkedAt": "2026-12-18T15:52:31.803Z"
   },
   "provenance": {
     "source": "CCPLZ",

@@ -423,6 +423,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/black-polyfeather-hat",
+      "name": "Black Polyfeather Hat",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/black-ratz",
       "name": "Black Ratz",
       "kind": "monster"
@@ -758,6 +763,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-oriental-helmet",
+      "name": "Blue Oriental Helmet",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-penance",
       "name": "Blue Penance",
       "kind": "recipe"
@@ -791,6 +801,11 @@
       "path": "/recipes/craft-blue-savata",
       "name": "Blue Savata",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/blue-seraphis",
+      "name": "Blue Seraphis",
+      "kind": "item"
     },
     {
       "path": "/items/blue-shouldermail",
@@ -911,6 +926,11 @@
       "path": "/recipes/craft-bronze-guardian",
       "name": "Bronze Guardian",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/bronze-identity",
+      "name": "Bronze Identity",
+      "kind": "item"
     },
     {
       "path": "/recipes/craft-bronze-igor",
@@ -1150,6 +1170,11 @@
     {
       "path": "/items/brown-pole-feather-hat",
       "name": "Brown Pole-Feather Hat",
+      "kind": "item"
+    },
+    {
+      "path": "/items/brown-polyfeather-hat",
+      "name": "Brown Polyfeather Hat",
       "kind": "item"
     },
     {
@@ -1473,6 +1498,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/dark-identity",
+      "name": "Dark Identity",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/dark-jr-yeti",
       "name": "Dark Jr. Yeti",
       "kind": "monster"
@@ -1576,6 +1606,11 @@
       "path": "/recipes/craft-dark-savata",
       "name": "Dark Savata",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/dark-seraphis",
+      "name": "Dark Seraphis",
+      "kind": "item"
     },
     {
       "path": "/items/dark-shadow-1041073",
@@ -2611,6 +2646,11 @@
       "path": "/recipes/craft-leather-purse",
       "name": "Leather Purse",
       "kind": "recipe"
+    },
+    {
+      "path": "/monsters/leatty",
+      "name": "Leatty",
+      "kind": "monster"
     },
     {
       "path": "/items/lemon",
@@ -3673,6 +3713,11 @@
       "kind": "item"
     },
     {
+      "path": "/monsters/spirit-viking",
+      "name": "Spirit Viking",
+      "kind": "monster"
+    },
+    {
       "path": "/items/spool-of-thread",
       "name": "Spool of Thread",
       "kind": "item"
@@ -4151,6 +4196,11 @@
       "path": "/recipes/craft-war-bow",
       "name": "War Bow",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/war-hammer",
+      "name": "War Hammer",
+      "kind": "item"
     },
     {
       "path": "/maps/watch-out-for-icy-path-i",
