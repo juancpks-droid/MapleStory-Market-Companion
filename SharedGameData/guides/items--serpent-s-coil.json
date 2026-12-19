@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/serpent-s-coil",
+  "kind": "item",
+  "name": "Serpent's Coil",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/serpent-s-coil",
+  "checkedAt": "2026-12-19T15:05:51.058Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Dagger"
+    },
+    {
+      "label": "Required level",
+      "value": "60"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior, Thief"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+77"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "17,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "55"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "120"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Rotten Mushroom",
+          "path": "/monsters/rotten-mushroom",
+          "detail": "Level 56, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Deadly Fin",
+          "path": "/items/deadly-fin",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Honorbound",
+          "path": "/items/honorbound",
+          "detail": "Level 55"
+        },
+        {
+          "name": "Sworn Brother Dagger",
+          "path": "/items/sworn-brother-dagger",
+          "detail": "Level 55"
+        },
+        {
+          "name": "Plastic Bottle",
+          "path": "/items/plastic-bottle",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Sai",
+          "path": "/items/sai",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Shinkita",
+          "path": "/items/shinkita",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Golden River",
+          "path": "/items/golden-river",
+          "detail": "Level 70"
+        },
+        {
+          "name": "Kandine",
+          "path": "/items/kandine",
+          "detail": "Level 70"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

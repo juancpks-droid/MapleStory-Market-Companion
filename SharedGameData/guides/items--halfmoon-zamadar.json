@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/halfmoon-zamadar",
+  "kind": "item",
+  "name": "Halfmoon Zamadar",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/halfmoon-zamadar",
+  "checkedAt": "2026-12-19T15:05:54.233Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Dagger"
+    },
+    {
+      "label": "Required level",
+      "value": "35"
+    },
+    {
+      "label": "Class",
+      "value": "Thief"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+53"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "7,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "30"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "70"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Evil Eye",
+          "path": "/monsters/evil-eye",
+          "detail": "Level 27, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Glowshroom",
+          "path": "/monsters/glowshroom",
+          "detail": "Level 39, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Halfmoon Zamadar",
+          "path": "/recipes/craft-halfmoon-zamadar",
+          "detail": "Crafting skill level 7"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Cass",
+          "path": "/items/cass",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Reef Claw",
+          "path": "/items/reef-claw",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Gephart",
+          "path": "/items/gephart",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Korean Fan",
+          "path": "/items/korean-fan",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Forked Dagger",
+          "path": "/items/forked-dagger",
+          "detail": "Level 27"
+        },
+        {
+          "name": "Iron Dagger",
+          "path": "/items/iron-dagger",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Bazlud",
+          "path": "/items/bazlud",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Stinger",
+          "path": "/items/stinger",
+          "detail": "Level 22"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

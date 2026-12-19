@@ -263,6 +263,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/bazlud",
+      "name": "Bazlud",
+      "kind": "item"
+    },
+    {
       "path": "/maps/beach-hunting-ground",
       "name": "Beach Hunting Ground",
       "kind": "map"
@@ -1678,6 +1683,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/deadly-fin",
+      "name": "Deadly Fin",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/death-teddy",
       "name": "Death Teddy",
       "kind": "monster"
@@ -1786,6 +1796,11 @@
       "path": "/maps/dungeon-southern-forest-iv",
       "name": "Dungeon, Southern Forest IV",
       "kind": "map"
+    },
+    {
+      "path": "/monsters/duskmander",
+      "name": "Duskmander",
+      "kind": "monster"
     },
     {
       "path": "/items/earring-int-scroll-greater",
@@ -1995,6 +2010,11 @@
     {
       "path": "/items/gentleman-s-mustache",
       "name": "Gentleman's Mustache",
+      "kind": "item"
+    },
+    {
+      "path": "/items/gephart",
+      "name": "Gephart",
       "kind": "item"
     },
     {
@@ -2223,6 +2243,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/green-seraphis",
+      "name": "Green Seraphis",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-green-silky-boots",
       "name": "Green Silky Boots",
       "kind": "recipe"
@@ -2285,6 +2310,11 @@
     {
       "path": "/items/guan-yu-beard",
       "name": "Guan Yu Beard",
+      "kind": "item"
+    },
+    {
+      "path": "/items/halfmoon-zamadar",
+      "name": "Halfmoon Zamadar",
       "kind": "item"
     },
     {
@@ -2600,6 +2630,11 @@
     {
       "path": "/items/knuckle-mace",
       "name": "Knuckle Mace",
+      "kind": "item"
+    },
+    {
+      "path": "/items/korean-fan",
+      "name": "Korean Fan",
       "kind": "item"
     },
     {
@@ -3503,6 +3538,11 @@
       "kind": "item"
     },
     {
+      "path": "/recipes/craft-sai",
+      "name": "Sai",
+      "kind": "recipe"
+    },
+    {
       "path": "/npcs/sam",
       "name": "Sam (Snail Hunting Ground I)",
       "kind": "npc"
@@ -3548,6 +3588,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/serpent-s-coil",
+      "name": "Serpent's Coil",
+      "kind": "item"
+    },
+    {
       "path": "/items/serpent-s-tongue",
       "name": "Serpent's Tongue",
       "kind": "item"
@@ -3565,6 +3610,11 @@
     {
       "path": "/items/shield-def-scroll-intermediate",
       "name": "Shield DEF Scroll: Intermediate",
+      "kind": "item"
+    },
+    {
+      "path": "/items/shinkita",
+      "name": "Shinkita",
       "kind": "item"
     },
     {

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/korean-fan",
+  "kind": "item",
+  "name": "Korean Fan",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/korean-fan",
+  "checkedAt": "2026-12-19T15:05:45.064Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Dagger"
+    },
+    {
+      "label": "Required level",
+      "value": "40"
+    },
+    {
+      "label": "Class",
+      "value": "All classes"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+55"
+    },
+    {
+      "label": "Accuracy",
+      "value": "+1"
+    },
+    {
+      "label": "Avoidability",
+      "value": "+1"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "9,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "70"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Lorang",
+          "path": "/monsters/lorang",
+          "detail": "Level 38, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Gephart",
+          "path": "/items/gephart",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Halfmoon Zamadar",
+          "path": "/items/halfmoon-zamadar",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Bazlud",
+          "path": "/items/bazlud",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Cass",
+          "path": "/items/cass",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Reef Claw",
+          "path": "/items/reef-claw",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Plastic Bottle",
+          "path": "/items/plastic-bottle",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Sai",
+          "path": "/items/sai",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Shinkita",
+          "path": "/items/shinkita",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

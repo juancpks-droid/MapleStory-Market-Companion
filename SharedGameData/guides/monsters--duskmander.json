@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "path": "/monsters/duskmander",
+  "kind": "monster",
+  "name": "Duskmander",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/monsters/duskmander",
+  "checkedAt": "2026-12-19T15:05:30.072Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Level",
+      "value": "50"
+    },
+    {
+      "label": "HP",
+      "value": "2,682"
+    },
+    {
+      "label": "EXP",
+      "value": "133"
+    },
+    {
+      "label": "MP",
+      "value": "80"
+    },
+    {
+      "label": "Attack",
+      "value": "234"
+    },
+    {
+      "label": "Defense",
+      "value": "10"
+    },
+    {
+      "label": "Accuracy",
+      "value": "129"
+    },
+    {
+      "label": "Avoidability",
+      "value": "30"
+    },
+    {
+      "label": "Weak to",
+      "value": "Ice"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Where it spawns",
+      "links": [
+        {
+          "name": "Forbidden Entrance",
+          "path": "/maps/forbidden-entrance",
+          "detail": "Victoria Island, 12 spawn points"
+        },
+        {
+          "name": "Decayed Tunnel I",
+          "path": "/maps/decayed-tunnel-i",
+          "detail": "Victoria Island, 11 spawn points"
+        },
+        {
+          "name": "Perilous Descent II",
+          "path": "/maps/perilous-descent-ii",
+          "detail": "Victoria Island, 11 spawn points"
+        },
+        {
+          "name": "Perilous Descent III",
+          "path": "/maps/perilous-descent-iii",
+          "detail": "Victoria Island, 9 spawn points"
+        },
+        {
+          "name": "Precipice of Darkness",
+          "path": "/maps/precipice-of-darkness",
+          "detail": "Victoria Island, 9 spawn points"
+        },
+        {
+          "name": "The End of Fleeting Light",
+          "path": "/maps/the-end-of-fleeting-light",
+          "detail": "Victoria Island, 6 spawn points"
+        }
+      ],
+      "total": 6
+    },
+    {
+      "title": "Drops",
+      "links": [
+        {
+          "name": "Blue Potion",
+          "path": "/items/blue-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Duskmander Tail",
+          "path": "/items/duskmander-tail",
+          "detail": "Monster drops, about 41%, usual for its kind"
+        },
+        {
+          "name": "Sai",
+          "path": "/items/sai",
+          "detail": "Dagger, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Silver Ore",
+          "path": "/items/silver-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "White Potion",
+          "path": "/items/white-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        }
+      ],
+      "total": 5
+    },
+    {
+      "title": "Quests that need it",
+      "links": [
+        {
+          "name": "The Hearthkeeper (Embers in the Garden)",
+          "path": "/quests/embers-in-the-garden",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

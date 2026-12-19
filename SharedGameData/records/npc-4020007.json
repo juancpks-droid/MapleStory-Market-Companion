@@ -7,13 +7,13 @@
     "category": "Etc"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-24T09:53:50.107Z",
+  "checkedAt": "2026-12-19T15:05:06.213Z",
   "data": {
     "sell": 240,
     "buy": null,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/diamond-ore",
-    "checkedAt": "2026-10-24T09:53:50.107Z"
+    "checkedAt": "2026-12-19T15:05:06.213Z"
   },
   "provenance": {
     "source": "CCPLZ",

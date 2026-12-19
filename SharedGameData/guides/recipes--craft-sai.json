@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "path": "/recipes/craft-sai",
+  "kind": "recipe",
+  "name": "Sai",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/recipes/craft-sai",
+  "checkedAt": "2026-12-19T15:05:33.182Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Crafting skill",
+      "value": "Weaponcrafting"
+    },
+    {
+      "label": "Crafting skill level",
+      "value": "10"
+    },
+    {
+      "label": "Meso cost",
+      "value": "13,500"
+    },
+    {
+      "label": "Crafts",
+      "value": "1"
+    },
+    {
+      "label": "Crafting EXP",
+      "value": "200"
+    },
+    {
+      "label": "Crafting fee (mesos)",
+      "value": "13500"
+    },
+    {
+      "label": "Result quantity",
+      "value": "1"
+    },
+    {
+      "label": "Required skill level",
+      "value": "10"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Makes",
+      "links": [
+        {
+          "name": "Sai",
+          "path": "/items/sai",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Ingredients",
+      "links": [
+        {
+          "name": "Bronze Ingot",
+          "path": "/items/bronze-ingot",
+          "detail": "x5"
+        },
+        {
+          "name": "Diamond",
+          "path": "/items/diamond",
+          "detail": "x6"
+        },
+        {
+          "name": "Gold Ingot",
+          "path": "/items/gold-ingot",
+          "detail": "x5"
+        },
+        {
+          "name": "Screw",
+          "path": "/items/screw",
+          "detail": "x30"
+        }
+      ],
+      "total": 4
+    },
+    {
+      "title": "Optional catalyst",
+      "links": [
+        {
+          "name": "One-Handed Weapon Crafting Catalyst",
+          "path": "/items/one-handed-weapon-crafting-catalyst",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Result",
+      "links": [
+        {
+          "name": "Sai",
+          "path": "/items/sai",
+          "detail": "Quantity: 1"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Catalyst",
+      "links": [
+        {
+          "name": "One-Handed Weapon Crafting Catalyst",
+          "path": "/items/one-handed-weapon-crafting-catalyst",
+          "detail": "Quantity: 1"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}
