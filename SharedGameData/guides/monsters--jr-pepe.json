@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "path": "/monsters/jr-pepe",
+  "kind": "monster",
+  "name": "Jr. Pepe",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/monsters/jr-pepe",
+  "checkedAt": "2026-12-20T15:21:57.182Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Level",
+      "value": "35"
+    },
+    {
+      "label": "HP",
+      "value": "1,279"
+    },
+    {
+      "label": "EXP",
+      "value": "74"
+    },
+    {
+      "label": "MP",
+      "value": "50"
+    },
+    {
+      "label": "Attack",
+      "value": "174"
+    },
+    {
+      "label": "Defense",
+      "value": "15"
+    },
+    {
+      "label": "Accuracy",
+      "value": "114"
+    },
+    {
+      "label": "Avoidability",
+      "value": "22"
+    },
+    {
+      "label": "Weak to",
+      "value": "Fire"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Where it spawns",
+      "links": [
+        {
+          "name": "Orbis Tower <2nd Floor>",
+          "path": "/maps/orbis-tower-2nd-floor",
+          "detail": "Ossyria, 23 spawn points"
+        },
+        {
+          "name": "Orbis Tower <1st Floor>",
+          "path": "/maps/orbis-tower-1st-floor",
+          "detail": "Ossyria, 22 spawn points"
+        },
+        {
+          "name": "Snowy Hill",
+          "path": "/maps/snowy-hill",
+          "detail": "Ossyria, 20 spawn points"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "title": "Drops",
+      "links": [
+        {
+          "name": "Aquamarine Ore",
+          "path": "/items/aquamarine-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Arrows for Bows",
+          "path": "/items/arrows-for-bows",
+          "detail": "Arrows for bows, about 1.1%, usual for its kind"
+        },
+        {
+          "name": "Arrows for Crossbows",
+          "path": "/items/arrows-for-crossbows",
+          "detail": "Arrows for crossbows, about 1.1%, usual for its kind"
+        },
+        {
+          "name": "Black Huntress Armor",
+          "path": "/items/black-huntress-armor",
+          "detail": "Topwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Blue Potion",
+          "path": "/items/blue-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Jr. Pepe's Fish",
+          "path": "/items/jr-pepe-s-fish",
+          "detail": "Monster drops, about 41%, usual for its kind"
+        },
+        {
+          "name": "Mithril Ore",
+          "path": "/items/mithril-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Mokbi Throwing Stars",
+          "path": "/items/mokbi-throwing-stars",
+          "detail": "Throwing stars"
+        },
+        {
+          "name": "Orange Potion",
+          "path": "/items/orange-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Pet Equip Speed Scroll: Intermediate",
+          "path": "/items/pet-equip-speed-scroll-intermediate",
+          "detail": "Pet equipment scrolls"
+        },
+        {
+          "name": "Stiff Feather",
+          "path": "/items/stiff-feather",
+          "detail": "Crafting materials, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "The Magic Rock",
+          "path": "/items/the-magic-rock",
+          "detail": "Magic rocks"
+        },
+        {
+          "name": "Zard",
+          "path": "/items/zard",
+          "detail": "Two-handed sword, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 13
+    }
+  ]
+}

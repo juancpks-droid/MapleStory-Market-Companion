@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "path": "/monsters/jr-grupin",
+  "kind": "monster",
+  "name": "Jr. Grupin",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/monsters/jr-grupin",
+  "checkedAt": "2026-12-20T15:21:54.067Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Level",
+      "value": "33"
+    },
+    {
+      "label": "HP",
+      "value": "910"
+    },
+    {
+      "label": "EXP",
+      "value": "66"
+    },
+    {
+      "label": "MP",
+      "value": "70"
+    },
+    {
+      "label": "Attack",
+      "value": "185"
+    },
+    {
+      "label": "Defense",
+      "value": "10"
+    },
+    {
+      "label": "Accuracy",
+      "value": "112"
+    },
+    {
+      "label": "Avoidability",
+      "value": "24"
+    },
+    {
+      "label": "Weak to",
+      "value": "Fire"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Where it spawns",
+      "links": [
+        {
+          "name": "Garden of Green I",
+          "path": "/maps/garden-of-green-i",
+          "detail": "Ossyria, 23 spawn points"
+        },
+        {
+          "name": "The Road to Garden of 3 Colors",
+          "path": "/maps/the-road-to-garden-of-3-colors",
+          "detail": "Ossyria, 9 spawn points"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Drops",
+      "links": [
+        {
+          "name": "Amethyst Ore",
+          "path": "/items/amethyst-ore",
+          "detail": "Gems & gem ores, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Animal Fur Bundle",
+          "path": "/items/animal-fur-bundle",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Arrows for Bows",
+          "path": "/items/arrows-for-bows",
+          "detail": "Arrows for bows, about 1.1%, usual for its kind"
+        },
+        {
+          "name": "Arrows for Crossbows",
+          "path": "/items/arrows-for-crossbows",
+          "detail": "Arrows for crossbows, about 1.1%, usual for its kind"
+        },
+        {
+          "name": "Blue Potion",
+          "path": "/items/blue-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Fragment of Magic",
+          "path": "/items/fragment-of-magic",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Kumbi Throwing Stars",
+          "path": "/items/kumbi-throwing-stars",
+          "detail": "Throwing stars"
+        },
+        {
+          "name": "Leather",
+          "path": "/items/leather",
+          "detail": "Monster drops, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Orange Potion",
+          "path": "/items/orange-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Orihalcon Ore",
+          "path": "/items/orihalcon-ore",
+          "detail": "Ores & ingots, about 1.2%, usual for its kind"
+        },
+        {
+          "name": "Purple Steal",
+          "path": "/items/purple-steal",
+          "detail": "Topwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Red Knucklevest Pants",
+          "path": "/items/red-knucklevest-pants",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Sapphire Earrings",
+          "path": "/items/sapphire-earrings",
+          "detail": "Earring, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Sky Blue Umbrella",
+          "path": "/items/sky-blue-umbrella",
+          "detail": "One-handed sword, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Solid Horn",
+          "path": "/items/solid-horn",
+          "detail": "Monster drops, about 41%, usual for its kind"
+        },
+        {
+          "name": "Staff Magic Attack Scroll: Greater",
+          "path": "/items/staff-magic-attack-scroll-greater",
+          "detail": "Staff scrolls"
+        },
+        {
+          "name": "Wisdom Crystal Ore",
+          "path": "/items/wisdom-crystal-ore",
+          "detail": "Crafting materials, about 3.2%, usual for its kind"
+        }
+      ],
+      "total": 17
+    }
+  ]
+}

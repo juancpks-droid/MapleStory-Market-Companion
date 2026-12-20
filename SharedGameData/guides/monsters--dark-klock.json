@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "path": "/monsters/dark-klock",
+  "kind": "monster",
+  "name": "Dark Klock",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/monsters/dark-klock",
+  "checkedAt": "2026-12-20T15:21:51.105Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Level",
+      "value": "76"
+    },
+    {
+      "label": "HP",
+      "value": "13,101"
+    },
+    {
+      "label": "EXP",
+      "value": "360"
+    },
+    {
+      "label": "MP",
+      "value": "75"
+    },
+    {
+      "label": "Attack",
+      "value": "415"
+    },
+    {
+      "label": "Defense",
+      "value": "20"
+    },
+    {
+      "label": "Accuracy",
+      "value": "147"
+    },
+    {
+      "label": "Avoidability",
+      "value": "42"
+    },
+    {
+      "label": "Weak to",
+      "value": "Holy"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Drops",
+      "links": [
+        {
+          "name": "Evil Spirit",
+          "path": "/items/evil-spirit",
+          "detail": "Monster drops, about 41%, usual for its kind"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

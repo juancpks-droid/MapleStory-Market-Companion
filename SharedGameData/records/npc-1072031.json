@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-24T09:54:02.109Z",
+  "checkedAt": "2026-12-20T15:21:27.079Z",
   "data": {
     "sell": 900,
     "buy": 1800,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/red-ninja-sandals",
-    "checkedAt": "2026-10-24T09:54:02.109Z"
+    "checkedAt": "2026-12-20T15:21:27.079Z"
   },
   "provenance": {
     "source": "CCPLZ",

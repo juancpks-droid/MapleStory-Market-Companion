@@ -1,16 +1,6 @@
 {
-  "cursor": 420,
+  "cursor": 426,
   "queue": [
-    "/items/cass",
-    "/monsters/dark-klock",
-    "/monsters/jr-grupin",
-    "/monsters/jr-pepe",
-    "/monsters/ligator",
-    "/items/yellow-umbrella",
-    "/items/cutlus",
-    "/items/red-whip",
-    "/items/hero-s-gladius",
-    "/items/gladius",
     "/items/jeweled-katar",
     "/items/sky-blue-umbrella",
     "/items/eloon",
@@ -352,7 +342,6 @@
     "/items/yellow-dye",
     "/npcs/arturo",
     "/maps/perion-department-store",
-    "/items/blue-starlight",
     "/shops/arturo-s-shop",
     "/quests/a-heart-of-stillness-and-wood-10619",
     "/quests/i-m-bored-2",
@@ -581,9 +570,7 @@
     "/quests/nella-s-old-memory",
     "/quests/too-shy-to-say-it-himself",
     "/items/basic-archer-gloves",
-    "/items/long-sword",
     "/items/omok-piece-mushroom",
-    "/items/red-ninja-sandals",
     "/items/shoes-jump-scroll-greater",
     "/items/spear",
     "/items/white-gomushin",
@@ -2000,7 +1987,20 @@
     "/items/gephart",
     "/monsters/grupin",
     "/items/deadly-fin",
-    "/items/korean-fan"
+    "/items/korean-fan",
+    "/items/advanced-knight-medal",
+    "/items/captain-knight-medal",
+    "/items/lie-detector-medal",
+    "/items/use-clean-language-medal",
+    "/items/ask-me-anything-medal",
+    "/items/be-my-friend-medal",
+    "/maps/orbis-tower-1st-floor",
+    "/items/alligator-skin-pouch",
+    "/items/traus",
+    "/items/newspaper-sword",
+    "/monsters/wraith",
+    "/items/cutlus",
+    "/items/red-whip"
   ],
-  "priorityCursor": 12
+  "priorityCursor": 0
 }

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/cass",
+  "kind": "item",
+  "name": "Cass",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/cass",
+  "checkedAt": "2026-12-20T15:21:48.218Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Dagger"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior, Thief"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+47"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "5,500 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "22000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "25"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "60"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Zombie Lupin",
+          "path": "/monsters/zombie-lupin",
+          "detail": "Level 41, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "River's Shop",
+          "path": "/shops/river-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Reef Claw",
+          "path": "/items/reef-claw",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Forked Dagger",
+          "path": "/items/forked-dagger",
+          "detail": "Level 27"
+        },
+        {
+          "name": "Iron Dagger",
+          "path": "/items/iron-dagger",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Halfmoon Zamadar",
+          "path": "/items/halfmoon-zamadar",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Stinger",
+          "path": "/items/stinger",
+          "detail": "Level 22"
+        },
+        {
+          "name": "Coconut Knife",
+          "path": "/items/coconut-knife",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Gephart",
+          "path": "/items/gephart",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Korean Fan",
+          "path": "/items/korean-fan",
+          "detail": "Level 40"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

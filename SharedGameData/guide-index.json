@@ -1308,6 +1308,11 @@
       "kind": "quest"
     },
     {
+      "path": "/items/cass",
+      "name": "Cass",
+      "kind": "item"
+    },
+    {
       "path": "/maps/caution-falling-down",
       "name": "Caution Falling Down",
       "kind": "map"
@@ -1428,6 +1433,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/cutlus",
+      "name": "Cutlus",
+      "kind": "item"
+    },
+    {
       "path": "/items/dagger-attack-scroll-greater",
       "name": "Dagger Attack Scroll: Greater",
       "kind": "item"
@@ -1510,6 +1520,11 @@
     {
       "path": "/monsters/dark-jr-yeti",
       "name": "Dark Jr. Yeti",
+      "kind": "monster"
+    },
+    {
+      "path": "/monsters/dark-klock",
+      "name": "Dark Klock",
       "kind": "monster"
     },
     {
@@ -2033,6 +2048,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/gladius",
+      "name": "Gladius",
+      "kind": "item"
+    },
+    {
       "path": "/items/gloves-attack-scroll-chaos",
       "name": "Gloves Attack Scroll: Chaos",
       "kind": "item"
@@ -2538,6 +2558,11 @@
       "kind": "monster"
     },
     {
+      "path": "/monsters/jr-grupin",
+      "name": "Jr. Grupin",
+      "kind": "monster"
+    },
+    {
       "path": "/monsters/jr-lioner",
       "name": "Jr. Lioner",
       "kind": "monster"
@@ -2545,6 +2570,11 @@
     {
       "path": "/monsters/jr-necki",
       "name": "Jr. Necki",
+      "kind": "monster"
+    },
+    {
+      "path": "/monsters/jr-pepe",
+      "name": "Jr. Pepe",
       "kind": "monster"
     },
     {
@@ -2701,6 +2731,11 @@
       "path": "/shops/len-the-fairy-s-shop",
       "name": "Len the Fairy's Shop",
       "kind": "shop"
+    },
+    {
+      "path": "/monsters/ligator",
+      "name": "Ligator",
+      "kind": "monster"
     },
     {
       "path": "/items/lion-s-fang",
@@ -3400,6 +3435,11 @@
     {
       "path": "/items/red-viper",
       "name": "Red Viper",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-whip",
+      "name": "Red Whip",
       "kind": "item"
     },
     {
@@ -4395,6 +4435,11 @@
     {
       "path": "/items/yellow-kabuki-mask",
       "name": "Yellow Kabuki Mask",
+      "kind": "item"
+    },
+    {
+      "path": "/items/yellow-umbrella",
+      "name": "Yellow Umbrella",
       "kind": "item"
     },
     {

@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-24T09:53:59.167Z",
+  "checkedAt": "2026-12-20T15:21:24.291Z",
   "data": {
     "sell": 1500,
     "buy": 3000,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/long-sword",
-    "checkedAt": "2026-10-24T09:53:59.167Z"
+    "checkedAt": "2026-12-20T15:21:24.291Z"
   },
   "provenance": {
     "source": "CCPLZ",

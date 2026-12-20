@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1302008",
+    "name": "Gladius",
+    "id": "1302008",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-20T15:22:15.092Z",
+  "data": {
+    "sell": 5500,
+    "buy": 22000,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/gladius",
+    "checkedAt": "2026-12-20T15:22:15.092Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/gladius",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}
