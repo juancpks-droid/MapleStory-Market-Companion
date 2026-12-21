@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-25T09:53:38.339Z",
+  "checkedAt": "2026-12-21T19:15:42.355Z",
   "data": {
     "sell": 2500,
     "buy": 5000,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/spear",
-    "checkedAt": "2026-10-25T09:53:38.339Z"
+    "checkedAt": "2026-12-21T19:15:42.355Z"
   },
   "provenance": {
     "source": "CCPLZ",

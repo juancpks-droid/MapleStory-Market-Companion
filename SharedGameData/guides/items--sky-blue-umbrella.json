@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/sky-blue-umbrella",
+  "kind": "item",
+  "name": "Sky Blue Umbrella",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/sky-blue-umbrella",
+  "checkedAt": "2026-12-21T19:15:57.349Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "One-handed sword"
+    },
+    {
+      "label": "Required level",
+      "value": "27"
+    },
+    {
+      "label": "Class",
+      "value": "All classes"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+33"
+    },
+    {
+      "label": "Magic attack",
+      "value": "+12"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "4,900 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "14700 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Jr. Grupin",
+          "path": "/monsters/jr-grupin",
+          "detail": "about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Lorang",
+          "path": "/monsters/lorang",
+          "detail": "Level 38, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "Flora the Fairy's Shop",
+          "path": "/shops/flora-the-fairy-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Eloon",
+          "path": "/items/eloon",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Gladius",
+          "path": "/items/gladius",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Newspaper Sword",
+          "path": "/items/newspaper-sword",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Machete",
+          "path": "/items/machete",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Viking Sword",
+          "path": "/items/viking-sword",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Cutlus",
+          "path": "/items/cutlus",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Red Whip",
+          "path": "/items/red-whip",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Sabre",
+          "path": "/items/sabre",
+          "detail": "Level 15"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

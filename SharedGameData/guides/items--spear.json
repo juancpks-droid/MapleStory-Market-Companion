@@ -5,7 +5,7 @@
   "name": "Spear",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/spear",
-  "checkedAt": "2026-10-25T09:53:38.339Z",
+  "checkedAt": "2026-12-21T19:15:42.355Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -110,6 +110,11 @@
           "detail": "Level 40"
         },
         {
+          "name": "Bamboo Spear",
+          "path": "/items/bamboo-spear",
+          "detail": "Level 45"
+        },
+        {
           "name": "Serpent's Tongue",
           "path": "/items/serpent-s-tongue",
           "detail": "Level 50"
@@ -118,11 +123,6 @@
           "name": "Holy Spear",
           "path": "/items/holy-spear",
           "detail": "Level 60"
-        },
-        {
-          "name": "Redemption",
-          "path": "/items/redemption",
-          "detail": "Level 70"
         }
       ],
       "total": 8

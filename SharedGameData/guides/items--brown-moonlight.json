@@ -5,7 +5,7 @@
   "name": "Brown Moonlight",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/brown-moonlight",
-  "checkedAt": "2026-10-25T09:53:29.376Z",
+  "checkedAt": "2026-12-21T19:15:39.472Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -58,6 +58,17 @@
     }
   ],
   "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Croco",
+          "path": "/monsters/croco",
+          "detail": "Level 52, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
     {
       "title": "Similar equipment",
       "links": [

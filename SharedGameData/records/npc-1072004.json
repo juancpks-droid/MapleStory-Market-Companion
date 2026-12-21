@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-25T09:53:41.297Z",
+  "checkedAt": "2026-12-21T19:15:45.323Z",
   "data": {
     "sell": 660,
     "buy": 1980,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/white-gomushin",
-    "checkedAt": "2026-10-25T09:53:41.297Z"
+    "checkedAt": "2026-12-21T19:15:45.323Z"
   },
   "provenance": {
     "source": "CCPLZ",

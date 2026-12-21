@@ -133,6 +133,11 @@
       "kind": "map"
     },
     {
+      "path": "/maps/another-path",
+      "name": "Another Path",
+      "kind": "map"
+    },
+    {
       "path": "/items/apple-bubble-gum",
       "name": "Apple Bubble Gum",
       "kind": "item"
@@ -1128,6 +1133,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/brown-moon-gloves",
+      "name": "Brown Moon Gloves",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-brown-moon-gloves",
       "name": "Brown Moon Gloves",
       "kind": "recipe"
@@ -1361,6 +1371,11 @@
       "path": "/monsters/cold-eye",
       "name": "Cold Eye",
       "kind": "monster"
+    },
+    {
+      "path": "/items/cold-eye-tail",
+      "name": "Cold Eye Tail",
+      "kind": "item"
     },
     {
       "path": "/maps/cold-field-ii",
@@ -1876,6 +1891,11 @@
       "path": "/maps/ellinia",
       "name": "Ellinia",
       "kind": "map"
+    },
+    {
+      "path": "/items/eloon",
+      "name": "Eloon",
+      "kind": "item"
     },
     {
       "path": "/items/emergency-rescue-tube",
@@ -2530,6 +2550,11 @@
     {
       "path": "/items/jester-mask",
       "name": "Jester Mask",
+      "kind": "item"
+    },
+    {
+      "path": "/items/jeweled-katar",
+      "name": "Jeweled Katar",
       "kind": "item"
     },
     {
@@ -3598,6 +3623,26 @@
       "kind": "quest"
     },
     {
+      "path": "/maps/sanctuary-entrance-i",
+      "name": "Sanctuary Entrance I",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/sanctuary-entrance-ii",
+      "name": "Sanctuary Entrance II",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/sanctuary-entrance-iii",
+      "name": "Sanctuary Entrance III",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/sanctuary-entrance-iv",
+      "name": "Sanctuary Entrance IV",
+      "kind": "map"
+    },
+    {
       "path": "/items/santa-beard",
       "name": "Santa Beard",
       "kind": "item"
@@ -3691,6 +3736,11 @@
       "path": "/shops/silver-s-shop",
       "name": "Silver's Shop",
       "kind": "shop"
+    },
+    {
+      "path": "/items/sky-blue-umbrella",
+      "name": "Sky Blue Umbrella",
+      "kind": "item"
     },
     {
       "path": "/items/skylar",
@@ -4060,6 +4110,16 @@
     {
       "path": "/maps/the-tree-tunnel-at-the-forest-up-north",
       "name": "The Tree Tunnel At the Forest Up North",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/the-tunnel-that-lost-light-i",
+      "name": "The Tunnel That Lost Light I",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/the-tunnel-that-lost-light-ii",
+      "name": "The Tunnel That Lost Light II",
       "kind": "map"
     },
     {

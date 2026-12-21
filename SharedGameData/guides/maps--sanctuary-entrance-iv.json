@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "path": "/maps/sanctuary-entrance-iv",
+  "kind": "map",
+  "name": "Sanctuary Entrance IV",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/maps/sanctuary-entrance-iv",
+  "checkedAt": "2026-12-21T19:16:21.325Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Region",
+      "value": "Victoria Island"
+    },
+    {
+      "label": "Street",
+      "value": "Dungeon"
+    },
+    {
+      "label": "Monster levels",
+      "value": "40 to 75"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Monsters",
+      "links": [
+        {
+          "name": "Cold Eye",
+          "path": "/monsters/cold-eye",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Tauromacis",
+          "path": "/monsters/tauromacis",
+          "detail": "Level 70"
+        },
+        {
+          "name": "Taurospear",
+          "path": "/monsters/taurospear",
+          "detail": "Level 75"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "title": "Connected maps",
+      "links": [
+        {
+          "name": "Sanctuary Entrance III",
+          "path": "/maps/sanctuary-entrance-iii",
+          "detail": "Dungeon"
+        },
+        {
+          "name": "The Cursed Sanctuary",
+          "path": "/maps/the-cursed-sanctuary",
+          "detail": "Dungeon"
+        }
+      ],
+      "total": 2
+    }
+  ]
+}

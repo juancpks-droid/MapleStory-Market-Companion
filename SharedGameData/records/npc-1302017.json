@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1302017",
+    "name": "Sky Blue Umbrella",
+    "id": "1302017",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-21T19:15:57.349Z",
+  "data": {
+    "sell": 4900,
+    "buy": 14700,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/sky-blue-umbrella",
+    "checkedAt": "2026-12-21T19:15:57.349Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/sky-blue-umbrella",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}
