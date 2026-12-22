@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/eagle-crow",
+  "kind": "item",
+  "name": "Eagle Crow",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/eagle-crow",
+  "checkedAt": "2026-12-22T17:00:52.853Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Crossbow"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "Bowman"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+52"
+    },
+    {
+      "label": "DEX",
+      "value": "+1"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "6,500 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "26000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "20"
+    },
+    {
+      "label": "Required DEX",
+      "value": "65"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Wild Boar",
+          "path": "/monsters/wild-boar",
+          "detail": "Level 25, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "Karl's Shop",
+          "path": "/shops/karl-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Eagle Crow",
+          "path": "/recipes/craft-eagle-crow",
+          "detail": "Crafting skill level 6"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Mountain Crossbow",
+          "path": "/items/mountain-crossbow",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Balanche",
+          "path": "/items/balanche",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Heckler",
+          "path": "/items/heckler",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Battle Crossbow",
+          "path": "/items/battle-crossbow",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Silver Crow",
+          "path": "/items/silver-crow",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Crossbow",
+          "path": "/items/crossbow",
+          "detail": "Level 10"
+        },
+        {
+          "name": "Rower",
+          "path": "/items/rower",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Golden Crow",
+          "path": "/items/golden-crow",
+          "detail": "Level 60"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

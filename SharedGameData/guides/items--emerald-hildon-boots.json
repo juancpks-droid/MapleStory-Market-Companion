@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/emerald-hildon-boots",
+  "kind": "item",
+  "name": "Emerald Hildon Boots",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/emerald-hildon-boots",
+  "checkedAt": "2026-12-22T17:00:55.854Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Shoes"
+    },
+    {
+      "label": "Required level",
+      "value": "50"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+39"
+    },
+    {
+      "label": "DEX",
+      "value": "+5"
+    },
+    {
+      "label": "Avoidability",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "5"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "6,600 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "90"
+    },
+    {
+      "label": "Required DEX",
+      "value": "40"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Emerald Hildon Boots",
+          "path": "/recipes/craft-emerald-hildon-boots",
+          "detail": "Crafting skill level 10"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blue Goldwind Shoes",
+          "path": "/items/blue-goldwind-shoes",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Goni Shoes",
+          "path": "/items/blue-goni-shoes",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Steel-Tip Boots",
+          "path": "/items/blue-steel-tip-boots",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Brown Steel-Tip Boots",
+          "path": "/items/brown-steel-tip-boots",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Gold Hildon Boots",
+          "path": "/items/gold-hildon-boots",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green Goldwind Shoes",
+          "path": "/items/green-goldwind-shoes",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green Goni Shoes",
+          "path": "/items/green-goni-shoes",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green Steel-Tip Boots",
+          "path": "/items/green-steel-tip-boots",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

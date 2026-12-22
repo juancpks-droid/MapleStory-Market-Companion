@@ -1323,6 +1323,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/cat-s-eye",
+      "name": "Cat's Eye",
+      "kind": "item"
+    },
+    {
       "path": "/maps/caution-falling-down",
       "name": "Caution Falling Down",
       "kind": "map"
@@ -1473,6 +1478,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/dark-avarice",
+      "name": "Dark Avarice",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/dark-axe-stump",
       "name": "Dark Axe Stump",
       "kind": "monster"
@@ -1510,6 +1520,11 @@
     {
       "path": "/items/dark-golden-circlet",
       "name": "Dark Golden Circlet",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-guardian",
+      "name": "Dark Guardian",
       "kind": "item"
     },
     {
@@ -1833,6 +1848,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/eagle-crow",
+      "name": "Eagle Crow",
+      "kind": "item"
+    },
+    {
       "path": "/items/earring-int-scroll-greater",
       "name": "Earring INT Scroll: Greater",
       "kind": "item"
@@ -1895,6 +1915,11 @@
     {
       "path": "/items/eloon",
       "name": "Eloon",
+      "kind": "item"
+    },
+    {
+      "path": "/items/emerald-hildon-boots",
+      "name": "Emerald Hildon Boots",
       "kind": "item"
     },
     {
@@ -2135,6 +2160,11 @@
     {
       "path": "/items/gold-moss-boots",
       "name": "Gold Moss Boots",
+      "kind": "item"
+    },
+    {
+      "path": "/items/gold-nordic-helm",
+      "name": "Gold Nordic Helm",
       "kind": "item"
     },
     {
@@ -2486,6 +2516,11 @@
       "path": "/maps/ice-valley-ii",
       "name": "Ice Valley II",
       "kind": "map"
+    },
+    {
+      "path": "/items/icicle",
+      "name": "Icicle",
+      "kind": "item"
     },
     {
       "path": "/maps/icy-cold-field",
@@ -3068,6 +3103,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/niam",
+      "name": "Niam",
+      "kind": "item"
+    },
+    {
       "path": "/items/ninja-mask-for-men",
       "name": "Ninja Mask for Men",
       "kind": "item"
@@ -3205,6 +3245,16 @@
     {
       "path": "/items/pig-s-ribbon",
       "name": "Pig's Ribbon",
+      "kind": "item"
+    },
+    {
+      "path": "/items/pink-goldwind-shoes",
+      "name": "Pink Goldwind Shoes",
+      "kind": "item"
+    },
+    {
+      "path": "/items/pink-moon-conehat",
+      "name": "Pink Moon Conehat",
       "kind": "item"
     },
     {
@@ -3368,6 +3418,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/red-distinction",
+      "name": "Red Distinction",
+      "kind": "item"
+    },
+    {
       "path": "/items/red-doroness-robe",
       "name": "Red Doroness Robe",
       "kind": "item"
@@ -3418,8 +3473,23 @@
       "kind": "item"
     },
     {
+      "path": "/items/red-salt-shoes",
+      "name": "Red Salt Shoes",
+      "kind": "item"
+    },
+    {
       "path": "/items/red-seraphis",
       "name": "Red Seraphis",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-shadow",
+      "name": "Red Shadow",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-shadow-pants",
+      "name": "Red Shadow Pants",
       "kind": "item"
     },
     {

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/gold-nordic-helm",
+  "kind": "item",
+  "name": "Gold Nordic Helm",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/gold-nordic-helm",
+  "checkedAt": "2026-12-22T17:00:58.865Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Hat"
+    },
+    {
+      "label": "Required level",
+      "value": "40"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+47"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+19"
+    },
+    {
+      "label": "DEX",
+      "value": "+4"
+    },
+    {
+      "label": "Max HP",
+      "value": "+10"
+    },
+    {
+      "label": "Accuracy",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "4,200 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "70"
+    },
+    {
+      "label": "Required DEX",
+      "value": "30"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Gold Nordic Helm",
+          "path": "/recipes/craft-gold-nordic-helm",
+          "detail": "Crafting skill level 8"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blue Distinction",
+          "path": "/items/blue-distinction",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Blue Guiltian",
+          "path": "/items/blue-guiltian",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Blue Pilfer",
+          "path": "/items/blue-pilfer",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Distinction",
+          "path": "/items/brown-distinction",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Guiltian",
+          "path": "/items/brown-guiltian",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Pilfer",
+          "path": "/items/brown-pilfer",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Distinction",
+          "path": "/items/dark-distinction",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Guiltian",
+          "path": "/items/dark-guiltian",
+          "detail": "Level 40"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

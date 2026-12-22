@@ -5,7 +5,7 @@
   "name": "Shoes Jump Scroll: Greater",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/shoes-jump-scroll-greater",
-  "checkedAt": "2026-10-25T09:53:47.377Z",
+  "checkedAt": "2026-12-22T17:00:34.757Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -33,6 +33,17 @@
           "name": "Orange Mushroom",
           "path": "/monsters/orange-mushroom",
           "detail": "Level 8"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Quest rewards",
+      "links": [
+        {
+          "name": "Light Fingers (The Girl on the Rooftop)",
+          "path": "/quests/the-girl-on-the-rooftop",
+          "detail": "Level 55"
         }
       ],
       "total": 1

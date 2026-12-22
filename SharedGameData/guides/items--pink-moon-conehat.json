@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/pink-moon-conehat",
+  "kind": "item",
+  "name": "Pink Moon Conehat",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/pink-moon-conehat",
+  "checkedAt": "2026-12-22T17:01:10.976Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Hat"
+    },
+    {
+      "label": "Required level",
+      "value": "15"
+    },
+    {
+      "label": "Class",
+      "value": "Magician"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+10"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+12"
+    },
+    {
+      "label": "Max HP",
+      "value": "+15"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "900 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "1800 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "20"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Cold Eye",
+          "path": "/monsters/cold-eye",
+          "detail": "Level 40, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "Serabi the Fairy's Shop",
+          "path": "/shops/serabi-the-fairy-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Feather Hat",
+          "path": "/items/black-feather-hat",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Black Thief Hood",
+          "path": "/items/black-thief-hood",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Blue Feather Hat",
+          "path": "/items/blue-feather-hat",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Blue Metal Gear",
+          "path": "/items/blue-metal-gear",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Blue Moon Conehat",
+          "path": "/items/blue-moon-conehat",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Blue Thief Hood",
+          "path": "/items/blue-thief-hood",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Bronze Full Helm",
+          "path": "/items/bronze-full-helm",
+          "detail": "Level 15"
+        },
+        {
+          "name": "Brown Feather Hat",
+          "path": "/items/brown-feather-hat",
+          "detail": "Level 15"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

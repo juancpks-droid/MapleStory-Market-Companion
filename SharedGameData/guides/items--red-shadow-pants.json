@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/red-shadow-pants",
+  "kind": "item",
+  "name": "Red Shadow Pants",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/red-shadow-pants",
+  "checkedAt": "2026-12-22T17:01:22.793Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Bottomwear"
+    },
+    {
+      "label": "Required level",
+      "value": "40"
+    },
+    {
+      "label": "Class",
+      "value": "Thief"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+35"
+    },
+    {
+      "label": "STR",
+      "value": "+4"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "5,600 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "30"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "70"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Fire Boar",
+          "path": "/monsters/fire-boar",
+          "detail": "Level 32, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Jangoon Pants",
+          "path": "/items/black-jangoon-pants",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Black Jangoon Skirt",
+          "path": "/items/black-jangoon-skirt",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Blue Piette Pants",
+          "path": "/items/blue-piette-pants",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Jangoon Pants",
+          "path": "/items/brown-jangoon-pants",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Jangoon Skirt",
+          "path": "/items/brown-jangoon-skirt",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Piette Pants",
+          "path": "/items/brown-piette-pants",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Piettra Skirt",
+          "path": "/items/brown-piettra-skirt",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Piette Pants",
+          "path": "/items/dark-piette-pants",
+          "detail": "Level 40"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}
