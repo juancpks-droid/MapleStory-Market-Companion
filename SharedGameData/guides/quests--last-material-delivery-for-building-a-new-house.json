@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "path": "/quests/last-material-delivery-for-building-a-new-house",
+  "kind": "quest",
+  "name": "Ronnie & the Fairies Building a New House (Last Material Delivery for Building a New House)",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/quests/last-material-delivery-for-building-a-new-house",
+  "checkedAt": "2026-12-23T16:45:59.496Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Minimum level",
+      "value": "41"
+    },
+    {
+      "label": "Category",
+      "value": "Ellinia"
+    },
+    {
+      "label": "EXP reward",
+      "value": "8,670"
+    },
+    {
+      "label": "Meso reward",
+      "value": "1,301"
+    },
+    {
+      "label": "Starts with",
+      "value": "Ronnie"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Quest NPCs",
+      "links": [
+        {
+          "name": "Ronnie",
+          "path": "/npcs/ronnie",
+          "detail": "Starts the quest"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Complete first",
+      "links": [
+        {
+          "name": "Ronnie & the Fairies Building a New House (Third Material Delivery for Building a New House)",
+          "path": "/quests/third-material-delivery-for-building-a-new-house",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Monsters to defeat",
+      "links": [
+        {
+          "name": "Cold Eye",
+          "path": "/monsters/cold-eye",
+          "detail": "x50"
+        },
+        {
+          "name": "Drake",
+          "path": "/monsters/drake",
+          "detail": "x50"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Items to bring",
+      "links": [
+        {
+          "name": "Cold Eye Tail",
+          "path": "/items/cold-eye-tail",
+          "detail": "x30"
+        },
+        {
+          "name": "Diamond",
+          "path": "/items/diamond",
+          "detail": "x1"
+        },
+        {
+          "name": "Dragon Skin",
+          "path": "/items/dragon-skin",
+          "detail": "x10"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "title": "Item rewards",
+      "links": [
+        {
+          "name": "Shoes Speed Scroll: Greater",
+          "path": "/items/shoes-speed-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Shoes Speed Scroll: Intermediate",
+          "path": "/items/shoes-speed-scroll-intermediate",
+          "detail": ""
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Where it takes place",
+      "links": [
+        {
+          "name": "The Tree Tunnel At the Forest Up North",
+          "path": "/maps/the-tree-tunnel-at-the-forest-up-north",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

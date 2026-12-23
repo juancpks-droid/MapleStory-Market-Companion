@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/blue-pierre-shoes",
+  "kind": "item",
+  "name": "Blue Pierre Shoes",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/blue-pierre-shoes",
+  "checkedAt": "2026-12-23T16:46:35.503Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Shoes"
+    },
+    {
+      "label": "Required level",
+      "value": "40"
+    },
+    {
+      "label": "Class",
+      "value": "Bowman"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+22"
+    },
+    {
+      "label": "STR",
+      "value": "+2"
+    },
+    {
+      "label": "Avoidability",
+      "value": "+4"
+    },
+    {
+      "label": "Speed",
+      "value": "+2"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "5"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "4,200 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "30"
+    },
+    {
+      "label": "Required DEX",
+      "value": "70"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Blue Pierre Shoes",
+          "path": "/recipes/craft-blue-pierre-shoes",
+          "detail": "Crafting skill level 8"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Blue-Lined Shoes",
+          "path": "/items/black-blue-lined-shoes",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Black Green-Lined Shoes",
+          "path": "/items/black-green-lined-shoes",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Black Red-Lined Shoes",
+          "path": "/items/black-red-lined-shoes",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Black Yellow-Lined Shoes",
+          "path": "/items/black-yellow-lined-shoes",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Blue Jangoon Shoes",
+          "path": "/items/blue-jangoon-shoes",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Blue Moon Shoes",
+          "path": "/items/blue-moon-shoes",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Jangoon Shoes",
+          "path": "/items/brown-jangoon-shoes",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Brown Pierre Shoes",
+          "path": "/items/brown-pierre-shoes",
+          "detail": "Level 40"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

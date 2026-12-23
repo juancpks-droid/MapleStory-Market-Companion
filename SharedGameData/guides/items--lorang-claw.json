@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/lorang-claw",
+  "kind": "item",
+  "name": "Lorang Claw",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/lorang-claw",
+  "checkedAt": "2026-12-23T16:46:20.561Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Monster drops"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "38 mesos"
+    },
+    {
+      "label": "Stack limit",
+      "value": "200"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Lorang",
+          "path": "/monsters/lorang",
+          "detail": "Level 38, about 41%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Needed for quests",
+      "links": [
+        {
+          "name": "Donating to Henesys (Lorang Claw)",
+          "path": "/quests/donating-to-henesys-506032",
+          "detail": "Level 12"
+        },
+        {
+          "name": "Special Taste of Florina Beach (Special Taste of Florina Beach II)",
+          "path": "/quests/special-taste-of-florina-beach-ii",
+          "detail": "Level 37"
+        },
+        {
+          "name": "Special Taste of Florina Beach (Special Taste of Florina Beach III)",
+          "path": "/quests/special-taste-of-florina-beach-iii",
+          "detail": "Level 37"
+        },
+        {
+          "name": "Special Taste of Florina Beach (Special Taste of Florina Beach IV)",
+          "path": "/quests/special-taste-of-florina-beach-iv",
+          "detail": "Level 37"
+        }
+      ],
+      "total": 4
+    },
+    {
+      "title": "Used in crafting",
+      "links": [
+        {
+          "name": "Red Silky Boots",
+          "path": "/recipes/craft-red-silky-boots",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

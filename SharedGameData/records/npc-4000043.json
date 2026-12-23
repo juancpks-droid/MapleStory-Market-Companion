@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:4000043",
+    "name": "Lorang Claw",
+    "id": "4000043",
+    "category": "Etc"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-23T16:46:20.561Z",
+  "data": {
+    "sell": 38,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/lorang-claw",
+    "checkedAt": "2026-12-23T16:46:20.561Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/lorang-claw",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

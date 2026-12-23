@@ -63,6 +63,11 @@
       "kind": "quest"
     },
     {
+      "path": "/maps/a-look-out-shed-around-the-beach",
+      "name": "A Look-Out Shed Around the Beach",
+      "kind": "map"
+    },
+    {
       "path": "/maps/a-split-road",
       "name": "A Split Road",
       "kind": "map"
@@ -326,6 +331,11 @@
       "path": "/recipes/craft-black-cat-gloves",
       "name": "Black Cat Gloves",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/black-dragon-robe",
+      "name": "Black Dragon Robe",
+      "kind": "item"
     },
     {
       "path": "/recipes/craft-black-duo",
@@ -781,6 +791,11 @@
       "path": "/recipes/craft-blue-penance",
       "name": "Blue Penance",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/blue-pierre-shoes",
+      "name": "Blue Pierre Shoes",
+      "kind": "item"
     },
     {
       "path": "/recipes/craft-blue-pierre-shoes",
@@ -1373,6 +1388,11 @@
       "kind": "monster"
     },
     {
+      "path": "/maps/clang-and-lorang",
+      "name": "Clang and Lorang",
+      "kind": "map"
+    },
+    {
       "path": "/monsters/cold-eye",
       "name": "Cold Eye",
       "kind": "monster"
@@ -1460,6 +1480,11 @@
     {
       "path": "/items/dagger-attack-scroll-greater",
       "name": "Dagger Attack Scroll: Greater",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dagger-attack-scroll-intermediate",
+      "name": "Dagger Attack Scroll: Intermediate",
       "kind": "item"
     },
     {
@@ -2833,6 +2858,26 @@
       "kind": "monster"
     },
     {
+      "path": "/maps/lorang-and-clang",
+      "name": "Lorang and Clang",
+      "kind": "map"
+    },
+    {
+      "path": "/items/lorang-claw",
+      "name": "Lorang Claw",
+      "kind": "item"
+    },
+    {
+      "path": "/maps/lorang-lorang",
+      "name": "Lorang Lorang",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/lorang-lorang-lorang",
+      "name": "Lorang Lorang Lorang",
+      "kind": "map"
+    },
+    {
       "path": "/monsters/lucida",
       "name": "Lucida",
       "kind": "monster"
@@ -3368,6 +3413,16 @@
       "kind": "item"
     },
     {
+      "path": "/items/purple-steal",
+      "name": "Purple Steal",
+      "kind": "item"
+    },
+    {
+      "path": "/items/purple-steal-pants",
+      "name": "Purple Steal Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/purple-tube",
       "name": "Purple Tube",
       "kind": "item"
@@ -3438,6 +3493,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/red-gold-stealer",
+      "name": "Red Gold Stealer",
+      "kind": "item"
+    },
+    {
       "path": "/items/red-headband",
       "name": "Red Headband",
       "kind": "item"
@@ -3495,6 +3555,11 @@
     {
       "path": "/items/red-shark",
       "name": "Red Shark",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-silky-boots",
+      "name": "Red Silky Boots",
       "kind": "item"
     },
     {
@@ -3615,6 +3680,11 @@
     {
       "path": "/quests/first-material-delivery-for-building-a-new-house",
       "name": "Ronnie & the Fairies Building a New House (First Material Delivery for Building a New House)",
+      "kind": "quest"
+    },
+    {
+      "path": "/quests/last-material-delivery-for-building-a-new-house",
+      "name": "Ronnie & the Fairies Building a New House (Last Material Delivery for Building a New House)",
       "kind": "quest"
     },
     {

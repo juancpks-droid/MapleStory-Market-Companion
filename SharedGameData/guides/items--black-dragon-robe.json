@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/black-dragon-robe",
+  "kind": "item",
+  "name": "Black Dragon Robe",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/black-dragon-robe",
+  "checkedAt": "2026-12-23T16:46:17.531Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Overall"
+    },
+    {
+      "label": "Required level",
+      "value": "30"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+105"
+    },
+    {
+      "label": "STR",
+      "value": "+3"
+    },
+    {
+      "label": "DEX",
+      "value": "+3"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "10"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "5,400 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "21600 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "50"
+    },
+    {
+      "label": "Required DEX",
+      "value": "20"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Lorang",
+          "path": "/monsters/lorang",
+          "detail": "Level 38, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "Harry's Shop",
+          "path": "/shops/harry-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Wizard Robe",
+          "path": "/items/black-wizard-robe",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Engrit",
+          "path": "/items/blue-engrit",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Sauna Robe",
+          "path": "/items/blue-sauna-robe",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Blue Wizard Robe",
+          "path": "/items/blue-wizard-robe",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Dark Engrit",
+          "path": "/items/dark-engrit",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Green Wizard Robe",
+          "path": "/items/green-wizard-robe",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Red Engrit",
+          "path": "/items/red-engrit",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Red Sauna Robe",
+          "path": "/items/red-sauna-robe",
+          "detail": "Level 30"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

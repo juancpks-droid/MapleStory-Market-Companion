@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "path": "/maps/lorang-and-clang",
+  "kind": "map",
+  "name": "Lorang and Clang",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/maps/lorang-and-clang",
+  "checkedAt": "2026-12-23T16:46:08.390Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Region",
+      "value": "Victoria Island"
+    },
+    {
+      "label": "Street",
+      "value": "Florina Road"
+    },
+    {
+      "label": "Monster levels",
+      "value": "38 to 49"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Monsters",
+      "links": [
+        {
+          "name": "Lorang",
+          "path": "/monsters/lorang",
+          "detail": "Level 38"
+        },
+        {
+          "name": "Clang",
+          "path": "/monsters/clang",
+          "detail": "Level 49"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Connected maps",
+      "links": [
+        {
+          "name": "Clang and Lorang",
+          "path": "/maps/clang-and-lorang",
+          "detail": "Florina Road"
+        },
+        {
+          "name": "Hot Sand",
+          "path": "/maps/hot-sand",
+          "detail": "Florina Road"
+        },
+        {
+          "name": "Lorang Lorang",
+          "path": "/maps/lorang-lorang",
+          "detail": "Florina Road"
+        }
+      ],
+      "total": 3
+    }
+  ]
+}

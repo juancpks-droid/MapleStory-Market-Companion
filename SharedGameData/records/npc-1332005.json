@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-25T09:54:02.385Z",
+  "checkedAt": "2026-12-23T16:45:53.376Z",
   "data": {
     "sell": 250,
     "buy": 500,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/razor",
-    "checkedAt": "2026-10-25T09:54:02.385Z"
+    "checkedAt": "2026-12-23T16:45:53.376Z"
   },
   "provenance": {
     "source": "CCPLZ",

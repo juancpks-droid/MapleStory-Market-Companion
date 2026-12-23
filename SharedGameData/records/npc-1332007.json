@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-25T09:53:59.356Z",
+  "checkedAt": "2026-12-23T16:45:50.446Z",
   "data": {
     "sell": 750,
     "buy": 1500,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/fruit-knife",
-    "checkedAt": "2026-10-25T09:53:59.356Z"
+    "checkedAt": "2026-12-23T16:45:50.446Z"
   },
   "provenance": {
     "source": "CCPLZ",

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/dagger-attack-scroll-intermediate",
+  "kind": "item",
+  "name": "Dagger Attack Scroll: Intermediate",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/dagger-attack-scroll-intermediate",
+  "checkedAt": "2026-12-23T16:46:38.368Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Dagger scrolls"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+2"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "1 meso"
+    },
+    {
+      "label": "Success rate (%)",
+      "value": "60"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Lorang",
+          "path": "/monsters/lorang",
+          "detail": "Level 38"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Quest rewards",
+      "links": [
+        {
+          "name": "Jane and the Mushroom",
+          "path": "/quests/jane-and-the-mushroom",
+          "detail": "Level 20"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Related items",
+      "links": [
+        {
+          "name": "Dagger Attack Scroll: Lesser",
+          "path": "/items/dagger-attack-scroll-lesser",
+          "detail": ""
+        },
+        {
+          "name": "Dagger Attack Scroll: Greater",
+          "path": "/items/dagger-attack-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Dagger Attack Scroll: Chaos",
+          "path": "/items/dagger-attack-scroll-chaos",
+          "detail": ""
+        }
+      ],
+      "total": 3
+    }
+  ]
+}
