@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/dark-trigger",
+  "kind": "item",
+  "name": "Dark Trigger",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/dark-trigger",
+  "checkedAt": "2026-12-24T16:39:57.316Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Shoes"
+    },
+    {
+      "label": "Required level",
+      "value": "35"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+30"
+    },
+    {
+      "label": "DEX",
+      "value": "+1"
+    },
+    {
+      "label": "Max HP",
+      "value": "+5"
+    },
+    {
+      "label": "Avoidability",
+      "value": "+3"
+    },
+    {
+      "label": "Speed",
+      "value": "+2"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "5"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "3,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "60"
+    },
+    {
+      "label": "Required DEX",
+      "value": "25"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Dark Trigger",
+          "path": "/recipes/craft-dark-trigger",
+          "detail": "Crafting skill level 7"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Salt Shoes",
+          "path": "/items/black-salt-shoes",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Silky Boots",
+          "path": "/items/blue-silky-boots",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue White-Lined Boots",
+          "path": "/items/blue-white-lined-boots",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Green Silky Boots",
+          "path": "/items/green-silky-boots",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Green White-Lined Boots",
+          "path": "/items/green-white-lined-boots",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Mithril Trigger",
+          "path": "/items/mithril-trigger",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Purple Salt Shoes",
+          "path": "/items/purple-salt-shoes",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Red Salt Shoes",
+          "path": "/items/red-salt-shoes",
+          "detail": "Level 35"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/red-shouldermail",
+  "kind": "item",
+  "name": "Red Shouldermail",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/red-shouldermail",
+  "checkedAt": "2026-12-24T16:40:27.454Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Topwear"
+    },
+    {
+      "label": "Required level",
+      "value": "50"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+75"
+    },
+    {
+      "label": "STR",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "11,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "90"
+    },
+    {
+      "label": "Required DEX",
+      "value": "40"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blue China",
+          "path": "/items/blue-china",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Moon (Topwear)",
+          "path": "/items/blue-moon-1041078",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Shouldermail",
+          "path": "/items/blue-shouldermail",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Brown China",
+          "path": "/items/brown-china",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Brown Moon",
+          "path": "/items/brown-moon",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Dark Shouldermail",
+          "path": "/items/dark-shouldermail",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green China",
+          "path": "/items/green-china",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Ivory Shouldermail",
+          "path": "/items/ivory-shouldermail",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/white-crusader-chainmail",
+  "kind": "item",
+  "name": "White Crusader Chainmail",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/white-crusader-chainmail",
+  "checkedAt": "2026-12-24T16:40:09.371Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Overall"
+    },
+    {
+      "label": "Required level",
+      "value": "35"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+115"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+10"
+    },
+    {
+      "label": "STR",
+      "value": "+3"
+    },
+    {
+      "label": "DEX",
+      "value": "+3"
+    },
+    {
+      "label": "Max MP",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "10"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "9,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "60"
+    },
+    {
+      "label": "Required DEX",
+      "value": "25"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Evil Eye",
+          "path": "/monsters/evil-eye",
+          "detail": "Level 27, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blood Chaos Robe",
+          "path": "/items/blood-chaos-robe",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blood Fitted Mail",
+          "path": "/items/blood-fitted-mail",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Avenger",
+          "path": "/items/blue-avenger",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Chaos Robe",
+          "path": "/items/blue-chaos-robe",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Crusader Chainmail",
+          "path": "/items/blue-crusader-chainmail",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Dark Avenger",
+          "path": "/items/dark-avenger",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Dark Chaos Robe",
+          "path": "/items/dark-chaos-robe",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Dark Crusader Chainmail",
+          "path": "/items/dark-crusader-chainmail",
+          "detail": "Level 35"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

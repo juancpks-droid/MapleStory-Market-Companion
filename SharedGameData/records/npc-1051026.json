@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-26T10:07:46.520Z",
+  "checkedAt": "2026-12-24T16:39:48.369Z",
   "data": {
     "sell": 12600,
     "buy": null,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/dark-moonlight",
-    "checkedAt": "2026-10-26T10:07:46.520Z"
+    "checkedAt": "2026-12-24T16:39:48.369Z"
   },
   "provenance": {
     "source": "CCPLZ",

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1082063",
+    "name": "Blue Arten",
+    "id": "1082063",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-24T16:40:15.436Z",
+  "data": {
+    "sell": 8400,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/blue-arten",
+    "checkedAt": "2026-12-24T16:40:15.436Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/blue-arten",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

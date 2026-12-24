@@ -548,6 +548,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-arten",
+      "name": "Blue Arten",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-arten",
       "name": "Blue Arten",
       "kind": "recipe"
@@ -886,6 +891,11 @@
       "path": "/recipes/craft-blue-white-lined-boots",
       "name": "Blue White-Lined Boots",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/blue-willow",
+      "name": "Blue Willow",
+      "kind": "item"
     },
     {
       "path": "/recipes/craft-blue-willow",
@@ -1323,6 +1333,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/cape-str-scroll-greater",
+      "name": "Cape STR Scroll: Greater",
+      "kind": "item"
+    },
+    {
       "path": "/quests/chief-stan-s-signature",
       "name": "Caretaker's Ledger (Chief Stan's Signature)",
       "kind": "quest"
@@ -1533,9 +1548,19 @@
       "kind": "item"
     },
     {
+      "path": "/items/dark-cleave",
+      "name": "Dark Cleave",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-dark-cleave",
       "name": "Dark Cleave",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/dark-crystal-ore",
+      "name": "Dark Crystal Ore",
+      "kind": "item"
     },
     {
       "path": "/items/dark-distinction",
@@ -1638,6 +1663,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/dark-noel",
+      "name": "Dark Noel",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-dark-noel",
       "name": "Dark Noel",
       "kind": "recipe"
@@ -1725,6 +1755,11 @@
     {
       "path": "/items/dark-tiberian",
       "name": "Dark Tiberian",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-trigger",
+      "name": "Dark Trigger",
       "kind": "item"
     },
     {
@@ -3413,6 +3448,16 @@
       "kind": "item"
     },
     {
+      "path": "/items/purple-shadow",
+      "name": "Purple Shadow",
+      "kind": "item"
+    },
+    {
+      "path": "/items/purple-shadow-pants",
+      "name": "Purple Shadow Pants",
+      "kind": "item"
+    },
+    {
       "path": "/items/purple-steal",
       "name": "Purple Steal",
       "kind": "item"
@@ -3555,6 +3600,16 @@
     {
       "path": "/items/red-shark",
       "name": "Red Shark",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-shouldermail",
+      "name": "Red Shouldermail",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-shouldermail-pants",
+      "name": "Red Shouldermail Pants",
       "kind": "item"
     },
     {
@@ -3730,6 +3785,11 @@
     {
       "path": "/items/rudolph-s-red-nose",
       "name": "Rudolph's Red Nose",
+      "kind": "item"
+    },
+    {
+      "path": "/items/ryden",
+      "name": "Ryden",
       "kind": "item"
     },
     {
@@ -4041,6 +4101,11 @@
       "path": "/monsters/stone-golem",
       "name": "Stone Golem",
       "kind": "monster"
+    },
+    {
+      "path": "/maps/strolling-path-ii",
+      "name": "Strolling Path II",
+      "kind": "map"
     },
     {
       "path": "/items/studded-polearm",
@@ -4525,6 +4590,11 @@
     {
       "path": "/items/white-bread",
       "name": "White Bread",
+      "kind": "item"
+    },
+    {
+      "path": "/items/white-crusader-chainmail",
+      "name": "White Crusader Chainmail",
       "kind": "item"
     },
     {

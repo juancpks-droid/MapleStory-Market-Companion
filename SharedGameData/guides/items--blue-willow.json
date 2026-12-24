@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/blue-willow",
+  "kind": "item",
+  "name": "Blue Willow",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/blue-willow",
+  "checkedAt": "2026-12-24T16:40:18.292Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Gloves"
+    },
+    {
+      "label": "Required level",
+      "value": "50"
+    },
+    {
+      "label": "Class",
+      "value": "Bowman"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+22"
+    },
+    {
+      "label": "DEX",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "5"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "13,200 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "40"
+    },
+    {
+      "label": "Required DEX",
+      "value": "90"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Blue Willow",
+          "path": "/recipes/craft-blue-willow",
+          "detail": "Crafting skill level 10"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blue Moon Gloves",
+          "path": "/items/blue-moon-gloves",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Penance",
+          "path": "/items/blue-penance",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Brown Moon Gloves",
+          "path": "/items/brown-moon-gloves",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Dark Penance",
+          "path": "/items/dark-penance",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Dark Willow",
+          "path": "/items/dark-willow",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Gold Brist",
+          "path": "/items/gold-brist",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Mithril Brist",
+          "path": "/items/mithril-brist",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Red Moon Gloves",
+          "path": "/items/red-moon-gloves",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

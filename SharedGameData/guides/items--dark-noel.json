@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/dark-noel",
+  "kind": "item",
+  "name": "Dark Noel",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/dark-noel",
+  "checkedAt": "2026-12-24T16:39:54.289Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Gloves"
+    },
+    {
+      "label": "Required level",
+      "value": "35"
+    },
+    {
+      "label": "Class",
+      "value": "Magician"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+7"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+9"
+    },
+    {
+      "label": "INT",
+      "value": "+2"
+    },
+    {
+      "label": "LUK",
+      "value": "+1"
+    },
+    {
+      "label": "Max HP",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "5"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "6,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "60"
+    },
+    {
+      "label": "Required LUK",
+      "value": "25"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Dark Noel",
+          "path": "/recipes/craft-dark-noel",
+          "detail": "Crafting skill level 7"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blue Noel",
+          "path": "/items/blue-noel",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Bronze Scaler",
+          "path": "/items/bronze-scaler",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Dark Briggon",
+          "path": "/items/dark-briggon",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Gold Arbion",
+          "path": "/items/gold-arbion",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Gold Scaler",
+          "path": "/items/gold-scaler",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Mithril Scaler",
+          "path": "/items/mithril-scaler",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Orihalcon Arbion",
+          "path": "/items/orihalcon-arbion",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Red Noel",
+          "path": "/items/red-noel",
+          "detail": "Level 35"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

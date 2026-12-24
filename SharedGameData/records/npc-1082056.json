@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1082056",
+    "name": "Dark Noel",
+    "id": "1082056",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-24T16:39:54.289Z",
+  "data": {
+    "sell": 6000,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/dark-noel",
+    "checkedAt": "2026-12-24T16:39:54.289Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/dark-noel",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}
