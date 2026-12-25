@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/blood-avarice",
+  "kind": "item",
+  "name": "Blood Avarice",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/blood-avarice",
+  "checkedAt": "2026-12-25T16:43:10.786Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Claw"
+    },
+    {
+      "label": "Required level",
+      "value": "40"
+    },
+    {
+      "label": "Class",
+      "value": "Thief"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+29"
+    },
+    {
+      "label": "Accuracy",
+      "value": "+1"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "12,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "40"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "85"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Raffle",
+          "path": "/monsters/raffle",
+          "detail": "Level 40, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Blood Avarice",
+          "path": "/recipes/craft-blood-avarice",
+          "detail": "Crafting skill level 9"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Adamantium Avarice",
+          "path": "/items/adamantium-avarice",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Avarice",
+          "path": "/items/dark-avarice",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Steel Avarice",
+          "path": "/items/steel-avarice",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Bronze Guardian",
+          "path": "/items/bronze-guardian",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Dark Guardian",
+          "path": "/items/dark-guardian",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Silver Guardian",
+          "path": "/items/silver-guardian",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Adamantium Guards",
+          "path": "/items/adamantium-guards",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Mithril Guards",
+          "path": "/items/mithril-guards",
+          "detail": "Level 30"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

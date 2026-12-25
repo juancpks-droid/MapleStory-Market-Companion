@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:4000098",
+    "name": "Sticky Spiderweb",
+    "id": "4000098",
+    "category": "Etc"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-25T16:43:25.737Z",
+  "data": {
+    "sell": 28,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/sticky-spiderweb",
+    "checkedAt": "2026-12-25T16:43:25.737Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/sticky-spiderweb",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

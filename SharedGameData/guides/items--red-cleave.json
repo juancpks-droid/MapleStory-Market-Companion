@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/red-cleave",
+  "kind": "item",
+  "name": "Red Cleave",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/red-cleave",
+  "checkedAt": "2026-12-25T16:43:22.802Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Gloves"
+    },
+    {
+      "label": "Required level",
+      "value": "40"
+    },
+    {
+      "label": "Class",
+      "value": "Thief"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+18"
+    },
+    {
+      "label": "DEX",
+      "value": "+4"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "5"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "8,400 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "30"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "70"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Hector",
+          "path": "/monsters/hector",
+          "detail": "about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Red Cleave",
+          "path": "/recipes/craft-red-cleave",
+          "detail": "Crafting skill level 8"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Adamantium Knuckle",
+          "path": "/items/adamantium-knuckle",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Aqua Brace",
+          "path": "/items/aqua-brace",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Blue Arten",
+          "path": "/items/blue-arten",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Arten",
+          "path": "/items/dark-arten",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Brace",
+          "path": "/items/dark-brace",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Cleave",
+          "path": "/items/dark-cleave",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Knuckle",
+          "path": "/items/dark-knuckle",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Gold Brace",
+          "path": "/items/gold-brace",
+          "detail": "Level 40"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

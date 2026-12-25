@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/unagi",
+  "kind": "item",
+  "name": "Unagi",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/unagi",
+  "checkedAt": "2026-12-25T16:43:28.646Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Drinks & porridge"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "100 mesos"
+    },
+    {
+      "label": "NPC buy price (lowest recorded)",
+      "value": "1000 mesos"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Sold in",
+      "links": [
+        {
+          "name": "24 Hr Mobile Store's Shop",
+          "path": "/shops/24-hr-mobile-store-s-shop",
+          "detail": ""
+        },
+        {
+          "name": "Jane's Shop",
+          "path": "/shops/jane-s-shop",
+          "detail": ""
+        },
+        {
+          "name": "Luma's Shop",
+          "path": "/shops/luma-s-shop",
+          "detail": ""
+        },
+        {
+          "name": "Max's Shop",
+          "path": "/shops/max-s-shop",
+          "detail": "Needs citizenship Town Patron+"
+        },
+        {
+          "name": "Mr. Sweatbottom's Shop",
+          "path": "/shops/mr-sweatbottom-s-shop",
+          "detail": ""
+        },
+        {
+          "name": "Raymond's Shop",
+          "path": "/shops/raymond-s-shop",
+          "detail": "Needs citizenship Town Patron+"
+        },
+        {
+          "name": "Valen's Shop",
+          "path": "/shops/valen-s-shop",
+          "detail": ""
+        }
+      ],
+      "total": 7
+    }
+  ]
+}

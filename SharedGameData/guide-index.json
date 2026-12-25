@@ -508,6 +508,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/blood-avarice",
+      "name": "Blood Avarice",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blood-battle-grieves",
       "name": "Blood Battle Grieves",
       "kind": "recipe"
@@ -1405,6 +1410,26 @@
     {
       "path": "/maps/clang-and-lorang",
       "name": "Clang and Lorang",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/cloud-park-i",
+      "name": "Cloud Park I",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/cloud-park-ii",
+      "name": "Cloud Park II",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/cloud-park-iii",
+      "name": "Cloud Park III",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/cloud-park-iv",
+      "name": "Cloud Park IV",
       "kind": "map"
     },
     {
@@ -2338,6 +2363,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/green-lumati",
+      "name": "Green Lumati",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-green-marker",
       "name": "Green Marker",
       "kind": "recipe"
@@ -2993,6 +3023,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/maroon-jangoon-shoes",
+      "name": "Maroon Jangoon Shoes",
+      "kind": "item"
+    },
+    {
       "path": "/items/maroon-moon",
       "name": "Maroon Moon",
       "kind": "item"
@@ -3433,6 +3468,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/purple-goldwind-shoes",
+      "name": "Purple Goldwind Shoes",
+      "kind": "item"
+    },
+    {
       "path": "/items/purple-moonlight",
       "name": "Purple Moonlight",
       "kind": "item"
@@ -3511,6 +3551,11 @@
       "path": "/recipes/craft-red-bandana",
       "name": "Red Bandana",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/red-cleave",
+      "name": "Red Cleave",
+      "kind": "item"
     },
     {
       "path": "/items/red-cross-shield",
@@ -4093,6 +4138,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/sticky-spiderweb",
+      "name": "Sticky Spiderweb",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/stirge",
       "name": "Stirge",
       "kind": "monster"
@@ -4101,6 +4151,11 @@
       "path": "/monsters/stone-golem",
       "name": "Stone Golem",
       "kind": "monster"
+    },
+    {
+      "path": "/maps/strolling-path",
+      "name": "Strolling Path",
+      "kind": "map"
     },
     {
       "path": "/maps/strolling-path-ii",
@@ -4515,6 +4570,11 @@
     {
       "path": "/items/umber-mantis-pants",
       "name": "Umber Mantis Pants",
+      "kind": "item"
+    },
+    {
+      "path": "/items/unagi",
+      "name": "Unagi",
       "kind": "item"
     },
     {

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/purple-goldwind-shoes",
+  "kind": "item",
+  "name": "Purple Goldwind Shoes",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/purple-goldwind-shoes",
+  "checkedAt": "2026-12-25T16:43:19.630Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Shoes"
+    },
+    {
+      "label": "Required level",
+      "value": "50"
+    },
+    {
+      "label": "Class",
+      "value": "Magician"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+13"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+14"
+    },
+    {
+      "label": "INT",
+      "value": "+1"
+    },
+    {
+      "label": "LUK",
+      "value": "+2"
+    },
+    {
+      "label": "Avoidability",
+      "value": "+5"
+    },
+    {
+      "label": "Speed",
+      "value": "+1"
+    },
+    {
+      "label": "Jump",
+      "value": "+1"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "5"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "6,600 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "90"
+    },
+    {
+      "label": "Required LUK",
+      "value": "40"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Purple Goldwind Shoes",
+          "path": "/recipes/craft-purple-goldwind-shoes",
+          "detail": "Crafting skill level 10"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blue Goldwind Shoes",
+          "path": "/items/blue-goldwind-shoes",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Goni Shoes",
+          "path": "/items/blue-goni-shoes",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Steel-Tip Boots",
+          "path": "/items/blue-steel-tip-boots",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Brown Steel-Tip Boots",
+          "path": "/items/brown-steel-tip-boots",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Emerald Hildon Boots",
+          "path": "/items/emerald-hildon-boots",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Gold Hildon Boots",
+          "path": "/items/gold-hildon-boots",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green Goldwind Shoes",
+          "path": "/items/green-goldwind-shoes",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green Goni Shoes",
+          "path": "/items/green-goni-shoes",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

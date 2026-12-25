@@ -7,13 +7,13 @@
     "category": "Use"
   },
   "kind": "npc",
-  "checkedAt": "2026-12-17T15:55:11.830Z",
+  "checkedAt": "2026-12-25T16:43:07.658Z",
   "data": {
     "sell": 35,
     "buy": 350,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/white-potion",
-    "checkedAt": "2026-12-17T15:55:11.830Z"
+    "checkedAt": "2026-12-25T16:43:07.658Z"
   },
   "provenance": {
     "source": "CCPLZ",

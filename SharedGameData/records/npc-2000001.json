@@ -7,13 +7,13 @@
     "category": "Use"
   },
   "kind": "npc",
-  "checkedAt": "2026-12-17T15:55:08.834Z",
+  "checkedAt": "2026-12-25T16:43:04.657Z",
   "data": {
     "sell": 15,
     "buy": 150,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/orange-potion",
-    "checkedAt": "2026-12-17T15:55:08.834Z"
+    "checkedAt": "2026-12-25T16:43:04.657Z"
   },
   "provenance": {
     "source": "CCPLZ",
