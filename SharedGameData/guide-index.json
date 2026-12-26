@@ -428,6 +428,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/black-marker",
+      "name": "Black Marker",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-black-marker",
       "name": "Black Marker",
       "kind": "recipe"
@@ -893,6 +898,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-white-lined-boots",
+      "name": "Blue White-Lined Boots",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-white-lined-boots",
       "name": "Blue White-Lined Boots",
       "kind": "recipe"
@@ -1340,6 +1350,11 @@
     {
       "path": "/items/cape-str-scroll-greater",
       "name": "Cape STR Scroll: Greater",
+      "kind": "item"
+    },
+    {
+      "path": "/items/cape-str-scroll-lesser",
+      "name": "Cape STR Scroll: Lesser",
       "kind": "item"
     },
     {
@@ -1836,6 +1851,11 @@
       "path": "/items/diamond-ore",
       "name": "Diamond Ore",
       "kind": "item"
+    },
+    {
+      "path": "/maps/disposed-flower-garden",
+      "name": "Disposed Flower Garden",
+      "kind": "map"
     },
     {
       "path": "/quests/donating-to-henesys-506031",
@@ -2405,6 +2425,11 @@
     {
       "path": "/items/green-seraphis",
       "name": "Green Seraphis",
+      "kind": "item"
+    },
+    {
+      "path": "/items/green-silky-boots",
+      "name": "Green Silky Boots",
       "kind": "item"
     },
     {
@@ -3318,6 +3343,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/pan-lid",
+      "name": "Pan Lid",
+      "kind": "item"
+    },
+    {
       "path": "/shops/pan-s-shop",
       "name": "Pan's Shop",
       "kind": "shop"
@@ -3553,6 +3583,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/red-burgler",
+      "name": "Red Burgler",
+      "kind": "item"
+    },
+    {
       "path": "/items/red-cleave",
       "name": "Red Cleave",
       "kind": "item"
@@ -3605,6 +3640,16 @@
     {
       "path": "/items/red-kabuki-mask",
       "name": "Red Kabuki Mask",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-legolia",
+      "name": "Red Legolia",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-legolia-pants",
+      "name": "Red Legolia Pants",
       "kind": "item"
     },
     {
@@ -3936,6 +3981,11 @@
       "path": "/maps/sharp-cliff-i",
       "name": "Sharp Cliff I",
       "kind": "map"
+    },
+    {
+      "path": "/items/shield-def-scroll-greater",
+      "name": "Shield DEF Scroll: Greater",
+      "kind": "item"
     },
     {
       "path": "/items/shield-def-scroll-intermediate",
