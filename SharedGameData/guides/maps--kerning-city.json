@@ -5,7 +5,7 @@
   "name": "Kerning City",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/maps/kerning-city",
-  "checkedAt": "2026-10-26T10:08:22.462Z",
+  "checkedAt": "2026-12-27T16:24:07.581Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -31,6 +31,11 @@
           "detail": ""
         },
         {
+          "name": "Alston",
+          "path": "/npcs/alston",
+          "detail": ""
+        },
+        {
           "name": "Community Board (Kerning City)",
           "path": "/npcs/community-board-431",
           "detail": ""
@@ -39,6 +44,11 @@
           "name": "Doorbell",
           "path": "/npcs/doorbell",
           "detail": ""
+        },
+        {
+          "name": "Grandma Benson",
+          "path": "/npcs/grandma-benson",
+          "detail": "Pie Advocate - Thanksgiving"
         },
         {
           "name": "Icarus",
@@ -59,11 +69,6 @@
           "name": "Leatherworking Station",
           "path": "/npcs/leatherworking-station",
           "detail": ""
-        },
-        {
-          "name": "Malady",
-          "path": "/npcs/malady",
-          "detail": "Witch at Large - Halloween"
         },
         {
           "name": "Maple Administrator (Henesys)",
@@ -109,9 +114,14 @@
           "name": "Weaponcrafting Station",
           "path": "/npcs/weaponcrafting-station",
           "detail": ""
+        },
+        {
+          "name": "Whitney (Kerning City)",
+          "path": "/npcs/whitney-438",
+          "detail": ""
         }
       ],
-      "total": 17
+      "total": 19
     },
     {
       "title": "Connected maps",
@@ -203,8 +213,23 @@
           "detail": "Level 35"
         },
         {
+          "name": "[Event] Escaped Thanksgiving Turkey",
+          "path": "/quests/event-escaped-thanksgiving-turkey",
+          "detail": "Level 10"
+        },
+        {
           "name": "[Event] Halloween Candies",
           "path": "/quests/event-halloween-candies",
+          "detail": "Level 10"
+        },
+        {
+          "name": "[Event] Thanksgiving Pumpkin Pie (1 of 2)",
+          "path": "/quests/event-thanksgiving-pumpkin-pie",
+          "detail": "Level 10"
+        },
+        {
+          "name": "[Event] Thanksgiving Pumpkin Pie (2 of 2)",
+          "path": "/quests/event-thanksgiving-pumpkin-pie-500013",
           "detail": "Level 10"
         },
         {
@@ -256,6 +281,16 @@
           "name": "A Task for a Citizen of Honor (The Weight of Truth)",
           "path": "/quests/the-weight-of-truth",
           "detail": "Level 57"
+        },
+        {
+          "name": "A Thief's Choice (A Rival's Gambit)",
+          "path": "/quests/a-rival-s-gambit",
+          "detail": "Level 55"
+        },
+        {
+          "name": "A Thief's Choice (Buying Time)",
+          "path": "/quests/buying-time",
+          "detail": "Level 55"
         },
         {
           "name": "Alex the Runaway Kid (Alex's Request)",
@@ -461,31 +496,6 @@
           "name": "First Time Together",
           "path": "/quests/proof-of-companionship",
           "detail": "Level 21"
-        },
-        {
-          "name": "I'm Bored (I'm Bored 1)",
-          "path": "/quests/i-m-bored-1",
-          "detail": "Level 11"
-        },
-        {
-          "name": "I'm Bored (I'm Bored 2)",
-          "path": "/quests/i-m-bored-2",
-          "detail": "Level 11"
-        },
-        {
-          "name": "Icarus and the Flying Medicine (In search of Wing the Fairy)",
-          "path": "/quests/in-search-of-wing-the-fairy",
-          "detail": "Level 46"
-        },
-        {
-          "name": "Icarus's Dream (Icarus and the Balloon)",
-          "path": "/quests/icarus-and-the-balloon",
-          "detail": "Level 31"
-        },
-        {
-          "name": "Icarus's Dream (Icarus's Hang Glider)",
-          "path": "/quests/icarus-s-hang-glider",
-          "detail": "Level 31"
         }
       ],
       "total": 60

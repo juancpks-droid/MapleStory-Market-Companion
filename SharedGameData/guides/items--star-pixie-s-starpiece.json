@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/star-pixie-s-starpiece",
+  "kind": "item",
+  "name": "Star Pixie's Starpiece",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/star-pixie-s-starpiece",
+  "checkedAt": "2026-12-27T16:24:22.602Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Monster drops"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "35 mesos"
+    },
+    {
+      "label": "Stack limit",
+      "value": "200"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Star Pixie",
+          "path": "/monsters/star-pixie",
+          "detail": "about 41%, usual for its kind"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/vaulter-2000",
+  "kind": "item",
+  "name": "Vaulter 2000",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/vaulter-2000",
+  "checkedAt": "2026-12-27T16:24:31.577Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Bow"
+    },
+    {
+      "label": "Required level",
+      "value": "40"
+    },
+    {
+      "label": "Class",
+      "value": "Bowman"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+60"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "11,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "40"
+    },
+    {
+      "label": "Required DEX",
+      "value": "85"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Vaulter 2000",
+          "path": "/recipes/craft-vaulter-2000",
+          "detail": "Crafting skill level 8"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Red Viper",
+          "path": "/items/red-viper",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Magical Destruction Bow",
+          "path": "/items/magical-destruction-bow",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Ryden",
+          "path": "/items/ryden",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Olympus",
+          "path": "/items/olympus",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Battle Bow",
+          "path": "/items/battle-bow",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Hunter's Bow",
+          "path": "/items/hunter-s-bow",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Asianic Bow",
+          "path": "/items/asianic-bow",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Composite Bow",
+          "path": "/items/composite-bow",
+          "detail": "Level 15"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

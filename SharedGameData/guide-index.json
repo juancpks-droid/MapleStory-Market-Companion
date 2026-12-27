@@ -1638,6 +1638,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/dark-jester",
+      "name": "Dark Jester",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/dark-jr-yeti",
       "name": "Dark Jr. Yeti",
       "kind": "monster"
@@ -1828,6 +1833,11 @@
       "kind": "monster"
     },
     {
+      "path": "/maps/dead-mine-iv",
+      "name": "Dead Mine IV",
+      "kind": "map"
+    },
+    {
       "path": "/items/deadly-fin",
       "name": "Deadly Fin",
       "kind": "item"
@@ -1856,6 +1866,11 @@
       "path": "/maps/disposed-flower-garden",
       "name": "Disposed Flower Garden",
       "kind": "map"
+    },
+    {
+      "path": "/items/doggy-mouth",
+      "name": "Doggy Mouth",
+      "kind": "item"
     },
     {
       "path": "/quests/donating-to-henesys-506031",
@@ -3513,6 +3528,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/purple-rage",
+      "name": "Purple Rage",
+      "kind": "item"
+    },
+    {
       "path": "/items/purple-salt-shoes",
       "name": "Purple Salt Shoes",
       "kind": "item"
@@ -4173,8 +4193,18 @@
       "kind": "monster"
     },
     {
+      "path": "/items/star-pixie-s-starpiece",
+      "name": "Star Pixie's Starpiece",
+      "kind": "item"
+    },
+    {
       "path": "/items/star-spangled-paint-usa",
       "name": "Star Spangled Paint (USA)",
+      "kind": "item"
+    },
+    {
+      "path": "/items/steel-missel",
+      "name": "Steel Missel",
       "kind": "item"
     },
     {
@@ -4190,6 +4220,11 @@
     {
       "path": "/items/sticky-spiderweb",
       "name": "Sticky Spiderweb",
+      "kind": "item"
+    },
+    {
+      "path": "/items/stiff-feather",
+      "name": "Stiff Feather",
       "kind": "item"
     },
     {
@@ -4473,6 +4508,11 @@
       "kind": "map"
     },
     {
+      "path": "/items/tongue-twister-scroll",
+      "name": "Tongue Twister Scroll",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-topaz",
       "name": "Topaz",
       "kind": "recipe"
@@ -4633,6 +4673,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/unmanaged-anger",
+      "name": "Unmanaged Anger",
+      "kind": "item"
+    },
+    {
       "path": "/maps/utah-s-pig-farm",
       "name": "Utah's Pig Farm",
       "kind": "map"
@@ -4641,6 +4686,11 @@
       "path": "/shops/valen-s-shop",
       "name": "Valen's Shop",
       "kind": "shop"
+    },
+    {
+      "path": "/items/vaulter-2000",
+      "name": "Vaulter 2000",
+      "kind": "item"
     },
     {
       "path": "/items/viking-sword",

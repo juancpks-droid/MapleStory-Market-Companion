@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1082005",
+    "name": "Steel Missel",
+    "id": "1082005",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-27T16:24:25.650Z",
+  "data": {
+    "sell": 3600,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/steel-missel",
+    "checkedAt": "2026-12-27T16:24:25.650Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/steel-missel",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

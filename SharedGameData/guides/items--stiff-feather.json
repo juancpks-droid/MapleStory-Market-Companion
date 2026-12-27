@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/stiff-feather",
+  "kind": "item",
+  "name": "Stiff Feather",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/stiff-feather",
+  "checkedAt": "2026-12-27T16:24:28.611Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Crafting materials"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "10 mesos"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Flyeye",
+          "path": "/monsters/flyeye",
+          "detail": "Level 41, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Jr. Pepe",
+          "path": "/monsters/jr-pepe",
+          "detail": "about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Lunar Pixie",
+          "path": "/monsters/lunar-pixie",
+          "detail": "about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Lupin",
+          "path": "/monsters/lupin",
+          "detail": "Level 37, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Luster Pixie",
+          "path": "/monsters/luster-pixie",
+          "detail": "about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Pepe",
+          "path": "/monsters/pepe",
+          "detail": "about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Pig",
+          "path": "/monsters/pig",
+          "detail": "Level 7, 5.6% drop rate, 249 kills counted"
+        },
+        {
+          "name": "Ribbon Pig",
+          "path": "/monsters/ribbon-pig",
+          "detail": "Level 10, 13% drop rate, 40 kills counted"
+        },
+        {
+          "name": "Rocky Mask",
+          "path": "/monsters/rocky-mask",
+          "detail": "Level 24, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Star Pixie",
+          "path": "/monsters/star-pixie",
+          "detail": "about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Stirge",
+          "path": "/monsters/stirge",
+          "detail": "Level 20, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Wild Boar",
+          "path": "/monsters/wild-boar",
+          "detail": "Level 25, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Wooden Mask",
+          "path": "/monsters/wooden-mask",
+          "detail": "Level 23, about 3.2%, usual for its kind"
+        },
+        {
+          "name": "Zombie Lupin",
+          "path": "/monsters/zombie-lupin",
+          "detail": "Level 41, about 3.2%, usual for its kind"
+        }
+      ],
+      "total": 14
+    },
+    {
+      "title": "Needed for quests",
+      "links": [
+        {
+          "name": "Icarus's Dream (Icarus's Hang Glider)",
+          "path": "/quests/icarus-s-hang-glider",
+          "detail": "Level 31"
+        },
+        {
+          "name": "Nella & Kerning City Citizen's Other Request (Chris's Request)",
+          "path": "/quests/chris-s-request",
+          "detail": "Level 22"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Used in crafting",
+      "links": [
+        {
+          "name": "Adamantium Arrows for Bows (makes 500)",
+          "path": "/recipes/craft-adamantium-arrows-for-bows",
+          "detail": ""
+        },
+        {
+          "name": "Arrows for Bows (makes 500)",
+          "path": "/recipes/craft-arrows-for-bows",
+          "detail": ""
+        },
+        {
+          "name": "Arrows for Crossbows (makes 500)",
+          "path": "/recipes/craft-arrows-for-crossbows",
+          "detail": ""
+        },
+        {
+          "name": "Bronze Arrows for Bows (makes 500)",
+          "path": "/recipes/craft-bronze-arrows-for-bows",
+          "detail": ""
+        },
+        {
+          "name": "Bronze Arrows for Crossbows (makes 500)",
+          "path": "/recipes/craft-bronze-arrows-for-crossbows",
+          "detail": ""
+        },
+        {
+          "name": "Iron Arrows for Bows (makes 500)",
+          "path": "/recipes/craft-iron-arrows-for-bows",
+          "detail": ""
+        },
+        {
+          "name": "Iron Arrows for Crossbows (makes 500)",
+          "path": "/recipes/craft-iron-arrows-for-crossbows",
+          "detail": ""
+        },
+        {
+          "name": "Mithril Arrows for Crossbows (makes 500)",
+          "path": "/recipes/craft-mithril-arrows-for-crossbows",
+          "detail": ""
+        }
+      ],
+      "total": 8
+    }
+  ]
+}
