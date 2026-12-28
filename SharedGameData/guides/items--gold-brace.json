@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/gold-brace",
+  "kind": "item",
+  "name": "Gold Brace",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/gold-brace",
+  "checkedAt": "2026-12-28T20:13:25.507Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Gloves"
+    },
+    {
+      "label": "Required level",
+      "value": "40"
+    },
+    {
+      "label": "Class",
+      "value": "Bowman"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+18"
+    },
+    {
+      "label": "STR",
+      "value": "+4"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "5"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "8,400 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "30"
+    },
+    {
+      "label": "Required DEX",
+      "value": "70"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Gold Brace",
+          "path": "/recipes/craft-gold-brace",
+          "detail": "Crafting skill level 8"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Adamantium Knuckle",
+          "path": "/items/adamantium-knuckle",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Aqua Brace",
+          "path": "/items/aqua-brace",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Blue Arten",
+          "path": "/items/blue-arten",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Arten",
+          "path": "/items/dark-arten",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Brace",
+          "path": "/items/dark-brace",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Cleave",
+          "path": "/items/dark-cleave",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Dark Knuckle",
+          "path": "/items/dark-knuckle",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Gold Cleave",
+          "path": "/items/gold-cleave",
+          "detail": "Level 40"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

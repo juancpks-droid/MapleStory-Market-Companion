@@ -1588,6 +1588,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/dark-calaf",
+      "name": "Dark Calaf",
+      "kind": "item"
+    },
+    {
       "path": "/items/dark-cleave",
       "name": "Dark Cleave",
       "kind": "item"
@@ -1831,6 +1836,21 @@
       "path": "/monsters/dark-yeti-and-pepe",
       "name": "Dark Yeti and Pepe",
       "kind": "monster"
+    },
+    {
+      "path": "/maps/dead-mine-i",
+      "name": "Dead Mine I",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/dead-mine-ii",
+      "name": "Dead Mine II",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/dead-mine-iii",
+      "name": "Dead Mine III",
+      "kind": "map"
     },
     {
       "path": "/maps/dead-mine-iv",
@@ -2118,6 +2138,11 @@
       "kind": "shop"
     },
     {
+      "path": "/items/fly-eye-wing",
+      "name": "Fly-Eye Wing",
+      "kind": "item"
+    },
+    {
       "path": "/monsters/flyeye",
       "name": "Flyeye",
       "kind": "monster"
@@ -2263,6 +2288,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/gold-brace",
+      "name": "Gold Brace",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-gold-brace",
       "name": "Gold Brace",
       "kind": "recipe"
@@ -2276,6 +2306,11 @@
       "path": "/recipes/craft-gold-cleave",
       "name": "Gold Cleave",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/gold-dragon",
+      "name": "Gold Dragon",
+      "kind": "item"
     },
     {
       "path": "/items/gold-moss-boots",
@@ -2360,6 +2395,11 @@
     {
       "path": "/items/green-goldrunners",
       "name": "Green Goldrunners",
+      "kind": "item"
+    },
+    {
+      "path": "/items/green-goni-shoes",
+      "name": "Green Goni Shoes",
       "kind": "item"
     },
     {
@@ -2826,6 +2866,16 @@
       "path": "/maps/kerning-city-middle-forest-iii",
       "name": "Kerning City Middle Forest III",
       "kind": "map"
+    },
+    {
+      "path": "/items/khaki-shadow",
+      "name": "Khaki Shadow",
+      "kind": "item"
+    },
+    {
+      "path": "/items/khaki-shadow-pants",
+      "name": "Khaki Shadow Pants",
+      "kind": "item"
     },
     {
       "path": "/monsters/king-block-golem",

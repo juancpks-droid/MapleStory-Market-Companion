@@ -5,7 +5,7 @@
   "name": "Orange Mushroom",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/monsters/orange-mushroom",
-  "checkedAt": "2026-10-26T10:08:31.416Z",
+  "checkedAt": "2026-12-28T20:12:52.387Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -237,6 +237,11 @@
           "detail": "Shoes, about 0.22%, usual for its kind"
         },
         {
+          "name": "Cape STR Scroll: Lesser",
+          "path": "/items/cape-str-scroll-lesser",
+          "detail": "Cape scrolls"
+        },
+        {
           "name": "Diamond Ore",
           "path": "/items/diamond-ore",
           "detail": "Gems & gem ores, about 1.2%, usual for its kind"
@@ -245,6 +250,11 @@
           "name": "Double Axe",
           "path": "/items/double-axe",
           "detail": "One-handed axe, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Green Armine Skirt",
+          "path": "/items/green-armine-skirt",
+          "detail": "Bottomwear, about 0.22%, usual for its kind"
         },
         {
           "name": "Green Winter Hat",
@@ -297,7 +307,7 @@
           "detail": "Shoes, about 0.22%, usual for its kind"
         }
       ],
-      "total": 18
+      "total": 20
     },
     {
       "title": "Quests that need it",

@@ -5,7 +5,7 @@
   "name": "Ribbon Pig",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/monsters/ribbon-pig",
-  "checkedAt": "2026-10-26T10:08:34.447Z",
+  "checkedAt": "2026-12-28T20:12:55.291Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -162,9 +162,24 @@
           "detail": "Bottomwear, about 0.22%, usual for its kind"
         },
         {
+          "name": "Halloween Candies",
+          "path": "/items/halloween-candies",
+          "detail": "Quest items"
+        },
+        {
           "name": "Leather",
           "path": "/items/leather",
           "detail": "Monster drops, 7.5% drop rate, 40 kills counted"
+        },
+        {
+          "name": "Lemon",
+          "path": "/items/lemon",
+          "detail": "Fruit & basic food, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Maple Leaf (for [Event] The Journey Begins)",
+          "path": "/items/maple-leaf",
+          "detail": "Quest items"
         },
         {
           "name": "Mithril Ore",
@@ -182,6 +197,11 @@
           "detail": "Topwear, about 0.22%, usual for its kind"
         },
         {
+          "name": "Overall Armor STR Scroll: Lesser",
+          "path": "/items/overall-armor-str-scroll-lesser",
+          "detail": "Overall scrolls"
+        },
+        {
           "name": "Pig's Head",
           "path": "/items/pig-s-head",
           "detail": "Monster drops"
@@ -192,14 +212,24 @@
           "detail": "Monster drops, 48% drop rate, 40 kills counted"
         },
         {
-          "name": "Red Cloth Pants (Male)",
-          "path": "/items/red-cloth-pants",
+          "name": "Red Cloth Pants (Female)",
+          "path": "/items/red-cloth-pants-1061009",
           "detail": "Bottomwear, about 0.22%, usual for its kind"
         },
         {
           "name": "Red Ghetto Beanie",
           "path": "/items/red-ghetto-beanie",
           "detail": "Hat, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Red Potion",
+          "path": "/items/red-potion",
+          "detail": "Potions, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Shield Accuracy Scroll: Greater",
+          "path": "/items/shield-accuracy-scroll-greater",
+          "detail": "Shield scrolls"
         },
         {
           "name": "Steel Pipe",
@@ -237,7 +267,7 @@
           "detail": "Bottomwear, about 0.22%, usual for its kind"
         }
       ],
-      "total": 22
+      "total": 28
     },
     {
       "title": "Quests that need it",

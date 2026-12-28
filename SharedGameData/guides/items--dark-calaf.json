@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/dark-calaf",
+  "kind": "item",
+  "name": "Dark Calaf",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/dark-calaf",
+  "checkedAt": "2026-12-28T20:13:19.355Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Overall"
+    },
+    {
+      "label": "Required level",
+      "value": "50"
+    },
+    {
+      "label": "Class",
+      "value": "Magician"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+68"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+77"
+    },
+    {
+      "label": "INT",
+      "value": "+5"
+    },
+    {
+      "label": "LUK",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "10"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "19,800 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "90"
+    },
+    {
+      "label": "Required LUK",
+      "value": "40"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Clang",
+          "path": "/monsters/clang",
+          "detail": "Level 49, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Lunar Pixie",
+          "path": "/monsters/lunar-pixie",
+          "detail": "about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blue Calaf",
+          "path": "/items/blue-calaf",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Calas",
+          "path": "/items/blue-calas",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Lumati",
+          "path": "/items/blue-lumati",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue-Lined Kismet",
+          "path": "/items/blue-lined-kismet",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Dark Calas",
+          "path": "/items/dark-calas",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green Lumati",
+          "path": "/items/green-lumati",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Orange Calaf",
+          "path": "/items/orange-calaf",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Orange Calas",
+          "path": "/items/orange-calas",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

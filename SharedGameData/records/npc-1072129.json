@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1072129",
+    "name": "Green Goni Shoes",
+    "id": "1072129",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-28T20:13:31.396Z",
+  "data": {
+    "sell": 6600,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/green-goni-shoes",
+    "checkedAt": "2026-12-28T20:13:31.396Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/green-goni-shoes",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}
