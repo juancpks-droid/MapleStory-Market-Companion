@@ -568,6 +568,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-axe",
+      "name": "Blue Axe",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-bandana",
       "name": "Blue Bandana",
       "kind": "recipe"
@@ -1428,6 +1433,11 @@
       "kind": "map"
     },
     {
+      "path": "/items/claw-attack-scroll-intermediate",
+      "name": "Claw Attack Scroll: Intermediate",
+      "kind": "item"
+    },
+    {
       "path": "/maps/cloud-park-i",
       "name": "Cloud Park I",
       "kind": "map"
@@ -1680,6 +1690,11 @@
     {
       "path": "/items/dark-master-sergeant",
       "name": "Dark Master Sergeant",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-matty",
+      "name": "Dark Matty",
       "kind": "item"
     },
     {
@@ -2188,6 +2203,16 @@
       "kind": "npc"
     },
     {
+      "path": "/maps/garden-of-red-i",
+      "name": "Garden of Red I",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/garden-of-red-ii",
+      "name": "Garden of Red II",
+      "kind": "map"
+    },
+    {
       "path": "/recipes/craft-garnet",
       "name": "Garnet",
       "kind": "recipe"
@@ -2585,6 +2610,11 @@
     {
       "path": "/items/heavy-hammer",
       "name": "Heavy Hammer",
+      "kind": "item"
+    },
+    {
+      "path": "/items/heckler",
+      "name": "Heckler",
       "kind": "item"
     },
     {
@@ -3353,6 +3383,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/olympus",
+      "name": "Olympus",
+      "kind": "item"
+    },
+    {
       "path": "/items/one-handed-weapon-crafting-catalyst",
       "name": "One-Handed Weapon Crafting Catalyst",
       "kind": "item"
@@ -3386,6 +3421,11 @@
       "path": "/recipes/craft-orihalcon-arbion",
       "name": "Orihalcon Arbion",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/orihalcon-hildon-boots",
+      "name": "Orihalcon Hildon Boots",
+      "kind": "item"
     },
     {
       "path": "/recipes/craft-orihalcon-ingot",
@@ -3720,6 +3760,16 @@
     {
       "path": "/items/red-legolia-pants",
       "name": "Red Legolia Pants",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-legolier",
+      "name": "Red Legolier",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-legolier-pants",
+      "name": "Red Legolier Pants",
       "kind": "item"
     },
     {
@@ -4488,6 +4538,11 @@
       "kind": "quest"
     },
     {
+      "path": "/maps/the-road-to-garden-of-3-colors",
+      "name": "The Road to Garden of 3 Colors",
+      "kind": "map"
+    },
+    {
       "path": "/maps/the-road-to-the-dungeon",
       "name": "The Road to the Dungeon",
       "kind": "map"
@@ -4830,6 +4885,11 @@
     {
       "path": "/items/white-kabuki-mask",
       "name": "White Kabuki Mask",
+      "kind": "item"
+    },
+    {
+      "path": "/items/white-martial-arts-shorts",
+      "name": "White Martial Arts Shorts",
       "kind": "item"
     },
     {

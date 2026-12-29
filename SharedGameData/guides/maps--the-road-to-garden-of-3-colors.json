@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "path": "/maps/the-road-to-garden-of-3-colors",
+  "kind": "map",
+  "name": "The Road to Garden of 3 Colors",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/maps/the-road-to-garden-of-3-colors",
+  "checkedAt": "2026-12-29T17:27:15.041Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Region",
+      "value": "Ossyria"
+    },
+    {
+      "label": "Street",
+      "value": "Orbis"
+    },
+    {
+      "label": "Monster levels",
+      "value": "33"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Monsters",
+      "links": [
+        {
+          "name": "Jr. Cellion",
+          "path": "/monsters/jr-cellion",
+          "detail": "Level 33"
+        },
+        {
+          "name": "Jr. Grupin",
+          "path": "/monsters/jr-grupin",
+          "detail": "Level 33"
+        },
+        {
+          "name": "Jr. Lioner",
+          "path": "/monsters/jr-lioner",
+          "detail": "Level 33"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "title": "Connected maps",
+      "links": [
+        {
+          "name": "Cloud Park I",
+          "path": "/maps/cloud-park-i",
+          "detail": "Orbis"
+        },
+        {
+          "name": "Garden of Green I",
+          "path": "/maps/garden-of-green-i",
+          "detail": "Orbis"
+        },
+        {
+          "name": "Garden of Red I",
+          "path": "/maps/garden-of-red-i",
+          "detail": "Orbis"
+        },
+        {
+          "name": "Garden of Yellow I",
+          "path": "/maps/garden-of-yellow-i",
+          "detail": "Orbis"
+        }
+      ],
+      "total": 4
+    }
+  ]
+}

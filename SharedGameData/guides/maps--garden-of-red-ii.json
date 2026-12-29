@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "path": "/maps/garden-of-red-ii",
+  "kind": "map",
+  "name": "Garden of Red II",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/maps/garden-of-red-ii",
+  "checkedAt": "2026-12-29T17:27:17.997Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Region",
+      "value": "Ossyria"
+    },
+    {
+      "label": "Street",
+      "value": "Orbis"
+    },
+    {
+      "label": "Monster levels",
+      "value": "33 to 53"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Monsters",
+      "links": [
+        {
+          "name": "Jr. Cellion",
+          "path": "/monsters/jr-cellion",
+          "detail": "Level 33"
+        },
+        {
+          "name": "Cellion",
+          "path": "/monsters/cellion",
+          "detail": "Level 53"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Connected maps",
+      "links": [
+        {
+          "name": "Garden of Red I",
+          "path": "/maps/garden-of-red-i",
+          "detail": "Orbis"
+        },
+        {
+          "name": "Stairway to the Sky I",
+          "path": "/maps/stairway-to-the-sky-i",
+          "detail": "Orbis"
+        }
+      ],
+      "total": 2
+    }
+  ]
+}
