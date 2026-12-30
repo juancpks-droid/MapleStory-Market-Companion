@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1322009",
+    "name": "Plunger",
+    "id": "1322009",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-30T19:51:15.201Z",
+  "data": {
+    "sell": 4500,
+    "buy": 13500,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/plunger",
+    "checkedAt": "2026-12-30T19:51:15.201Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/plunger",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

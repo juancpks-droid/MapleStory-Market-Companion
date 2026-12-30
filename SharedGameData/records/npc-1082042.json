@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1082042",
+    "name": "Steel Sylvia",
+    "id": "1082042",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-30T19:51:21.100Z",
+  "data": {
+    "sell": 3600,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/steel-sylvia",
+    "checkedAt": "2026-12-30T19:51:21.100Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/steel-sylvia",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

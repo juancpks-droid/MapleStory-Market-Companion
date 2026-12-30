@@ -7,13 +7,13 @@
     "category": "Use"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-27T10:03:32.976Z",
+  "checkedAt": "2026-12-30T19:51:06.103Z",
   "data": {
     "sell": 15,
     "buy": 150,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/lemon",
-    "checkedAt": "2026-10-27T10:03:32.976Z"
+    "checkedAt": "2026-12-30T19:51:06.103Z"
   },
   "provenance": {
     "source": "CCPLZ",

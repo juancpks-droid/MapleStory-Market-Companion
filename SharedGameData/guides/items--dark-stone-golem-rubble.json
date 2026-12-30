@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/dark-stone-golem-rubble",
+  "kind": "item",
+  "name": "Dark Stone Golem Rubble",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/dark-stone-golem-rubble",
+  "checkedAt": "2026-12-30T19:51:54.146Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Monster drops"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "58 mesos"
+    },
+    {
+      "label": "Stack limit",
+      "value": "200"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Dark Stone Golem",
+          "path": "/monsters/dark-stone-golem",
+          "detail": "Level 58, about 41%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Needed for quests",
+      "links": [
+        {
+          "name": "Another of Maya's Collections (Maya's Last Collection)",
+          "path": "/quests/maya-s-last-collection",
+          "detail": "Level 47"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

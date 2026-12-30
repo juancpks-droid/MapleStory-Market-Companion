@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/sabretooth",
+  "kind": "item",
+  "name": "Sabretooth",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/sabretooth",
+  "checkedAt": "2026-12-30T19:51:45.055Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Two-handed axe"
+    },
+    {
+      "label": "Required level",
+      "value": "40"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+60"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "11,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "85"
+    },
+    {
+      "label": "Required DEX",
+      "value": "40"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Mummydog",
+          "path": "/monsters/mummydog",
+          "detail": "Level 47, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Skeledog",
+          "path": "/monsters/skeledog",
+          "detail": "Level 44, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Sabretooth",
+          "path": "/recipes/craft-sabretooth",
+          "detail": "Crafting skill level 8"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Niam",
+          "path": "/items/niam",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Axe",
+          "path": "/items/blue-axe",
+          "detail": "Level 30"
+        },
+        {
+          "name": "The Rising",
+          "path": "/items/the-rising",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Two-Handed Axe",
+          "path": "/items/two-handed-axe",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Iron Axe",
+          "path": "/items/iron-axe",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Pickaxe",
+          "path": "/items/pickaxe",
+          "detail": "Level 20"
+        },
+        {
+          "name": "The Shining",
+          "path": "/items/the-shining",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Metal Axe",
+          "path": "/items/metal-axe",
+          "detail": "Level 10"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

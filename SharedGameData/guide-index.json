@@ -593,6 +593,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/blue-counter",
+      "name": "Blue Counter",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-blue-diros",
       "name": "Blue Diros",
       "kind": "recipe"
@@ -1358,6 +1363,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/cape-str-scroll-intermediate",
+      "name": "Cape STR Scroll: Intermediate",
+      "kind": "item"
+    },
+    {
       "path": "/items/cape-str-scroll-lesser",
       "name": "Cape STR Scroll: Lesser",
       "kind": "item"
@@ -1811,6 +1821,11 @@
       "path": "/monsters/dark-stone-golem",
       "name": "Dark Stone Golem",
       "kind": "monster"
+    },
+    {
+      "path": "/items/dark-stone-golem-rubble",
+      "name": "Dark Stone Golem Rubble",
+      "kind": "item"
     },
     {
       "path": "/monsters/dark-stump",
@@ -2538,6 +2553,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/green-steel-tip-boots",
+      "name": "Green Steel-Tip Boots",
+      "kind": "item"
+    },
+    {
       "path": "/items/green-t-shirt",
       "name": "Green T-Shirt",
       "kind": "item"
@@ -2591,6 +2611,11 @@
       "path": "/shops/harry-s-shop",
       "name": "Harry's Shop",
       "kind": "shop"
+    },
+    {
+      "path": "/items/hat-hp-scroll-greater",
+      "name": "Hat HP Scroll: Greater",
+      "kind": "item"
     },
     {
       "path": "/items/hat-hp-scroll-intermediate",
@@ -3543,6 +3568,11 @@
       "kind": "quest"
     },
     {
+      "path": "/items/plunger",
+      "name": "Plunger",
+      "kind": "item"
+    },
+    {
       "path": "/items/pole-arm",
       "name": "Pole Arm",
       "kind": "item"
@@ -3600,6 +3630,11 @@
     {
       "path": "/items/pumpkin-basket",
       "name": "Pumpkin Basket",
+      "kind": "item"
+    },
+    {
+      "path": "/items/pure-water",
+      "name": "Pure Water",
       "kind": "item"
     },
     {
@@ -3686,6 +3721,11 @@
       "path": "/recipes/craft-red-apprentice-hat",
       "name": "Red Apprentice Hat",
       "kind": "recipe"
+    },
+    {
+      "path": "/items/red-arten",
+      "name": "Red Arten",
+      "kind": "item"
     },
     {
       "path": "/recipes/craft-red-bandana",
@@ -4008,6 +4048,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/sabretooth",
+      "name": "Sabretooth",
+      "kind": "item"
+    },
+    {
       "path": "/items/sai",
       "name": "Sai",
       "kind": "item"
@@ -4248,6 +4293,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/solid-horn",
+      "name": "Solid Horn",
+      "kind": "item"
+    },
+    {
       "path": "/maps/someone-else-s-house",
       "name": "Someone Else's House",
       "kind": "map"
@@ -4313,8 +4363,18 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/steel-sylvia",
+      "name": "Steel Sylvia",
+      "kind": "item"
+    },
+    {
       "path": "/items/steel-tower-shield",
       "name": "Steel Tower Shield",
+      "kind": "item"
+    },
+    {
+      "path": "/items/steel-trigger",
+      "name": "Steel Trigger",
       "kind": "item"
     },
     {
@@ -4673,6 +4733,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/tree-branch",
+      "name": "Tree Branch",
+      "kind": "item"
+    },
+    {
       "path": "/maps/tree-dungeon-forest-up-north-i",
       "name": "Tree Dungeon, Forest Up North I",
       "kind": "map"
@@ -4950,6 +5015,11 @@
     {
       "path": "/items/wooden-sword",
       "name": "Wooden Sword",
+      "kind": "item"
+    },
+    {
+      "path": "/items/worn-out-goggle",
+      "name": "Worn-Out Goggle",
       "kind": "item"
     },
     {

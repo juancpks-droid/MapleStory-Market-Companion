@@ -5,7 +5,7 @@
   "name": "Lemon",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/lemon",
-  "checkedAt": "2026-10-27T10:03:32.976Z",
+  "checkedAt": "2026-12-30T19:51:06.103Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -31,12 +31,27 @@
           "detail": "Level 11, about 2.4%, usual for its kind"
         },
         {
+          "name": "Jr. Necki",
+          "path": "/monsters/jr-necki",
+          "detail": "Level 21, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Octopus",
+          "path": "/monsters/octopus",
+          "detail": "Level 12, about 2.4%, usual for its kind"
+        },
+        {
+          "name": "Ribbon Pig",
+          "path": "/monsters/ribbon-pig",
+          "detail": "Level 10, about 2.4%, usual for its kind"
+        },
+        {
           "name": "Stirge",
           "path": "/monsters/stirge",
           "detail": "Level 20, about 2.4%, usual for its kind"
         }
       ],
-      "total": 2
+      "total": 5
     },
     {
       "title": "Sold in",
@@ -88,9 +103,9 @@
       "title": "Quest rewards",
       "links": [
         {
-          "name": "A Fragile Sanctuary (The Sage's Burden) (2 of 2)",
-          "path": "/quests/the-sage-s-burden-10620",
-          "detail": "Level 50"
+          "name": "A Thief's Choice (Buying Time)",
+          "path": "/quests/buying-time",
+          "detail": "Level 55"
         },
         {
           "name": "Asking After Alex, the Town Resident",
@@ -163,11 +178,6 @@
           "detail": "Level 12"
         },
         {
-          "name": "Echoes of the Abyss (A Memory of Iron) (2 of 2)",
-          "path": "/quests/a-memory-of-iron-10618",
-          "detail": "Level 45"
-        },
-        {
           "name": "Mrs. Ming Ming's First Worry",
           "path": "/quests/mrs-ming-ming-s-first-worry",
           "detail": "Level 15"
@@ -181,6 +191,11 @@
           "name": "Nella & Kerning City Citizen's Request (Don Hwang's Request)",
           "path": "/quests/don-hwang-s-request",
           "detail": "Level 10"
+        },
+        {
+          "name": "Sleepless in Sleepywood (Tapping at the Window)",
+          "path": "/quests/tapping-at-the-window",
+          "detail": "Level 22"
         },
         {
           "name": "Teo's Collection (Teo's Even Weirder Hobby)",

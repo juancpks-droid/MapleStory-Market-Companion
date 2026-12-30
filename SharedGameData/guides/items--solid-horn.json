@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/solid-horn",
+  "kind": "item",
+  "name": "Solid Horn",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/solid-horn",
+  "checkedAt": "2026-12-30T19:51:18.170Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Monster drops"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "33 mesos"
+    },
+    {
+      "label": "Stack limit",
+      "value": "200"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Jr. Cellion",
+          "path": "/monsters/jr-cellion",
+          "detail": "about 41%, usual for its kind"
+        },
+        {
+          "name": "Jr. Grupin",
+          "path": "/monsters/jr-grupin",
+          "detail": "about 41%, usual for its kind"
+        },
+        {
+          "name": "Jr. Lioner",
+          "path": "/monsters/jr-lioner",
+          "detail": "about 41%, usual for its kind"
+        }
+      ],
+      "total": 3
+    }
+  ]
+}

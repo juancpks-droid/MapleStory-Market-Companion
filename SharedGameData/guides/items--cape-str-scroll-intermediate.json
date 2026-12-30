@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/cape-str-scroll-intermediate",
+  "kind": "item",
+  "name": "Cape STR Scroll: Intermediate",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/cape-str-scroll-intermediate",
+  "checkedAt": "2026-12-30T19:51:30.053Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Cape scrolls"
+    },
+    {
+      "label": "STR",
+      "value": "+2"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "1 meso"
+    },
+    {
+      "label": "Success rate (%)",
+      "value": "60"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Clang",
+          "path": "/monsters/clang",
+          "detail": "Level 49"
+        },
+        {
+          "name": "Mummydog",
+          "path": "/monsters/mummydog",
+          "detail": "Level 47"
+        },
+        {
+          "name": "Shade",
+          "path": "/monsters/shade",
+          "detail": "Level 48"
+        },
+        {
+          "name": "Tortie",
+          "path": "/monsters/tortie",
+          "detail": "Level 46"
+        }
+      ],
+      "total": 4
+    },
+    {
+      "title": "Quest rewards",
+      "links": [
+        {
+          "name": "The Alligators at the Swamp (Taking Out the Alligators 2)",
+          "path": "/quests/taking-out-the-alligators-2",
+          "detail": "Level 48"
+        },
+        {
+          "name": "Where the Hero Fell",
+          "path": "/quests/where-the-hero-fell",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Related items",
+      "links": [
+        {
+          "name": "Cape STR Scroll: Lesser",
+          "path": "/items/cape-str-scroll-lesser",
+          "detail": ""
+        },
+        {
+          "name": "Cape STR Scroll: Greater",
+          "path": "/items/cape-str-scroll-greater",
+          "detail": ""
+        },
+        {
+          "name": "Cape STR Scroll: Chaos",
+          "path": "/items/cape-str-scroll-chaos",
+          "detail": ""
+        }
+      ],
+      "total": 3
+    }
+  ]
+}

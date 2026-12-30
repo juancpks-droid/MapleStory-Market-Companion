@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "classic:2040006",
+    "name": "Hat HP Scroll: Greater",
+    "id": "2040006",
+    "category": "Use"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-30T19:51:36.075Z",
+  "data": {
+    "sell": 1,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/hat-hp-scroll-greater",
+    "checkedAt": "2026-12-30T19:51:36.075Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/hat-hp-scroll-greater",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}
