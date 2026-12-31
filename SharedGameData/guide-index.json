@@ -423,6 +423,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/black-magic-cape",
+      "name": "Black Magic Cape",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-black-magic-shoes",
       "name": "Black Magic Shoes",
       "kind": "recipe"
@@ -908,6 +913,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/blue-tai",
+      "name": "Blue Tai",
+      "kind": "item"
+    },
+    {
       "path": "/items/blue-white-lined-boots",
       "name": "Blue White-Lined Boots",
       "kind": "item"
@@ -1200,6 +1210,11 @@
     {
       "path": "/items/brown-moonlight",
       "name": "Brown Moonlight",
+      "kind": "item"
+    },
+    {
+      "path": "/items/brown-pierre-shoes",
+      "name": "Brown Pierre Shoes",
       "kind": "item"
     },
     {
@@ -1698,6 +1713,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/dark-manute",
+      "name": "Dark Manute",
+      "kind": "item"
+    },
+    {
       "path": "/items/dark-master-sergeant",
       "name": "Dark Master Sergeant",
       "kind": "item"
@@ -2111,6 +2131,11 @@
       "path": "/monsters/evil-eye",
       "name": "Evil Eye",
       "kind": "monster"
+    },
+    {
+      "path": "/items/evil-wings",
+      "name": "Evil Wings",
+      "kind": "item"
     },
     {
       "path": "/items/eye-scar",
@@ -2678,6 +2703,11 @@
       "kind": "map"
     },
     {
+      "path": "/items/holy-cross-earrings",
+      "name": "Holy Cross Earrings",
+      "kind": "item"
+    },
+    {
       "path": "/items/holy-spear",
       "name": "Holy Spear",
       "kind": "item"
@@ -3168,6 +3198,11 @@
       "kind": "monster"
     },
     {
+      "path": "/items/maroon-jangoon-armor",
+      "name": "Maroon Jangoon Armor",
+      "kind": "item"
+    },
+    {
       "path": "/items/maroon-jangoon-shoes",
       "name": "Maroon Jangoon Shoes",
       "kind": "item"
@@ -3275,6 +3310,11 @@
     {
       "path": "/maps/monkey-forest-ii",
       "name": "Monkey Forest II",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/monkey-swamp-iii",
+      "name": "Monkey Swamp III",
       "kind": "map"
     },
     {
@@ -3405,6 +3445,11 @@
     {
       "path": "/items/old-gladius",
       "name": "Old Gladius",
+      "kind": "item"
+    },
+    {
+      "path": "/items/old-steel-nordic-helm",
+      "name": "Old Steel Nordic Helm",
       "kind": "item"
     },
     {
@@ -3820,6 +3865,16 @@
     {
       "path": "/items/red-ninja-sandals",
       "name": "Red Ninja Sandals",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-orientican",
+      "name": "Red Orientican",
+      "kind": "item"
+    },
+    {
+      "path": "/items/red-orientican-pants",
+      "name": "Red Orientican Pants",
       "kind": "item"
     },
     {
@@ -4353,6 +4408,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/steel-brist",
+      "name": "Steel Brist",
+      "kind": "item"
+    },
+    {
       "path": "/items/steel-missel",
       "name": "Steel Missel",
       "kind": "item"
@@ -4535,6 +4595,11 @@
     {
       "path": "/maps/the-forest-north-of-ellinia",
       "name": "The Forest North of Ellinia",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/the-forest-of-evil-ii",
+      "name": "The Forest of Evil II",
       "kind": "map"
     },
     {
@@ -4945,6 +5010,11 @@
     {
       "path": "/items/white-gomushin",
       "name": "White Gomushin",
+      "kind": "item"
+    },
+    {
+      "path": "/items/white-jangoon-pants",
+      "name": "White Jangoon Pants",
       "kind": "item"
     },
     {

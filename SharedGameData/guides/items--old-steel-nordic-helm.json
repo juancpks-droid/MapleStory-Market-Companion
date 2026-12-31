@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/old-steel-nordic-helm",
+  "kind": "item",
+  "name": "Old Steel Nordic Helm",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/old-steel-nordic-helm",
+  "checkedAt": "2026-12-31T17:24:34.138Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Hat"
+    },
+    {
+      "label": "Required level",
+      "value": "55"
+    },
+    {
+      "label": "Class",
+      "value": "Warrior"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+59"
+    },
+    {
+      "label": "STR",
+      "value": "+5"
+    },
+    {
+      "label": "Max HP",
+      "value": "+15"
+    },
+    {
+      "label": "Accuracy",
+      "value": "+6"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "7,800 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "100"
+    },
+    {
+      "label": "Required DEX",
+      "value": "45"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Old Bronze Nordic Helm",
+          "path": "/items/old-bronze-nordic-helm",
+          "detail": "Level 55"
+        },
+        {
+          "name": "Old Mithril Nordic Helm",
+          "path": "/items/old-mithril-nordic-helm",
+          "detail": "Level 55"
+        },
+        {
+          "name": "Aqua Golden Circlet",
+          "path": "/items/aqua-golden-circlet",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Black Maro",
+          "path": "/items/black-maro",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Maro",
+          "path": "/items/blue-maro",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Sonata",
+          "path": "/items/blue-sonata",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Bronze Crusader Helm",
+          "path": "/items/bronze-crusader-helm",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Brown Sonata",
+          "path": "/items/brown-sonata",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

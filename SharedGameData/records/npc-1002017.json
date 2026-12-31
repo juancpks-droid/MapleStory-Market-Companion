@@ -7,13 +7,13 @@
     "category": "Equipment"
   },
   "kind": "npc",
-  "checkedAt": "2026-10-27T10:03:47.941Z",
+  "checkedAt": "2026-12-31T17:24:07.266Z",
   "data": {
     "sell": 600,
     "buy": 1200,
     "source": "CCPLZ",
     "url": "https://ccplz.cc/items/brown-apprentice-hat",
-    "checkedAt": "2026-10-27T10:03:47.941Z"
+    "checkedAt": "2026-12-31T17:24:07.266Z"
   },
   "provenance": {
     "source": "CCPLZ",

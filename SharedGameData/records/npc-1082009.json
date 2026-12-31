@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1082009",
+    "name": "Steel Brist",
+    "id": "1082009",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-31T17:24:43.059Z",
+  "data": {
+    "sell": 13200,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/steel-brist",
+    "checkedAt": "2026-12-31T17:24:43.059Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/steel-brist",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

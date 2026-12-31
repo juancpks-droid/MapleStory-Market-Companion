@@ -5,7 +5,7 @@
   "name": "Processed Cloth",
   "source": "CCPLZ",
   "sourceUrl": "https://ccplz.cc/items/processed-cloth",
-  "checkedAt": "2026-10-27T10:03:50.941Z",
+  "checkedAt": "2026-12-31T17:24:10.100Z",
   "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
   "fields": [
     {
@@ -47,6 +47,11 @@
     {
       "title": "Used in crafting",
       "links": [
+        {
+          "name": "Beige Umbrella",
+          "path": "/recipes/craft-beige-umbrella",
+          "detail": ""
+        },
         {
           "name": "Black Justice Cape",
           "path": "/recipes/craft-black-justice-cape",
@@ -340,11 +345,6 @@
         {
           "name": "Yellow Starry Bandana",
           "path": "/recipes/craft-yellow-starry-bandana",
-          "detail": ""
-        },
-        {
-          "name": "Yellow Wind Shoes",
-          "path": "/recipes/craft-yellow-wind-shoes",
           "detail": ""
         }
       ],

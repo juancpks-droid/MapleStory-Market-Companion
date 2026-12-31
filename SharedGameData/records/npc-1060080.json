@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1060080",
+    "name": "Red Orientican Pants",
+    "id": "1060080",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-31T17:24:40.035Z",
+  "data": {
+    "sell": 12000,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/red-orientican-pants",
+    "checkedAt": "2026-12-31T17:24:40.035Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/red-orientican-pants",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

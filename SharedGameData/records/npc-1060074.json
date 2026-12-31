@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1060074",
+    "name": "White Jangoon Pants",
+    "id": "1060074",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2026-12-31T17:24:46.063Z",
+  "data": {
+    "sell": 5600,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/white-jangoon-pants",
+    "checkedAt": "2026-12-31T17:24:46.063Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/white-jangoon-pants",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

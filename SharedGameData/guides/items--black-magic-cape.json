@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/black-magic-cape",
+  "kind": "item",
+  "name": "Black Magic Cape",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/black-magic-cape",
+  "checkedAt": "2026-12-31T17:24:13.095Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Cape"
+    },
+    {
+      "label": "Required level",
+      "value": "55"
+    },
+    {
+      "label": "Class",
+      "value": "All classes"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+24"
+    },
+    {
+      "label": "Magic defense",
+      "value": "+12"
+    },
+    {
+      "label": "LUK",
+      "value": "+3"
+    },
+    {
+      "label": "Accuracy",
+      "value": "+4"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "5"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "18,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blue Magic Cape",
+          "path": "/items/blue-magic-cape",
+          "detail": "Level 55"
+        },
+        {
+          "name": "Red Magic Cape",
+          "path": "/items/red-magic-cape",
+          "detail": "Level 55"
+        },
+        {
+          "name": "White Magic Cape",
+          "path": "/items/white-magic-cape",
+          "detail": "Level 55"
+        },
+        {
+          "name": "Black Napoleon",
+          "path": "/items/black-napoleon",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Napoleon",
+          "path": "/items/blue-napoleon",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green Napoleon",
+          "path": "/items/green-napoleon",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Red Napoleon",
+          "path": "/items/red-napoleon",
+          "detail": "Level 50"
+        },
+        {
+          "name": "White Napoleon",
+          "path": "/items/white-napoleon",
+          "detail": "Level 50"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

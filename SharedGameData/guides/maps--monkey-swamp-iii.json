@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "path": "/maps/monkey-swamp-iii",
+  "kind": "map",
+  "name": "Monkey Swamp III",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/maps/monkey-swamp-iii",
+  "checkedAt": "2026-12-31T17:24:49.091Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Region",
+      "value": "Victoria Island"
+    },
+    {
+      "label": "Street",
+      "value": "Hidden Street"
+    },
+    {
+      "label": "Monster levels",
+      "value": "21 to 41"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Monsters",
+      "links": [
+        {
+          "name": "Jr. Necki",
+          "path": "/monsters/jr-necki",
+          "detail": "Level 21"
+        },
+        {
+          "name": "Zombie Lupin",
+          "path": "/monsters/zombie-lupin",
+          "detail": "Level 41"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Connected maps",
+      "links": [
+        {
+          "name": "Monkey Swamp II",
+          "path": "/maps/monkey-swamp-ii",
+          "detail": "Hidden Street"
+        },
+        {
+          "name": "The Hermit's Cabin",
+          "path": "/maps/the-hermit-s-cabin",
+          "detail": "Hidden Street"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Quests set here",
+      "links": [
+        {
+          "name": "A Task for a Citizen of Honor (An Unbreakable Code)",
+          "path": "/quests/an-unbreakable-code",
+          "detail": "Level 57"
+        }
+      ],
+      "total": 1
+    }
+  ]
+}
