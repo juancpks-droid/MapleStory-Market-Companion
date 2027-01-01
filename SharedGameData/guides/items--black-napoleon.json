@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/black-napoleon",
+  "kind": "item",
+  "name": "Black Napoleon",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/black-napoleon",
+  "checkedAt": "2027-01-01T17:37:59.041Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Cape"
+    },
+    {
+      "label": "Required level",
+      "value": "50"
+    },
+    {
+      "label": "Class",
+      "value": "All classes"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+22"
+    },
+    {
+      "label": "LUK",
+      "value": "+3"
+    },
+    {
+      "label": "Accuracy",
+      "value": "+4"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "5"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "13,200 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "0"
+    },
+    {
+      "label": "Required DEX",
+      "value": "0"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Zombie Lupin",
+          "path": "/monsters/zombie-lupin",
+          "detail": "Level 41, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Blue Napoleon",
+          "path": "/items/blue-napoleon",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Green Napoleon",
+          "path": "/items/green-napoleon",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Red Napoleon",
+          "path": "/items/red-napoleon",
+          "detail": "Level 50"
+        },
+        {
+          "name": "White Napoleon",
+          "path": "/items/white-napoleon",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Blue Icarus Cape",
+          "path": "/items/blue-icarus-cape",
+          "detail": "Level 46"
+        },
+        {
+          "name": "Green Icarus Cape",
+          "path": "/items/green-icarus-cape",
+          "detail": "Level 46"
+        },
+        {
+          "name": "Yellow Icarus Cape",
+          "path": "/items/yellow-icarus-cape",
+          "detail": "Level 46"
+        },
+        {
+          "name": "Black Magic Cape",
+          "path": "/items/black-magic-cape",
+          "detail": "Level 55"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1051009",
+    "name": "Purple Avenger",
+    "id": "1051009",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2027-01-01T17:38:20.011Z",
+  "data": {
+    "sell": 9000,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/purple-avenger",
+    "checkedAt": "2027-01-01T17:38:20.011Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/purple-avenger",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

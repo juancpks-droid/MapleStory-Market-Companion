@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "path": "/quests/collecting-200-cursed-dolls",
+  "kind": "quest",
+  "name": "Rowen the Fairy and the Cursed Doll (Collecting 200 Cursed Dolls)",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/quests/collecting-200-cursed-dolls",
+  "checkedAt": "2027-01-01T17:38:32.037Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Minimum level",
+      "value": "36"
+    },
+    {
+      "label": "Category",
+      "value": "Ellinia"
+    },
+    {
+      "label": "EXP reward",
+      "value": "7,020"
+    },
+    {
+      "label": "Meso reward",
+      "value": "1,140"
+    },
+    {
+      "label": "Starts with",
+      "value": "Rowen the Fairy"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Quest NPCs",
+      "links": [
+        {
+          "name": "Rowen the Fairy",
+          "path": "/npcs/rowen-the-fairy",
+          "detail": "Starts the quest"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Complete first",
+      "links": [
+        {
+          "name": "Rowen the Fairy and the Cursed Doll (Collecting 150 Cursed Dolls)",
+          "path": "/quests/collecting-150-cursed-dolls",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Monsters to defeat",
+      "links": [
+        {
+          "name": "Zombie Lupin",
+          "path": "/monsters/zombie-lupin",
+          "detail": "x200"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Items to bring",
+      "links": [
+        {
+          "name": "Cursed Doll",
+          "path": "/items/cursed-doll",
+          "detail": "x200"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Item rewards",
+      "links": [
+        {
+          "name": "Dark Distinction",
+          "path": "/items/dark-distinction",
+          "detail": ""
+        },
+        {
+          "name": "Dark Guiltian",
+          "path": "/items/dark-guiltian",
+          "detail": ""
+        },
+        {
+          "name": "Dark Pilfer",
+          "path": "/items/dark-pilfer",
+          "detail": ""
+        },
+        {
+          "name": "Old Wisconsin",
+          "path": "/items/old-wisconsin",
+          "detail": ""
+        },
+        {
+          "name": "Steel Nordic Helm",
+          "path": "/items/steel-nordic-helm",
+          "detail": ""
+        }
+      ],
+      "total": 5
+    },
+    {
+      "title": "Where it takes place",
+      "links": [
+        {
+          "name": "Ellinia",
+          "path": "/maps/ellinia",
+          "detail": ""
+        }
+      ],
+      "total": 1
+    }
+  ]
+}

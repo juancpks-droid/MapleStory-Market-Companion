@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/green-legolier-pants",
+  "kind": "item",
+  "name": "Green Legolier Pants",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/green-legolier-pants",
+  "checkedAt": "2027-01-01T17:38:17.054Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Bottomwear"
+    },
+    {
+      "label": "Required level",
+      "value": "35"
+    },
+    {
+      "label": "Class",
+      "value": "Bowman"
+    },
+    {
+      "label": "Weapon defense",
+      "value": "+32"
+    },
+    {
+      "label": "DEX",
+      "value": "+3"
+    },
+    {
+      "label": "Max HP",
+      "value": "+5"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "4,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "25"
+    },
+    {
+      "label": "Required DEX",
+      "value": "60"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Axe Stump",
+          "path": "/monsters/axe-stump",
+          "detail": "Level 17, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Dark Axe Stump",
+          "path": "/monsters/dark-axe-stump",
+          "detail": "Level 23, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Jr. Boogie 1",
+          "path": "/monsters/jr-boogie-1",
+          "detail": "Level 35, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 3
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Black Amoria Skirt",
+          "path": "/items/black-amoria-skirt",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Black Knucklevest Pants",
+          "path": "/items/black-knucklevest-pants",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Amoria Skirt",
+          "path": "/items/blue-amoria-skirt",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Knucklevest Pants",
+          "path": "/items/blue-knucklevest-pants",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Legolia Pants",
+          "path": "/items/blue-legolia-pants",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Blue Legolier Pants",
+          "path": "/items/blue-legolier-pants",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Brown Legolia Pants",
+          "path": "/items/brown-legolia-pants",
+          "detail": "Level 35"
+        },
+        {
+          "name": "Brown Legolier Pants",
+          "path": "/items/brown-legolier-pants",
+          "detail": "Level 35"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

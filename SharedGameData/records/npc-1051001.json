@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1051001",
+    "name": "Emerald Fitted Mail",
+    "id": "1051001",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2027-01-01T17:38:11.126Z",
+  "data": {
+    "sell": 9000,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/emerald-fitted-mail",
+    "checkedAt": "2027-01-01T17:38:11.126Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/emerald-fitted-mail",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

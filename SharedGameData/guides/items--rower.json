@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/rower",
+  "kind": "item",
+  "name": "Rower",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/rower",
+  "checkedAt": "2027-01-01T17:38:23.031Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Crossbow"
+    },
+    {
+      "label": "Required level",
+      "value": "50"
+    },
+    {
+      "label": "Class",
+      "value": "Bowman"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+72"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "16,500 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "40"
+    },
+    {
+      "label": "Required DEX",
+      "value": "105"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Clang",
+          "path": "/monsters/clang",
+          "detail": "Level 49, about 0.22%, usual for its kind"
+        },
+        {
+          "name": "Sporewood",
+          "path": "/monsters/sporewood",
+          "detail": "Level 59, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Rower",
+          "path": "/recipes/craft-rower",
+          "detail": "Crafting skill level 10"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Silver Crow",
+          "path": "/items/silver-crow",
+          "detail": "Level 45"
+        },
+        {
+          "name": "Heckler",
+          "path": "/items/heckler",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Golden Crow",
+          "path": "/items/golden-crow",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Eagle Crow",
+          "path": "/items/eagle-crow",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Gross Jaeger",
+          "path": "/items/gross-jaeger",
+          "detail": "Level 70"
+        },
+        {
+          "name": "Mountain Crossbow",
+          "path": "/items/mountain-crossbow",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Balanche",
+          "path": "/items/balanche",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Battle Crossbow",
+          "path": "/items/battle-crossbow",
+          "detail": "Level 15"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}

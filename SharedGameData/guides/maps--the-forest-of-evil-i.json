@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "path": "/maps/the-forest-of-evil-i",
+  "kind": "map",
+  "name": "The Forest of Evil I",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/maps/the-forest-of-evil-i",
+  "checkedAt": "2027-01-01T17:37:55.954Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Region",
+      "value": "Victoria Island"
+    },
+    {
+      "label": "Street",
+      "value": "Hidden Street"
+    },
+    {
+      "label": "Monster levels",
+      "value": "41 to 55"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Monsters",
+      "links": [
+        {
+          "name": "Zombie Lupin",
+          "path": "/monsters/zombie-lupin",
+          "detail": "Level 41"
+        },
+        {
+          "name": "Malady",
+          "path": "/monsters/malady",
+          "detail": "Level 55"
+        }
+      ],
+      "total": 2
+    },
+    {
+      "title": "Connected maps",
+      "links": [
+        {
+          "name": "Monkey Forest II",
+          "path": "/maps/monkey-forest-ii",
+          "detail": "Victoria Road"
+        },
+        {
+          "name": "The Forest of Evil I",
+          "path": "/maps/the-forest-of-evil-i",
+          "detail": "Hidden Street"
+        },
+        {
+          "name": "The Forest of Evil II",
+          "path": "/maps/the-forest-of-evil-ii",
+          "detail": "Hidden Street"
+        }
+      ],
+      "total": 3
+    }
+  ]
+}

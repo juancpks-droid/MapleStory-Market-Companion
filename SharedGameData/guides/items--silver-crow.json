@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "path": "/items/silver-crow",
+  "kind": "item",
+  "name": "Silver Crow",
+  "source": "CCPLZ",
+  "sourceUrl": "https://ccplz.cc/items/silver-crow",
+  "checkedAt": "2027-01-01T17:38:26.034Z",
+  "notice": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial.",
+  "fields": [
+    {
+      "label": "Type",
+      "value": "Crossbow"
+    },
+    {
+      "label": "Required level",
+      "value": "45"
+    },
+    {
+      "label": "Class",
+      "value": "Bowman"
+    },
+    {
+      "label": "Weapon attack",
+      "value": "+67"
+    },
+    {
+      "label": "Upgrade slots",
+      "value": "7"
+    },
+    {
+      "label": "NPC sell price",
+      "value": "14,000 mesos"
+    },
+    {
+      "label": "Required STR",
+      "value": "35"
+    },
+    {
+      "label": "Required DEX",
+      "value": "95"
+    },
+    {
+      "label": "Required INT",
+      "value": "0"
+    },
+    {
+      "label": "Required LUK",
+      "value": "0"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Dropped by",
+      "links": [
+        {
+          "name": "Fairy 3",
+          "path": "/monsters/fairy-3",
+          "detail": "Level 29, about 0.22%, usual for its kind"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "How to craft it",
+      "links": [
+        {
+          "name": "Silver Crow",
+          "path": "/recipes/craft-silver-crow",
+          "detail": "Crafting skill level 9"
+        }
+      ],
+      "total": 1
+    },
+    {
+      "title": "Similar equipment",
+      "links": [
+        {
+          "name": "Heckler",
+          "path": "/items/heckler",
+          "detail": "Level 40"
+        },
+        {
+          "name": "Rower",
+          "path": "/items/rower",
+          "detail": "Level 50"
+        },
+        {
+          "name": "Eagle Crow",
+          "path": "/items/eagle-crow",
+          "detail": "Level 30"
+        },
+        {
+          "name": "Golden Crow",
+          "path": "/items/golden-crow",
+          "detail": "Level 60"
+        },
+        {
+          "name": "Mountain Crossbow",
+          "path": "/items/mountain-crossbow",
+          "detail": "Level 25"
+        },
+        {
+          "name": "Balanche",
+          "path": "/items/balanche",
+          "detail": "Level 20"
+        },
+        {
+          "name": "Gross Jaeger",
+          "path": "/items/gross-jaeger",
+          "detail": "Level 70"
+        },
+        {
+          "name": "Battle Crossbow",
+          "path": "/items/battle-crossbow",
+          "detail": "Level 15"
+        }
+      ],
+      "total": 8
+    }
+  ]
+}
