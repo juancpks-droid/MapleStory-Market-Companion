@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1002175",
+    "name": "Dark Guise",
+    "id": "1002175",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2027-01-02T16:28:19.947Z",
+  "data": {
+    "sell": 1800,
+    "buy": 7200,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/dark-guise",
+    "checkedAt": "2027-01-02T16:28:19.947Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/dark-guise",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

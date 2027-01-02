@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "item": {
+    "key": "gms83:1072083",
+    "name": "Brown Hunter Boots",
+    "id": "1072083",
+    "category": "Equipment"
+  },
+  "kind": "npc",
+  "checkedAt": "2027-01-02T16:28:34.957Z",
+  "data": {
+    "sell": 1800,
+    "buy": null,
+    "source": "CCPLZ",
+    "url": "https://ccplz.cc/items/brown-hunter-boots",
+    "checkedAt": "2027-01-02T16:28:34.957Z"
+  },
+  "provenance": {
+    "source": "CCPLZ",
+    "sourceUrl": "https://ccplz.cc/items/brown-hunter-boots",
+    "coverage": "CCPLZ reference; game versions may differ. Reported and historical drops are not independently confirmed Classic drops. Missing information is not proof of absence. Lists may be partial."
+  }
+}

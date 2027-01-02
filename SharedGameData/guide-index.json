@@ -1133,6 +1133,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/brown-hunter-boots",
+      "name": "Brown Hunter Boots",
+      "kind": "item"
+    },
+    {
       "path": "/recipes/craft-brown-hunter-boots",
       "name": "Brown Hunter Boots",
       "kind": "recipe"
@@ -1623,6 +1628,11 @@
       "kind": "recipe"
     },
     {
+      "path": "/items/dark-briggon",
+      "name": "Dark Briggon",
+      "kind": "item"
+    },
+    {
       "path": "/items/dark-brown-stealer",
       "name": "Dark Brown Stealer",
       "kind": "item"
@@ -1640,6 +1650,11 @@
     {
       "path": "/items/dark-calaf",
       "name": "Dark Calaf",
+      "kind": "item"
+    },
+    {
+      "path": "/items/dark-chaos-robe",
+      "name": "Dark Chaos Robe",
       "kind": "item"
     },
     {
@@ -1678,6 +1693,11 @@
       "kind": "item"
     },
     {
+      "path": "/items/dark-guise",
+      "name": "Dark Guise",
+      "kind": "item"
+    },
+    {
       "path": "/items/dark-hunter-s-armor",
       "name": "Dark Hunter's Armor",
       "kind": "item"
@@ -1711,6 +1731,11 @@
       "path": "/monsters/dark-leatty",
       "name": "Dark Leatty",
       "kind": "monster"
+    },
+    {
+      "path": "/items/dark-leatty-furball",
+      "name": "Dark Leatty Furball",
+      "kind": "item"
     },
     {
       "path": "/items/dark-legolia",
@@ -2278,6 +2303,16 @@
       "kind": "map"
     },
     {
+      "path": "/maps/garden-of-yellow-i",
+      "name": "Garden of Yellow I",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/garden-of-yellow-ii",
+      "name": "Garden of Yellow II",
+      "kind": "map"
+    },
+    {
       "path": "/recipes/craft-garnet",
       "name": "Garnet",
       "kind": "recipe"
@@ -2410,6 +2445,11 @@
     {
       "path": "/items/gold-nordic-helm",
       "name": "Gold Nordic Helm",
+      "kind": "item"
+    },
+    {
+      "path": "/items/gold-scaler",
+      "name": "Gold Scaler",
       "kind": "item"
     },
     {
@@ -2626,6 +2666,11 @@
       "path": "/monsters/green-trixter",
       "name": "Green Trixter",
       "kind": "monster"
+    },
+    {
+      "path": "/items/green-white-lined-boots",
+      "name": "Green White-Lined Boots",
+      "kind": "item"
     },
     {
       "path": "/items/green-winter-hat",
@@ -3526,6 +3571,21 @@
       "path": "/items/orange-whitebottom-boots",
       "name": "Orange Whitebottom Boots",
       "kind": "item"
+    },
+    {
+      "path": "/maps/orbis-tower-2nd-floor",
+      "name": "Orbis Tower <2nd Floor>",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/orbis-tower-3rd-floor",
+      "name": "Orbis Tower <3rd Floor>",
+      "kind": "map"
+    },
+    {
+      "path": "/maps/orbis-tower-4th-floor",
+      "name": "Orbis Tower <4th Floor>",
+      "kind": "map"
     },
     {
       "path": "/recipes/craft-orihalcon-arbion",
